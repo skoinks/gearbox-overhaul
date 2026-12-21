@@ -1,0 +1,24 @@
+# Changelog
+
+## 1.7.1
+
+- New name: Gearbox Overhaul. It was Real transmission. The files and your settings carry over.
+
+## 1.7
+
+- Automatic shift pattern: P R N D 3 2 1.
+- Mouse swipe: hold the clutch key and move the mouse to move the lever, with no cursor.
+- Shifter sensitivity sideways and up and down, for the stick and Mouse swipe.
+- Stick moves place to place: a push sends the knob to the next gear that way.
+- AWD button reaches low range can be switched off, so the AWD button only switches 2H and 4H.
+- The sequential has R and N as places of their own, gated like a real one.
+- A knob let go between two gears stays there, in neutral.
+- For modders: your own transfer case lever, and a second lever with its own ratios. A second sample gearbox shows both.
+- Many fixes, among them forklift mode, Next Gen Gameplay support and a worn gearbox's shifter.
+
+## 1.6
+
+- Shift patterns of any shape, 14 built in. Modders can give a truck its own with the pattern designer.
+- On a controller, press the right stick with the clutch held to move to the transfer case and a second lever. The AWD button moves
+  the transfer case on controllers and wheels.
+- Next Gen Gameplay support.
