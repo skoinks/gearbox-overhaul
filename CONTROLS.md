@@ -1,6 +1,6 @@
 # Gearbox Overhaul: features and controls
 
-Keys are the game's defaults. Z and H can be changed in MODS > Gearbox Overhaul; the rest are the game's own bindings.
+Keys are the game's defaults. Z, H and the gear buttons can be changed in MODS > Gearbox Overhaul; the rest are the game's own bindings.
 
 ## Features
 
@@ -14,6 +14,11 @@ Keys are the game's defaults. Z and H can be changed in MODS > Gearbox Overhaul;
 - Gates: a ring to hold for reverse or a range, stiff gates and one-way gates, depending on the pattern.
 - A knob let go between two gears stays there, in neutral.
 - A worn gearbox makes the shifter slow and stiff. A broken one stays in neutral.
+- Shift gears with buttons: two buttons go through reverse, neutral and the gears one at a time, on any pattern, with no clutch or ring.
+  Reverse only goes in when nearly stopped. The transfer case still picks the range. In the automatic, a button takes over from D until
+  you put the lever back in D. Off by default.
+- Hold brake to reverse: for use with the buttons. Hold the brake when stopped in a forward gear and it goes into reverse. The brake then
+  drives backwards and the throttle brakes. Hold the throttle when stopped to go back to 1st. Off by default.
 - Each truck keeps the gear it was left in, saved with the game.
 
 **Driving**
@@ -47,6 +52,7 @@ Keys are the game's defaults. Z and H can be changed in MODS > Gearbox Overhaul;
 | Left mouse button | Drag a lever's knob: the shifter, the transfer case or a second lever |
 | Z, or the right mouse button | Hold the ring (reverse ring, range ring, the automatic's P and R). On a pattern with a switch and no ring, switches it |
 | H | The second switch |
+| Numpad + / Numpad - | Gear up / gear down, with Shift gears with buttons on |
 | W / S | Throttle and brake, built up gradually with Progressive pedals |
 | Space | Handbrake |
 | B | Engine |
@@ -70,6 +76,7 @@ The game's own gear keys and the AWD key don't change gear or range: the levers 
 | LB + X | Hold the ring, or the first switch |
 | LB + B | The second switch |
 | D-pad left + X / B | The same as LB + X / B, without the clutch |
+| D-pad left + Y / A | Gear up / gear down, with Shift gears with buttons on |
 | RT / LT | Throttle and brake |
 | RB | Handbrake |
 | A | Engine |

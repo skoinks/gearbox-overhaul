@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8
+
+- Shift gears with buttons: go up and down through the gears with two buttons, on any pattern, on the keyboard or a controller. Off by
+  default.
+- Hold brake to reverse: with the buttons on, holding the brake when stopped goes into reverse. Off by default.
+
 ## 1.7.1
 
 - New name: Gearbox Overhaul. It was Real transmission. The files and your settings carry over.

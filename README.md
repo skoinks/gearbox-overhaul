@@ -54,6 +54,9 @@ or the pattern a modder made for that truck.
 ## Options
 
 - **Mouse swipe:** no cursor while the clutch key is held. Moving the mouse moves the lever, and the AWD key picks which lever.
+- **Shift gears with buttons:** go up and down through the gears with two buttons instead of the lever, on any pattern, with no clutch or
+  ring. Off by default.
+- **Hold brake to reverse:** with the buttons on, holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
 - **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.
 - **Clutch**, **Engine braking**, **Money shift damage** and the rest switch single features off.
