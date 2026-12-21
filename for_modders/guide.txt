@@ -1,0 +1,174 @@
+Gearbox Overhaul: patterns for your own gearbox
+===============================================
+
+Your gearbox can have its own shift pattern: an H, a range box, a spiral, two
+levers or something you made up. You draw it in shift_pattern_designer.html
+and paste the result into your gearbox file. There is no code to write, and
+your mod doesn't need any extra files.
+
+Players with Gearbox Overhaul get your pattern. Players without it get a
+normal truck with the gears you wrote.
+
+In this folder:
+  shift_pattern_designer.html   open it in a browser; it works offline
+  sample_gearbox.xml            two finished gearboxes: a 10-speed range box,
+                                and a 5-speed with an auxiliary lever and its
+                                own transfer case lever
+  guide.txt                     this
+
+
+Making one
+----------
+
+1. Open shift_pattern_designer.html. Pick a pattern and the number of gears
+   at the top and press Start.
+2. Change the drawing if you want to. Drag a point to move it. Drag the small
+   dot beside a point to another point to join them. Drag the middle of a line
+   to bend it. Click a point or a line for its settings.
+3. Try it with the mouse on the right. It moves as it does in the game.
+4. Under Gears, pick the kind of truck or type the speeds. km/h is an
+   estimate and depends on your tyre size, so set that first.
+5. If there is a mistake, such as a gear the knob can't get to, a message
+   above the drawing says so. Fix it before you go on.
+6. Press Copy and paste it into your gearbox file:
+     - the <Gear> lines replace the ones in your <Gearbox>
+     - the <RealTransmission> part goes inside its <GameData>
+7. Restart the game and drive the truck. In MODS > Gearbox Overhaul, Shift
+   pattern has to be on the truck's own, which is the first choice.
+
+To change it later, press Open in the designer and paste your whole gearbox.
+
+
+Using the sample
+----------------
+
+1. Copy sample_gearbox.xml into your mod's classes\gearboxes folder and give
+   it a name of its own, such as gearboxes_mytruck.xml.
+2. Keep the <Gearbox> you want and delete the other, or keep both.
+3. Change Name="g_sample_range_10" or Name="g_sample_aux_5" to a name of
+   your own.
+4. Point your truck at it, with the file's name as the Type:
+
+     <GearboxSocket Default="g_mytruck" Type="gearboxes_mytruck" />
+
+
+Gears
+-----
+
+- Write them from slowest to fastest. Gear 1 is the first line. The designer
+  starts you with up to 24. With low range counted, 36 gears at most: past
+  that, sr_gearbox.asi leaves the low range out.
+- AngVel can be from 0.1 to 32. The game allows nothing outside that.
+- With the RealTransmission tag, your speeds stay exactly as you wrote them.
+  Without it, the mod spaces a gearbox's gears evenly by itself, unless the
+  player has switched off Rework modded trucks' gears.
+- MaxBreakFreq is the game's random drop to neutral. The mod switches it off.
+  Set it to 0 if players without the mod shouldn't have it either.
+
+
+Low range (4L)
+--------------
+
+Add it with one number. Don't write the slow gears yourself:
+
+  <RealTransmission Version="1" LowRange="2.61">
+
+Every gear is then there twice: as you wrote it, and 2.61 times slower in 4L
+on the transfer case. Any number above 1 works. Without LowRange there is no
+low range.
+
+If the usual H is fine and you only want low range, this is all you need:
+
+  <RealTransmission Version="1" LowRange="2.61" />
+
+
+A built-in pattern by name
+--------------------------
+
+You can name a built-in pattern instead of drawing one. It fits itself to the
+number of gears you have:
+
+  <RealTransmission Version="1" Pattern="range_box" />
+
+  usual          dogleg         range_box      splitter       double_h
+  ring_reverse   twin_stick     sequential     wave           spiral
+  star           rotary         zigzag         figure_eight   automatic
+
+LowRange works together with Pattern.
+
+
+What's in the tag
+-----------------
+
+The designer writes all of this for you.
+
+<Switch>   a range, a splitter or a second lever. It goes before <Lever>.
+  Id       its name, shown beside the knob
+  Kind     Ring, Button or Lever. Lever draws a second lever for it
+  States   two or more names, such as "L; H". It starts on the first
+  When     Neutral: it changes when the lever goes through neutral
+           AtOnce: it changes right away
+  Ratios   for a Lever only: a ratio for each state, "2.4; 1.5; 1".
+           Each state then has all of the gearbox's gears, each over
+           its ratio, and sr_gearbox.asi makes them as the game loads.
+           36 gears at most in all, low range counted, or it leaves
+           the Ratios out. The points give one gear for all of the
+           lever's states. Ratios are over 0: the game can't drive a
+           gear backwards
+
+<Point>    a place on the pattern. It goes inside <Lever>.
+  Id       a name for the lines to use, different for each point
+  At       where it is, "(across; up)". (0; 0) is the middle
+  Gear     a gear's number, R for reverse, 0 or nothing for no gear,
+           + or - for one gear up or down. On a lever with + and -,
+           N is a place for neutral. With N or R places, + and - only
+           go between the gears, and + from N or R is 1st.
+           P, D and D1 to D9 make it an automatic: P is park, D
+           shifts through every gear and D3 only up to 3rd. N is a
+           place for neutral there too, and the knob rests on it
+  Label    what to show in place of the gear's number
+  Rest     true for the point where the knob rests in neutral
+  Springs  true if the knob goes back to the middle when it is let go
+
+<Lever For="Case">    your own transfer case lever, drawn the same way. Its
+           points' Gear is 2H, 4H, N or L, and it needs an N. A truck
+           without 2H, 4H or low range doesn't get that place, and a
+           line through it joins up
+<Lever For="Second">  your own second lever, for the Switch of Kind Lever.
+           Its points' Gear is the state's number, 1 for the first. A
+           point without a Label shows its state's name
+
+<Line>     a way between points. It goes inside <Lever>.
+  Path     the points it joins, "a; b" or more in a row, "a; b; c"
+  Bend     a point the line curves through, for a line between two points
+  Gate     Ring: it needs the ring held
+           Stiff: it takes a moment of pulling
+           OneWay: only from the first point to the second
+
+With switches, Gear has one entry for each state. In a 10-speed with the
+states "L; H", Gear="1; 6" is 1st in L and 6th in H. With two switches, the
+last one changes first: L/L, L/H, H/L, H/H. One entry alone counts for every
+state.
+
+A pattern needs a reverse, a rest point that isn't a gear, a way to every
+point, and a place for every gear. One with + and - doesn't need the reverse
+or the places. No place may give a gear the gearbox doesn't have.
+
+There are two keys for switches. A ring gate uses one of them, so a pattern
+can have a ring gate and one switch, or two switches. A second lever can also
+be moved with the mouse, so it can go without a key.
+
+
+If it doesn't work
+------------------
+
+Two files in Documents\My Games\SnowRunner say what happened:
+
+  sr_shift_patterns.txt   mistakes in a pattern. The truck gets the usual H
+                          until they are fixed
+  sr_gearbox.log          every gearbox the game read, with its gears. Yours
+                          should say "has the tag"
+
+Not tried yet: co-op with players who have different versions of a gearbox,
+and packing a mod with this tag in the SnowRunner editor. Keep a copy of your
+gearbox file before you pack it.

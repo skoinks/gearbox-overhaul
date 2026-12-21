@@ -1,0 +1,136 @@
+<GearboxVariants>
+	<Gearbox
+		AWDConsumptionModifier="1.2"
+		CriticalDamageThreshold="0.4"
+		DamageCapacity="180"
+		DamagedConsumptionModifier="1.5"
+		FuelConsumption="2.5"
+		IdleFuelModifier="0.3"
+		Name="g_sample_range_10"
+		MinBreakFreq="0.0"
+		MaxBreakFreq="0.0"
+	>
+		<ReverseGear AngVel="1.5" FuelModifier="1.1" />
+		<HighGear AngVel="12.0" FuelModifier="1.8" />
+		<Gear AngVel="2" FuelModifier="1.8" />
+		<Gear AngVel="2.44" FuelModifier="1.71" />
+		<Gear AngVel="2.98" FuelModifier="1.62" />
+		<Gear AngVel="3.63" FuelModifier="1.53" />
+		<Gear AngVel="4.43" FuelModifier="1.44" />
+		<Gear AngVel="5.41" FuelModifier="1.36" />
+		<Gear AngVel="6.6" FuelModifier="1.27" />
+		<Gear AngVel="8.06" FuelModifier="1.18" />
+		<Gear AngVel="9.83" FuelModifier="1.09" />
+		<Gear AngVel="12" FuelModifier="1" />
+		<GameData
+			Price="1900"
+			UnlockByExploration="false"
+			UnlockByRank="1"
+		>
+			<GearboxParams
+				IsHighGearExists="false"
+				IsLowerGearExists="true"
+				IsLowerPlusGearExists="false"
+				IsLowerMinusGearExists="false"
+			/>
+			<RealTransmission Version="1" LowRange="2.61">
+				<Switch Id="Range" Kind="Ring" States="L; H" When="Neutral" />
+				<Lever>
+					<Point Id="m0" At="(-1; 0)" />
+					<Point Id="m1" At="(0; 0)" Rest="true" />
+					<Point Id="m2" At="(1; 0)" />
+					<Point Id="t0" At="(-1; 1)" Gear="R" />
+					<Point Id="b0" At="(-1; -1)" Gear="1; 6" />
+					<Point Id="t1" At="(0; 1)" Gear="2; 7" />
+					<Point Id="b1" At="(0; -1)" Gear="3; 8" />
+					<Point Id="t2" At="(1; 1)" Gear="4; 9" />
+					<Point Id="b2" At="(1; -1)" Gear="5; 10" />
+					<Line Path="m0; m1" />
+					<Line Path="m1; m2" />
+					<Line Path="m0; t0" />
+					<Line Path="m0; b0" />
+					<Line Path="m1; t1" />
+					<Line Path="m1; b1" />
+					<Line Path="m2; t2" />
+					<Line Path="m2; b2" />
+				</Lever>
+			</RealTransmission>
+			<UiDesc
+				UiDesc="Ten gears on five places with a range switch"
+				UiIcon30x30=""
+				UiIcon40x40=""
+				UiName="10-speed range box"
+			/>
+		</GameData>
+	</Gearbox>
+	<Gearbox
+		AWDConsumptionModifier="1.2"
+		CriticalDamageThreshold="0.4"
+		DamageCapacity="160"
+		DamagedConsumptionModifier="1.5"
+		FuelConsumption="2.2"
+		IdleFuelModifier="0.3"
+		Name="g_sample_aux_5"
+		MinBreakFreq="0.0"
+		MaxBreakFreq="0.0"
+	>
+		<ReverseGear AngVel="1.8" FuelModifier="1.1" />
+		<HighGear AngVel="12.0" FuelModifier="1.8" />
+		<Gear AngVel="2" FuelModifier="1.8" />
+		<Gear AngVel="3.13" FuelModifier="1.6" />
+		<Gear AngVel="4.9" FuelModifier="1.4" />
+		<Gear AngVel="7.67" FuelModifier="1.2" />
+		<Gear AngVel="12" FuelModifier="1" />
+		<GameData
+			Price="1700"
+			UnlockByExploration="false"
+			UnlockByRank="1"
+		>
+			<GearboxParams
+				IsHighGearExists="false"
+				IsLowerGearExists="true"
+				IsLowerPlusGearExists="false"
+				IsLowerMinusGearExists="false"
+			/>
+			<RealTransmission Version="1" LowRange="2.61">
+				<Switch Id="Aux" Kind="Lever" States="L; H" Ratios="1.7; 1" When="AtOnce" />
+				<Lever>
+					<Point Id="m0" At="(-1; 0)" />
+					<Point Id="m1" At="(0; 0)" Rest="true" />
+					<Point Id="m2" At="(1; 0)" />
+					<Point Id="t0" At="(-1; 1)" Gear="R" />
+					<Point Id="b0" At="(-1; -1)" Gear="1" />
+					<Point Id="t1" At="(0; 1)" Gear="2" />
+					<Point Id="b1" At="(0; -1)" Gear="3" />
+					<Point Id="t2" At="(1; 1)" Gear="4" />
+					<Point Id="b2" At="(1; -1)" Gear="5" />
+					<Line Path="m0; m1; m2" />
+					<Line Path="m0; t0" />
+					<Line Path="m0; b0" />
+					<Line Path="m1; t1" />
+					<Line Path="m1; b1" />
+					<Line Path="m2; t2" />
+					<Line Path="m2; b2" />
+				</Lever>
+				<Lever For="Case">
+					<Point Id="h2" At="(0; 1.5)" Gear="2H" />
+					<Point Id="h4" At="(0; 0.5)" Gear="4H" />
+					<Point Id="n" At="(0; -0.5)" Gear="N" Rest="true" />
+					<Point Id="l" At="(0; -1.5)" Gear="L" />
+					<Line Path="h2; h4; n; l" />
+				</Lever>
+				<Lever For="Second">
+					<Point Id="lo" At="(-1; 0)" Gear="1" Rest="true" />
+					<Point Id="hi" At="(0; 0)" Gear="2" />
+					<Line Path="lo; hi" />
+				</Lever>
+			</RealTransmission>
+			<UiDesc
+				UiDesc="Five gears with a two speed auxiliary lever and a straight transfer case"
+				UiIcon30x30=""
+				UiIcon40x40=""
+				UiName="5-speed with an auxiliary box"
+			/>
+		</GameData>
+	</Gearbox>
+</GearboxVariants>

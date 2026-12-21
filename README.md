@@ -5,6 +5,8 @@
 Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
 controller or a steering wheel. There are 15 shift patterns, including a sequential and an automatic. Your game files are not changed.
 
+![All 15 shift patterns](images/patterns.gif)
+
 ## Requirements
 
 - SnowRunner on PC. Tested on the Steam version.
@@ -42,13 +44,14 @@ forks and the game's automatic drives.
 **Low range** (L on the transfer case) is the same gears again, 2.61 times slower. Gearboxes that have low gear in the game get it,
 apart from a truck's default gearbox. A truck whose gearbox has no low range has no L.
 
+## Shift patterns
+
+**Shift pattern** in the MODS screen puts one of the 15 patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
+or the pattern a modder made for that truck.
+
+**Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring.
+
 ## Options
-
-**Shift pattern** puts another pattern on every truck: range box, splitter, twin stick, sequential, spiral and more. **The truck's own** keeps the usual H, or the pattern a modder made for that truck.
-
-**Automatic** is one of them: P R N D 3 2 1. Going to or from P and R needs the ring. It never stalls and takes no shift damage.
-
-Other options:
 
 - **Mouse swipe:** no cursor while the clutch key is held. Moving the mouse moves the lever, and the AWD key picks which lever.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
@@ -69,8 +72,24 @@ gears as one list, so high 2 on a 6-speed shows as 8.
 
 ## For modders
 
-A truck can have its own shift pattern. The `for_modders` folder in the zip has a pattern designer, two sample gearboxes and a guide. The
-pattern goes into your gearbox file as one tag. Without this mod, players get a normal truck.
+A truck can have its own shift pattern, drawn in the pattern designer. There is no code to write: the result is one tag in your gearbox
+file. Without this mod, players get a normal truck.
+
+![The shift pattern designer](images/designer.png)
+
+You can make:
+
+- any pattern, with straight or curved lines, rings, stiff and one-way gates, and range and splitter switches
+- a second lever, with its own ratios if you want an auxiliary box
+- your own transfer case lever
+- low range, with a ratio you choose
+
+The `for_modders` folder in the zip has:
+
+- **shift_pattern_designer.html:** the designer. It opens in a browser, works offline, and lets you try the shifter as you draw.
+- **[guide.txt](for_modders/guide.txt):** how to make a pattern and put it in your truck, and what every setting does.
+- **[sample_gearbox.xml](for_modders/sample_gearbox.xml):** two finished gearboxes, a 10-speed range box and a 5-speed with an auxiliary
+  lever and its own transfer case.
 
 ## Problems
 
