@@ -2,32 +2,27 @@
 
 ![Gearbox Overhaul](images/banner.png)
 
-Real gear shifters for SnowRunner. It replaces the automatic and the gear selector with an H shifter and a transfer case lever,
-worked with the mouse, a controller or a steering wheel. There are 15 shift patterns to pick from, an automatic among them. Your game
-files are not changed.
+Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
+controller or a steering wheel. There are 15 shift patterns, including a sequential and an automatic. Your game files are not changed.
 
-It was called Real transmission up to version 1.7.
+## Requirements
 
-## What you need
+- SnowRunner on PC. Tested on the Steam version.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
-- SnowRunner on PC. It's made for and tested on the Steam version.
-- **Ultimate ASI Loader**, 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`, next to `SnowRunner.exe`. Many mod setups already
-  have it. If yours doesn't, get it from https://github.com/ThirteenAG/Ultimate-ASI-Loader
-
-Sideloader, the mod loader, is already in the zip.
+Sideloader, the mod loader, is included.
 
 ## Install
 
 1. Close the game.
-2. Download the newest zip from the Releases page, on the right.
-3. Copy the `scripts` folder from the zip into `SnowRunner\Sources\Bin`. You should have `srloader.asi`, `sr_gearbox.asi` and a
-   `srmods` folder in `Sources\Bin\scripts`.
-4. Start the game. The main menu has a **MODS** entry with the mod's options and keys.
+2. Download the zip from Releases.
+3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
+4. Start the game. **MODS** in the main menu has the options and keys.
 
-To update, copy the new `scripts` folder over the old one. This works over Real transmission too. Your settings are kept.
+To update, copy the new `scripts` folder over the old one, also over Real transmission (the old name). Your settings are kept.
 
-To remove it, delete `scripts\sr_gearbox.asi` and `scripts\srmods\real_transmission.srmod`. If you have no other mods for Sideloader,
-delete `scripts\srloader.asi` and `scripts\srmods` as well.
+To uninstall, delete `scripts\sr_gearbox.asi` and `scripts\srmods\real_transmission.srmod`. If you use no other Sideloader mods, delete
+`scripts\srloader.asi` and `scripts\srmods` too.
 
 ## Driving
 
@@ -49,12 +44,11 @@ apart from a truck's default gearbox. A truck whose gearbox has no low range has
 
 ## Options
 
-**Shift pattern** in the MODS screen puts another pattern on every truck: range boxes, a splitter, a twin stick, a sequential, a
-spiral and more. **The truck's own** keeps the usual H, or the pattern a modder made for that truck.
+**Shift pattern** puts another pattern on every truck: range box, splitter, twin stick, sequential, spiral and more. **The truck's own** keeps the usual H, or the pattern a modder made for that truck.
 
 **Automatic** is one of them: P R N D 3 2 1. Going to or from P and R needs the ring. It never stalls and takes no shift damage.
 
-The others you are most likely to want:
+Other options:
 
 - **Mouse swipe:** no cursor while the clutch key is held. Moving the mouse moves the lever, and the AWD key picks which lever.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
@@ -67,8 +61,6 @@ The others you are most likely to want:
 real low range, and no random drops to neutral. Modded trucks get the same. To keep a modded truck's own gears and only add low
 range, switch off **Rework modded trucks' gears** and restart the game.
 
-Without the plugin, or on a game version it doesn't know, trucks keep their plain gears and have no low range.
-
 ## With Next Gen Gameplay
 
 Set Next Gen Gameplay's gearbox to **Mod gearbox** and switch on **Next Gen Gameplay support** here. This mod then only picks the
@@ -77,29 +69,22 @@ gears as one list, so high 2 on a 6-speed shows as 8.
 
 ## For modders
 
-You can give your truck its own shift pattern. The `for_modders` folder in the zip has a page for drawing one, two sample gearboxes
-and a guide. A pattern goes into your gearbox file as one tag. Players with this mod get it on your truck, and players without it get
-a normal truck.
+A truck can have its own shift pattern. The `for_modders` folder in the zip has a pattern designer, two sample gearboxes and a guide. The
+pattern goes into your gearbox file as one tag. Without this mod, players get a normal truck.
 
-## If something's wrong
+## Problems
 
-- **No MODS entry in the menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in `Sources\Bin\scripts`.
-- **The mod didn't load:** the message at startup says why.
-- **After a big game update:** the mod switches itself off until it's updated.
+- **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
+  `Sources\Bin\scripts`.
+- **The mod is missing:** the message at startup says why. After a game update, it may need an update too.
 
-Please attach `srloader.log` and `sr_gearbox.log` from `Documents\My Games\SnowRunner` when you report a problem in Issues. The second
-one lists what was done with each gearbox.
+Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `Documents\My Games\SnowRunner`.
 
-## More mods
+## Terms
 
-- **Overdue Maintenance**, a QoL and bugfix pack: https://github.com/skoinks/overdue-maintenance
-- **Sideloader**, the mod loader by itself: https://github.com/skoinks/sideloader
+Free to use. Please don't reupload or modify it. Patterns you draw with the designer are yours to ship in your mods. The source code is
+not included.
 
-## Source and terms
+See also [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance) and [Sideloader](https://github.com/skoinks/sideloader).
 
-This repo has the downloads and the bug reports, not the source code.
-
-Gearbox Overhaul is free to use. Please don't reupload or modify it. Link here instead. Shift patterns you draw with the designer are
-yours, and you can ship them in your own mods.
-
-It's a fan project. It isn't made or endorsed by Saber Interactive or Focus Entertainment.
+Not affiliated with Saber Interactive or Focus Entertainment.
