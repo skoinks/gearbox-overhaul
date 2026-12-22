@@ -7,6 +7,20 @@ controller or a steering wheel. There are nine shift patterns, including a seque
 
 ![The nine shift patterns](images/patterns.gif)
 
+## Videos
+
+**Manual:** an H pattern, with a shift to low range
+
+https://github.com/user-attachments/assets/31f70a26-9c35-4d84-9712-516a4945bab6
+
+**Automatic**
+
+https://github.com/user-attachments/assets/f1277647-8e0a-464c-b253-d62beef68db5
+
+**Sequential**
+
+https://github.com/user-attachments/assets/65a796a2-194b-44c2-a7fc-43727f2340a5
+
 ## How it works
 
 The mod takes the gearbox your truck already has and makes it a manual. There is nothing to buy or fit: every gearbox is converted as the
