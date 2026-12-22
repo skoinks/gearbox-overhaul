@@ -7,6 +7,32 @@ controller or a steering wheel. There are nine shift patterns, including a seque
 
 ![The nine shift patterns](images/patterns.gif)
 
+## How it works
+
+The mod takes the gearbox your truck already has and makes it a manual. There is nothing to buy or fit: every gearbox is converted as the
+game loads, including the ones on modded trucks.
+
+![What each of the game's gears becomes](images/controls.png)
+
+- **Same gearbox, same number of gears.** A 4-speed gets a 4-speed shifter and an 8-speed gets an 8-speed shifter. The slowest and the
+  fastest gear keep their speed. The ones between are spaced evenly: each is the same number of times faster than the last.
+- **High is gone as a separate gear.** If the gearbox had it, the top gear is an overdrive, 20% faster than the one below.
+- **L-, L and L+ are gone too.** In their place, the transfer case has a low range with every gear in it.
+- **The diff lock works in any gear,** not only in the lowest.
+- **No random drops to neutral.**
+
+![The gears of an Offroad gearbox before and after](images/gears.png)
+
+Better gearboxes from the garage still matter: they have more or faster gears, and low range.
+
+| Gearbox in the garage | Low range |
+|---|---|
+| Offroad, Highrange, Fine-tune, Highway, Freeway, Multipurpose, Advanced Special | Yes |
+| Stock, Balanced, Special, Custom | No |
+
+These are the game's own names. A modded gearbox gets low range if it has the game's low gear, unless it's named as a default one.
+To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** and restart the game.
+
 ## Requirements
 
 - SnowRunner on PC. Tested on the Steam version.
@@ -52,8 +78,7 @@ same gears again, 2.61 times slower.
   it to 4L.
 - **Steering wheel:** the AWD button, as on a controller.
 
-**No 4L or 2L on the lever?** That gearbox has no low range. Gearboxes that have low gear in the normal game get it, such as the off-road ones. A
-truck's default gearbox never does, so fit another one.
+**No 4L or 2L on the lever?** That gearbox has no low range. Fit one that does, from the list in [How it works](#how-it-works).
 
 ## Shift patterns
 
@@ -74,12 +99,6 @@ beside the gear. Shift by hand at any time, with the lever or the buttons, and y
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
 - **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.
 - **Clutch**, **Engine braking**, **Money shift damage** and the rest switch single features off.
-
-## Gears
-
-`sr_gearbox.asi` reworks every gearbox as the game loads it: evenly spaced gears, an overdrive top gear where the gearbox has High, a
-real low range, and no random drops to neutral. Modded trucks get the same. To keep a modded truck's own gears and only add low
-range, switch off **Rework modded trucks' gears** and restart the game.
 
 ## With Next Gen Gameplay
 
