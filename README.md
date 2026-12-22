@@ -31,7 +31,8 @@ Better gearboxes from the garage still matter: they have more or faster gears, a
 | Stock, Balanced, Special, Custom | No low range |
 
 These are the game's own names. A modded gearbox gets low range if it has the game's low gear, unless it's named as a default one.
-To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** and restart the game.
+To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** in the main menu's
+MODS and restart the game.
 
 ## Requirements
 
@@ -45,7 +46,7 @@ Sideloader, the mod loader, is included.
 1. Close the game.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
-4. Start the game. **MODS** in the main menu has the options and keys.
+4. Start the game. **MODS** in the main menu has the options and keys. While you play, they're in Settings > MODS.
 
 To update, copy the new `scripts` folder over the old one, also over Real transmission (the old name). Your settings are kept.
 

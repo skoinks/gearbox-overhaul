@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10
+
+- A MODS tab in the in-game Settings: change options and keys while you play. MODS in the main menu is still there.
+- A new Shift pattern goes on the truck you're in right away.
+- Switching the whole mod on or off needs a restart, and its description now says so. That switch and Rework modded trucks' gears are only in
+  the main menu.
+
 ## 1.9
 
 - Automatic on or off: a key that has the truck shift by itself on any pattern. Shift by hand to take over.
