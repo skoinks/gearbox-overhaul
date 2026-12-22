@@ -88,7 +88,8 @@ or the pattern a modder made for that truck.
 **Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring.
 
 **Any other pattern can shift by itself too.** Press Numpad * (D-pad left + RB on a controller) and the truck does the shifting, with an A
-beside the gear. Shift by hand at any time, with the lever or the buttons, and you have it back. The key can be changed in MODS.
+beside the gear. Shift by hand at any time, with the lever or the buttons, and you have it back. It's off each time you get in a truck. The
+key can be changed in MODS.
 
 ## Options
 
