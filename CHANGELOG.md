@@ -7,7 +7,8 @@
 - Hold brake to reverse works without Shift gears with buttons too.
 - Shift pattern has the nine useful patterns, with the most used ones first. Your choice is kept. Wave, Spiral, Star, Rotary, Zigzag and
   Figure eight are gone from the list, but modders can still use them for a truck.
-- Fixed: with the Automatic pattern, the gear up button went from N into 1st by hand, not into D.
+- Fixed: with the Automatic pattern, the gear up button went from N into 1st by hand, not into D, and the buttons couldn't reach P. They
+  now go P, R, N, D.
 
 ## 1.8
 

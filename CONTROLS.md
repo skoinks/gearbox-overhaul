@@ -53,7 +53,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 | Left mouse button | Drag a lever's knob: the shifter, the transfer case or a second lever |
 | Z, or the right mouse button | Hold the ring (reverse ring, range ring, the automatic's P and R). On a pattern with a switch and no ring, switches it |
 | H | The second switch |
-| Numpad + / Numpad - | Gear up / gear down, with Shift gears with buttons on |
+| Numpad + / Numpad - | Gear up / gear down, with Shift gears with buttons on. On the Automatic: P, R, N, D |
 | Numpad * | Automatic on or off |
 | W / S | Throttle and brake, built up gradually with Progressive pedals |
 | Space | Handbrake |
