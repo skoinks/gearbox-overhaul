@@ -3,9 +3,9 @@
 ![Gearbox Overhaul](images/banner.png)
 
 Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
-controller or a steering wheel. There are 15 shift patterns, including a sequential and an automatic. Your game files are not changed.
+controller or a steering wheel. There are nine shift patterns, including a sequential and an automatic. Your game files are not changed.
 
-![All 15 shift patterns](images/patterns.gif)
+![The nine shift patterns](images/patterns.gif)
 
 ## Requirements
 
@@ -41,22 +41,35 @@ With a gear in and the clutch up, the engine drives the wheels: it holds the tru
 brake to a stop. Shifting into a gear too low for your speed damages the transmission. In forklift mode the clutch key works the
 forks and the game's automatic drives.
 
-**Low range** (L on the transfer case) is the same gears again, 2.61 times slower. Gearboxes that have low gear in the game get it,
-apart from a truck's default gearbox. A truck whose gearbox has no low range has no L.
+## Where is low range?
+
+On the transfer case, the small lever to the left of the shifter. In 4L (2L on a truck without AWD) you have all the
+same gears again, 2.61 times slower.
+
+- **Mouse:** hold the clutch key and drag that lever down to 4L.
+- **Controller:** press X (AWD), then again soon after to go on to N and 4L. Or hold LB, press the right stick to switch levers and move
+  it to 4L.
+- **Steering wheel:** the AWD button, as on a controller.
+
+**No 4L or 2L on the lever?** That gearbox has no low range. Gearboxes that have low gear in the normal game get it, such as the off-road ones. A
+truck's default gearbox never does, so fit another one.
 
 ## Shift patterns
 
-**Shift pattern** in the MODS screen puts one of the 15 patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
+**Shift pattern** in the MODS screen puts one of the nine patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
 or the pattern a modder made for that truck.
 
 **Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring.
+
+**Any other pattern can shift by itself too.** Press Numpad * (D-pad left + RB on a controller) and the truck does the shifting, with an A
+beside the gear. Shift by hand at any time, with the lever or the buttons, and you have it back. The key can be changed in MODS.
 
 ## Options
 
 - **Mouse swipe:** no cursor while the clutch key is held. Moving the mouse moves the lever, and the AWD key picks which lever.
 - **Shift gears with buttons:** go up and down through the gears with two buttons instead of the lever, on any pattern, with no clutch or
   ring. Off by default.
-- **Hold brake to reverse:** with the buttons on, holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
+- **Hold brake to reverse:** holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
 - **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.
 - **Clutch**, **Engine braking**, **Money shift damage** and the rest switch single features off.
