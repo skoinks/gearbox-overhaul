@@ -3,7 +3,8 @@
 ![Gearbox Overhaul](images/banner.png)
 
 Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
-controller or a steering wheel. There are nine shift patterns, including a sequential and an automatic. Your game files are not changed.
+controller or a steering wheel. There are nine shift patterns, including a sequential and an automatic, or each truck can have its real
+gearbox. Your game files are not changed.
 
 ![The nine shift patterns](images/patterns.gif)
 
@@ -28,8 +29,9 @@ game loads, including the ones on modded trucks.
 
 ![What each of the game's gears becomes](images/controls.png)
 
-- **Same gearbox, same number of gears.** A 4-speed gets a 4-speed shifter and an 8-speed gets an 8-speed shifter. The slowest and the
-  fastest gear keep their speed. The ones between are spaced evenly: each is the same number of times faster than the last.
+- **Same gearbox, same number of gears,** unless you turn on [Real gearboxes](#real-gearboxes). A 4-speed gets a 4-speed shifter
+  and an 8-speed gets an 8-speed shifter. The slowest and the fastest gear keep their speed. The ones between are spaced evenly: each is
+  the same number of times faster than the last.
 - **High is gone as a separate gear.** If the gearbox had it, the top gear is an overdrive, 20% faster than the one below.
 - **L-, L and L+ are gone too.** In their place, the transfer case has a low range with every gear in it.
 - **The diff lock works in any gear,** not only in the lowest.
@@ -48,6 +50,17 @@ These are the game's own names. A modded gearbox gets low range if it has the ga
 To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** in the main menu's
 MODS and restart the game.
 
+## Real gearboxes
+
+**Real gearboxes** gives each of the game's 120 trucks the number of gears, their spacing and the shift pattern of its real gearbox. The
+Western Star 6900 TwinSteer gets a Fuller 18-speed with a range and a splitter, the ANK MK38 an Allison automatic, and the Kirovets K-700
+its three levers. It's off by default: switch it on in the main menu's MODS and restart the game.
+
+You can also pick the gearbox for any truck yourself, modded ones too, with one line in a text file.
+
+[Real gearboxes](REAL_GEARBOXES.md) lists what every truck gets and how to write the file. It also marks how sure each one is: 24 trucks
+are backed by sources, and for the other 96 the truck, its gearbox or its pattern is partly a best guess.
+
 ## Requirements
 
 - SnowRunner on PC. Tested on the Steam version.
@@ -60,7 +73,8 @@ Sideloader, the mod loader, is included.
 1. Close the game.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
-4. Start the game. **MODS** in the main menu has the options and keys. While you play, they're in Settings > MODS.
+4. Start the game. **MODS** in the main menu has the options and keys. While you play, they're in Settings > MODS. Options
+   that need a restart are greyed out there.
 
 To update, copy the new `scripts` folder over the old one, also over Real transmission (the old name). Your settings are kept.
 
@@ -98,7 +112,7 @@ same gears again, 2.61 times slower.
 ## Shift patterns
 
 **Shift pattern** in the MODS screen puts one of the nine patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
-or the pattern a modder made for that truck.
+the pattern a modder made for that truck, or its real one with **Real gearboxes** on.
 
 **Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring.
 
@@ -132,7 +146,7 @@ file. Without this mod, players get a normal truck.
 You can make:
 
 - any pattern, with straight or curved lines, rings, stiff and one-way gates, and range and splitter switches
-- a second lever, with its own ratios if you want an auxiliary box
+- a second lever, with its own ratios if you want an auxiliary box, and a third one written by hand
 - your own transfer case lever
 - low range, with a ratio you choose
 

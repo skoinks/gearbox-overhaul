@@ -104,7 +104,9 @@ The designer writes all of this for you.
 
 <Switch>   a range, a splitter or a second lever. It goes before <Lever>.
   Id       its name, shown beside the knob
-  Kind     Ring, Button or Lever. Lever draws a second lever for it
+  Kind     Ring, Button or Lever. Lever draws a lever of its own for it.
+           Both switches can be levers. The designer makes one of them,
+           so write the other by hand
   States   two or more names, such as "L; H". It starts on the first
   When     Neutral: it changes when the lever goes through neutral
            AtOnce: it changes right away
@@ -137,6 +139,8 @@ The designer writes all of this for you.
 <Lever For="Second">  your own second lever, for the Switch of Kind Lever.
            Its points' Gear is the state's number, 1 for the first. A
            point without a Label shows its state's name
+<Lever For="Third">   the same, for a second Switch of Kind Lever. Without
+           one of these the lever is drawn for you
 
 <Line>     a way between points. It goes inside <Lever>.
   Path     the points it joins, "a; b" or more in a row, "a; b; c"

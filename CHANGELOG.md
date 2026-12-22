@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.11
+
+- Real gearboxes: each of the game's 120 trucks gets the number of gears, their spacing and the shift pattern of its real gearbox. Off by
+  default, and needs a restart. REAL_GEARBOXES.md lists them all and marks the 96 that are partly a best guess.
+- Pick the gearbox for any truck, modded ones too, with a line in a text file.
+- Shift pattern's description shows the id of the truck you're in and which gearbox it has.
+- A pattern can have two levers besides the gearbox and the transfer case. The Kirovets K-700 has its real three.
+- The MODS tab in the in-game Settings also lists the options that need a restart, greyed out. Change them in the main menu.
+
 ## 1.10
 
 - A MODS tab in the in-game Settings: change options and keys while you play. MODS in the main menu is still there.

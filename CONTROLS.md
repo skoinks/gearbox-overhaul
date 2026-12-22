@@ -8,6 +8,8 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - A manual H shifter in place of the automatic and the gear selector, plus a transfer case lever: 2H, 4H, N and L.
 - Nine shift patterns, picked in Shift pattern: Usual H, Sequential, Automatic, Dogleg, Range box, Splitter, Double H, Twin stick and Ring for
   reverse. The truck's own keeps the usual H, or the pattern a modder made for that truck.
+- Real gearboxes: each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off by default, and needs a
+  restart. Your own file can pick the gearbox for any truck. See Real gearboxes.
 - Automatic: P R N D 3 2 1. D shifts by itself and shifts down when floored. 3, 2 and 1 hold it to that many gears. P holds
   the truck without the handbrake. It creeps in D and R.
 - Gates: a ring to hold for reverse or a range, stiff gates and one-way gates, depending on the pattern.
@@ -43,14 +45,14 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 **Other**
 - Next Gen Gameplay support: this mod picks the gears and Next Gen Gameplay does the driving.
 - For modders: a pattern designer, a sample gearbox file and a guide. A truck can have its own pattern, its own transfer case
-  lever and a second lever with its own ratios.
+  lever, a second lever with its own ratios, and a third lever.
 
 ## Keyboard and mouse
 
 | Key | What it does |
 |---|---|
 | Left Shift (hold) | The clutch. The cursor comes up so you can drag the levers |
-| Left mouse button | Drag a lever's knob: the shifter, the transfer case or a second lever |
+| Left mouse button | Drag a lever's knob: the shifter, the transfer case or any other lever the truck has |
 | Z, or the right mouse button | Hold the ring (reverse ring, range ring, the automatic's P and R). On a pattern with a switch and no ring, switches it |
 | H | The second switch |
 | Numpad + / Numpad - | Gear up / gear down, with Shift gears with buttons on. On the Automatic: P, R, N, D |
@@ -64,7 +66,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 | Key | What it does |
 |---|---|
 | Left Shift (hold) | The clutch, with no cursor. Moving the mouse moves the lever |
-| E (AWD) | Picks the lever the mouse moves: the gearbox, then the transfer case, then a second lever. Pressed before Shift: the lever lights up, and Shift goes straight to it |
+| E (AWD) | Picks the lever the mouse moves: the gearbox, then the transfer case, then any others. Pressed before Shift: the lever lights up, and Shift goes straight to it |
 | Numpad / | The same, only before Shift |
 
 The game's own gear keys and the AWD key don't change gear or range: the levers do.
@@ -74,7 +76,7 @@ The game's own gear keys and the AWD key don't change gear or range: the levers 
 | Button | What it does |
 |---|---|
 | LB (hold) | The clutch. The right stick moves the lever |
-| LB + right stick press | Next lever: the gearbox, then the transfer case, then a second lever, then back. Lever switch button changes it to the left stick or turns it off |
+| LB + right stick press | Next lever: the gearbox, then the transfer case, then any others, then back. Lever switch button changes it to the left stick or turns it off |
 | D-pad left + right stick press | Picks the next lever before the clutch, so LB goes straight to it. The lever lights up |
 | X | AWD: switches 2H and 4H. Pressed again soon after, goes on to N and then L (turn this off with AWD button reaches low range) |
 | LB + X | Hold the ring, or the first switch |
