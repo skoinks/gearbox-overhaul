@@ -27,8 +27,8 @@ Better gearboxes from the garage still matter: they have more or faster gears, a
 
 | Gearbox in the garage | Low range |
 |---|---|
-| Offroad, Highrange, Fine-tune, Highway, Freeway, Multipurpose, Advanced Special | Yes |
-| Stock, Balanced, Special, Custom | No |
+| Offroad, Highrange, Fine-tune, Highway, Freeway, Multipurpose, Advanced Special | Has low range |
+| Stock, Balanced, Special, Custom | No low range |
 
 These are the game's own names. A modded gearbox gets low range if it has the game's low gear, unless it's named as a default one.
 To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** and restart the game.
