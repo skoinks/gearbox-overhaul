@@ -64,7 +64,8 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 | Key | What it does |
 |---|---|
 | Left Shift (hold) | The clutch, with no cursor. Moving the mouse moves the lever |
-| E (AWD) while holding Shift | Picks the lever the mouse moves: the gearbox, then the transfer case, then a second lever |
+| E (AWD) | Picks the lever the mouse moves: the gearbox, then the transfer case, then a second lever. Pressed before Shift: the lever lights up, and Shift goes straight to it |
+| Numpad / | The same, only before Shift |
 
 The game's own gear keys and the AWD key don't change gear or range: the levers do.
 
@@ -74,6 +75,7 @@ The game's own gear keys and the AWD key don't change gear or range: the levers 
 |---|---|
 | LB (hold) | The clutch. The right stick moves the lever |
 | LB + right stick press | Next lever: the gearbox, then the transfer case, then a second lever, then back. Lever switch button changes it to the left stick or turns it off |
+| D-pad left + right stick press | Picks the next lever before the clutch, so LB goes straight to it. The lever lights up |
 | X | AWD: switches 2H and 4H. Pressed again soon after, goes on to N and then L (turn this off with AWD button reaches low range) |
 | LB + X | Hold the ring, or the first switch |
 | LB + B | The second switch |

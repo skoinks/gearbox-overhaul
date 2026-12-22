@@ -32,7 +32,8 @@ Hold the game's **Clutch** key (Left Shift, or LB) to shift. [Features and contr
 
 - **Mouse:** hold the clutch key and drag the knob. To the left of the shifter is the transfer case: 2H, 4H, N and L.
 - **Controller:** hold the clutch and move the right stick. Press the stick to move to the transfer case and back. The AWD button
-  switches 2H and 4H; pressed again soon after, it goes on to N and L.
+  switches 2H and 4H; pressed again soon after, it goes on to N and L. To lose less time without drive, pick the lever first: D-pad left +
+  right stick press, and the clutch then goes straight to it.
 - **Steering wheel:** the game's gear inputs work. Low 1 to 3, Auto and High pick 1st to 5th, and High again goes up a gear.
 - **Ring and switches** (range, splitter, reverse ring): Z, or the right mouse button while the cursor is up. H is a second switch. On
   a controller it's X or B with the clutch held.

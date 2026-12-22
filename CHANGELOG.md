@@ -3,6 +3,7 @@
 ## 1.9
 
 - Automatic on or off: a key that has the truck shift by itself on any pattern. Shift by hand to take over.
+- Pick the lever before the clutch: D-pad left + right stick press, or the AWD key with Mouse swipe, and the clutch goes straight to it.
 - Hold brake to reverse works without Shift gears with buttons too.
 - Shift pattern has the nine useful patterns, with the most used ones first. Your choice is kept. Wave, Spiral, Star, Rotary, Zigzag and
   Figure eight are gone from the list, but modders can still use them for a truck.
