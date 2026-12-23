@@ -14,7 +14,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
   the truck without the handbrake. It creeps in D and R.
 - Gates: a ring to hold for reverse or a range, stiff gates and one-way gates, depending on the pattern.
 - Ring for reverse and park, and Brake for reverse and park: what a locked reverse and the automatic's P and R need. The ring, the brake
-  pedal, both or neither. With the brake on, the gear buttons need it there too.
+  pedal, both or neither. With the brake on, the gear buttons need it there too. The brake isn't used with Hold brake to reverse.
 - A knob let go between two gears stays there, in neutral.
 - A worn gearbox makes the shifter slow and stiff. A broken one stays in neutral.
 - Shift gears with buttons: two buttons go through reverse, neutral and the gears one at a time, on any pattern, with no clutch or ring.

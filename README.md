@@ -74,7 +74,7 @@ Sideloader, the mod loader, is included.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
 4. Start the game. **MODS** in the main menu has the options and keys. While you play, they're in Settings > MODS. Options
-   that need a restart are greyed out there.
+   that need a restart are greyed out there. An option that another one turns off is greyed out too, and its description says why.
 
 To update, copy the new `scripts` folder over the old one, also over Real transmission (the old name). Your settings are kept.
 
@@ -126,7 +126,8 @@ key can be changed in MODS.
 - **Shift gears with buttons:** go up and down through the gears with two buttons instead of the lever, on any pattern, with no clutch or
   ring. Off by default.
 - **Ring for reverse and park:** off, the lever goes into a locked reverse, and the automatic's P and R, without holding the ring.
-- **Brake for reverse and park:** those places need the brake pedal held. With both on it takes both. Off by default.
+- **Brake for reverse and park:** those places need the brake pedal held. With both on it takes both. Not used with
+  Hold brake to reverse. Off by default.
 - **Hold brake to reverse:** holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
 - **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.
