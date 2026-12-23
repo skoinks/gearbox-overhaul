@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14
+
+- Shift patterns with four or more columns are wider, so the gears are further apart and easier to hit.
+
 ## 1.13
 
 - Ring for reverse and park: switch it off and the lever goes into reverse, and the automatic's P and R, without holding a second button.
