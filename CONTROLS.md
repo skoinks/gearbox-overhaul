@@ -95,7 +95,8 @@ The game's own gear keys and the AWD key don't change gear or range: the levers 
 | A | Engine |
 
 Letting go of LB goes back to the gearbox. **Stick moves place to place** makes a push send the knob to the next gear that way.
-**Shifter sensitivity sideways** and **up and down** set how far to push.
+**Shifter sensitivity sideways** and **up and down** set how far to push. The same push passes as many gears
+sideways on every truck.
 
 ## Steering wheel
 

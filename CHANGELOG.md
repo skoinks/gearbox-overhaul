@@ -3,6 +3,8 @@
 ## 1.14
 
 - Shift patterns with four or more columns are wider, so the gears are further apart and easier to hit.
+- With the stick or Mouse swipe, the lever's speed sideways follows how far apart the gears are. The same push passes as many gears on every
+  truck, so one sensitivity suits them all.
 
 ## 1.13
 

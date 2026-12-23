@@ -143,7 +143,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 |---|---|---|---|
 | Mouse swipe | Off | No cursor while the clutch key is held: moving the mouse moves the lever. The AWD key picks which lever | On if dragging the knob with a cursor is too slow |
 | Stick moves place to place | Off | A push on the stick, or a swipe, sends the knob to the next place that way | On if you miss gears with the stick or Mouse swipe |
-| Shifter sensitivity sideways, up and down | 5 | How far the lever moves for a move of the stick or the mouse, from 1 to 10. Doesn't affect dragging | Lower if the lever overshoots, higher if it takes too long a move |
+| Shifter sensitivity sideways, up and down | 5 | How far the lever moves for a move of the stick or the mouse, from 1 to 10. The same push passes as many gears sideways on every truck. Doesn't affect dragging | Lower if the lever overshoots, higher if it takes too long a move |
 | Lever switch button | Right stick | With the clutch held on a controller, this button moves the stick to the next lever | Left stick or Off if you press it by accident |
 | AWD button reaches low range | On | On a controller, pressing AWD again soon after goes on from 4H to N and then low range | Off if you end up in N or low range by accident |
 
