@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.12
+
+- Fixed the mod not working when another mod's loader starts it early, for example in a setup with Spotter. Thanks to Ruby_ for reporting
+  it and testing the fix.
+- The shifter no longer disappears until you press the clutch key again.
+- The lever no longer slips out of gear from a tiny move of the mouse or stick. Taking it out needs a definite push, and a lever let go
+  almost in a gear goes in.
+- With **Stick moves place to place**, letting go of the clutch key while the lever is still moving no longer drops you in neutral.
+- With **Automatic**, a gear picked with the shift buttons no longer jumps back to D when you hold the clutch key.
+- Going into forklift mode with the clutch key held no longer leaves the lever held.
+
 ## 1.11
 
 - Real gearboxes: each of the game's 120 trucks gets the number of gears, their spacing and the shift pattern of its real gearbox. Off by
