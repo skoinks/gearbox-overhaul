@@ -4,6 +4,8 @@
 
 - Ring for reverse and park: switch it off and the lever goes into reverse, and the automatic's P and R, without holding a second button.
 - Brake for reverse and park: those places need the brake pedal held, like in a real automatic. Off by default.
+- Stall in high gears: a gear too high for the speed stalls the engine. First gear and low range don't. It works with Next Gen Gameplay too,
+  where its clutch would keep the engine going in any gear. Off by default.
 
 ## 1.12
 

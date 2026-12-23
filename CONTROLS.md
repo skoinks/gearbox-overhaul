@@ -29,6 +29,9 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 **Driving**
 - Clutch: with a gear in and the clutch up, the engine holds the truck on a slope, pulls away at idle, lurches if it starts in
   gear and stalls if you brake to a stop.
+- Stall in high gears: with the clutch up, the engine stalls when the truck stays too slow for the gear for a second. That's about 2 km/h in a
+  usual second gear and more in taller ones. First, reverse and low range don't stall this way, and neither does an automatic. Works with Next
+  Gen Gameplay too, where the clutch or neutral lets the throttle start the engine again. Off by default.
 - Engine braking downhill.
 - Shift momentum: the truck carries its speed through a shift.
 - Money shift damage: a gear too low for your speed damages the transmission.

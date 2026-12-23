@@ -130,12 +130,15 @@ key can be changed in MODS.
 - **Hold brake to reverse:** holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
 - **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.
+- **Stall in high gears:** with the clutch up, the engine stalls when the truck is too slow for the gear. First and low range don't. Off by
+  default.
 - **Clutch**, **Engine braking**, **Money shift damage** and the rest switch single features off.
 
 ## With Next Gen Gameplay
 
 Set Next Gen Gameplay's gearbox to **Mod gearbox** and switch on **Next Gen Gameplay support** here. This mod then only picks the
-gears, the range and the transfer case, and Next Gen Gameplay does the clutch, the engine and the rest. Its dial counts low and high
+gears, the range and the transfer case, and Next Gen Gameplay does the clutch, the engine and the rest. Its clutch slips to keep the engine
+going in every gear. Switch on **Stall in high gears** to have it only do that in first and low range. Its dial counts low and high
 gears as one list, so high 2 on a 6-speed shows as 8.
 
 ## For modders
