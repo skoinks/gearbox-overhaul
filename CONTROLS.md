@@ -31,7 +31,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
   gear and stalls if you brake to a stop.
 - Stall in high gears: with the clutch up, the engine stalls when the truck stays too slow for the gear for a second. That's about 2 km/h in a
   usual second gear and more in taller ones. First, reverse and low range don't stall this way, and neither does an automatic. Works with Next
-  Gen Gameplay too, where the clutch or neutral lets the throttle start the engine again. Off by default.
+  Gen Gameplay too, where the clutch or neutral lets the throttle start the engine again. On by default.
 - Engine braking downhill.
 - Shift momentum: the truck carries its speed through a shift.
 - Money shift damage: a gear too low for your speed damages the transmission.
@@ -48,7 +48,8 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - Modded trucks get the same, or only the low range with Rework modded trucks' gears off.
 
 **Other**
-- Next Gen Gameplay support: this mod picks the gears and Next Gen Gameplay does the driving.
+- Next Gen Gameplay support: this mod picks the gears and Next Gen Gameplay does the driving. In its menu, set the gearbox to Mod
+  gearbox and Driven with to Pad or Keyboard, and leave its Clutch without a key.
 - For modders: a pattern designer, a sample gearbox file and a guide. A truck can have its own pattern, its own transfer case
   lever, a second lever with its own ratios, and a third lever.
 

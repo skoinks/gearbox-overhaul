@@ -5,11 +5,15 @@
 - Ring for reverse and park: switch it off and the lever goes into reverse, and the automatic's P and R, without holding a second button.
 - Brake for reverse and park: those places need the brake pedal held, like in a real automatic. Off by default.
 - Stall in high gears: a gear too high for the speed stalls the engine. First gear and low range don't. It works with Next Gen Gameplay too,
-  where its clutch would keep the engine going in any gear. Off by default.
+  where its clutch would keep the engine going in any gear. On by default.
 - Options that another one turns off are greyed out in the menu, and their descriptions say why. For example, Next Gen Gameplay support greys
   out Engine braking.
 - Real gearboxes is now on by default, also for you if you never changed it. The game's trucks can get another number of gears and another
   shift pattern. Switch it off in the main menu's MODS and restart to go back.
+- The guide for Next Gen Gameplay now says to set its Driven with to Pad or Keyboard. On Wheel pedals, where it starts, it refuses every gear
+  picked with this mod.
+- Fixed with Next Gen Gameplay: a 16-speed or 18-speed with low range had more gears than it can read, so none worked. With Next Gen Gameplay
+  support on, those now have one long range that starts as low.
 
 ## 1.12
 

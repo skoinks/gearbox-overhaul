@@ -140,10 +140,18 @@ key can be changed in MODS.
 
 ## With Next Gen Gameplay
 
-Set Next Gen Gameplay's gearbox to **Mod gearbox** and switch on **Next Gen Gameplay support** here. This mod then only picks the
-gears, the range and the transfer case, and Next Gen Gameplay does the clutch, the engine and the rest. Its clutch slips to keep the engine
-going in every gear. Switch on **Stall in high gears** to have it only do that in first and low range. Its dial counts low and high
-gears as one list, so high 2 on a 6-speed shows as 8.
+1. In Next Gen Gameplay's menu, set the gearbox to **Mod gearbox**.
+2. On its Controls tab, set **Driven with** to **Pad** or **Keyboard**. It starts on Wheel pedals, and then it refuses every gear you pick
+   with this mod.
+3. Leave its own **Clutch** without a key and **Require clutch** off, as they start. Use this mod's clutch key.
+4. In this mod's options, switch on **Next Gen Gameplay support** and restart the game.
+
+This mod then only picks the gears, the range and the transfer case, and Next Gen Gameplay does the engine and the rest. By itself it slips
+the clutch to keep the engine going in every gear. **Stall in high gears**, on by default, leaves that to first and low range. Its dial counts
+low and high gears as one list, so high 2 on a 6-speed shows as 8.
+
+It can't read a gearbox with more than 30 gears, so trucks with 16 or more get no low range with it. With a gearbox that has low range, their
+own gears start that low.
 
 ## For modders
 
