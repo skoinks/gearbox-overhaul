@@ -1,10 +1,10 @@
 # Real gearboxes
 
-With **Real gearboxes** on, each of the game's 120 trucks gets the number of gears, their spacing and the shift pattern of its real gearbox.
+**Real gearboxes** is on by default. Each of the game's 120 trucks gets the number of gears, their spacing and the shift pattern of its real gearbox.
 
-1. In the main menu, open MODS > Gearbox Overhaul and switch on **Real gearboxes**.
-2. Leave **Shift pattern** on The truck's own. A pattern picked there replaces the real one, and the gears stay.
-3. Restart the game.
+To switch it off, open MODS > Gearbox Overhaul in the main menu, turn off **Real gearboxes** and restart the game.
+
+To get the real patterns, leave **Shift pattern** on The truck's own. A pattern picked there replaces the real one, and the gears stay.
 
 - The slowest and the fastest gear keep the speed of the gearbox you fitted in the garage. The gears between are spaced like the real ones.
 - Low range is still up to the gearbox you fitted. Trucks with more than 18 gears and the Kirovets K-700 have no low range lever: with a

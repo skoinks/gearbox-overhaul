@@ -8,6 +8,8 @@
   where its clutch would keep the engine going in any gear. Off by default.
 - Options that another one turns off are greyed out in the menu, and their descriptions say why. For example, Next Gen Gameplay support greys
   out Engine braking.
+- Real gearboxes is now on by default, also for you if you never changed it. The game's trucks can get another number of gears and another
+  shift pattern. Switch it off in the main menu's MODS and restart to go back.
 
 ## 1.12
 

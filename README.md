@@ -29,9 +29,11 @@ game loads, including the ones on modded trucks.
 
 ![What each of the game's gears becomes](images/controls.png)
 
-- **Same gearbox, same number of gears,** unless you turn on [Real gearboxes](#real-gearboxes). A 4-speed gets a 4-speed shifter
-  and an 8-speed gets an 8-speed shifter. The slowest and the fastest gear keep their speed. The ones between are spaced evenly: each is
-  the same number of times faster than the last.
+- **The game's trucks get their real number of gears.** See [Real gearboxes](#real-gearboxes). The slowest and the fastest gear keep the
+  speed of the gearbox you fitted.
+- **Modded trucks keep their number of gears.** A 4-speed gets a 4-speed shifter and an 8-speed gets an 8-speed shifter. The gears between the
+  slowest and the fastest are spaced evenly: each is the same number of times faster than the last. The game's trucks get this too with
+  Real gearboxes off.
 - **High is gone as a separate gear.** If the gearbox had it, the top gear is an overdrive, 20% faster than the one below.
 - **L-, L and L+ are gone too.** In their place, the transfer case has a low range with every gear in it.
 - **The diff lock works in any gear,** not only in the lowest.
@@ -54,7 +56,8 @@ MODS and restart the game.
 
 **Real gearboxes** gives each of the game's 120 trucks the number of gears, their spacing and the shift pattern of its real gearbox. The
 Western Star 6900 TwinSteer gets a Fuller 18-speed with a range and a splitter, the ANK MK38 an Allison automatic, and the Kirovets K-700
-its three levers. It's off by default: switch it on in the main menu's MODS and restart the game.
+its three levers. It's on by default. To keep each truck's number of gears from the game, switch it off in the main menu's MODS and restart
+the game.
 
 You can also pick the gearbox for any truck yourself, modded ones too, with one line in a text file.
 
@@ -112,7 +115,7 @@ same gears again, 2.61 times slower.
 ## Shift patterns
 
 **Shift pattern** in the MODS screen puts one of the nine patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
-the pattern a modder made for that truck, or its real one with **Real gearboxes** on.
+the pattern a modder made for that truck, or its real one unless **Real gearboxes** is off.
 
 **Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring, unless you change that in the options.
 
