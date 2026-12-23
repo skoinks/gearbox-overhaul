@@ -125,33 +125,88 @@ key can be changed in MODS.
 
 ## Options
 
-- **Mouse swipe:** no cursor while the clutch key is held. Moving the mouse moves the lever, and the AWD key picks which lever.
-- **Shift gears with buttons:** go up and down through the gears with two buttons instead of the lever, on any pattern, with no clutch or
-  ring. Off by default.
-- **Ring for reverse and park:** off, the lever goes into a locked reverse, and the automatic's P and R, without holding the ring.
-- **Brake for reverse and park:** those places need the brake pedal held. With both on it takes both. Not used with
-  Hold brake to reverse. Off by default.
-- **Hold brake to reverse:** holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
-- **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
-- **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.
-- **Stall in high gears:** with the clutch up, the engine stalls when the truck is too slow for the gear. First and low range don't. Off by
-  default.
-- **Clutch**, **Engine braking**, **Money shift damage** and the rest switch single features off.
+They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while you play. Two need a restart: **Real gearboxes** and
+**Rework modded trucks' gears**. Restart after changing **Next Gen Gameplay support** too.
+
+**Shifter**
+
+| Option | Default | What it does | When to use it |
+|---|---|---|---|
+| Shift pattern | The truck's own | Which pattern the lever moves in. A pattern picked here goes on every truck | Leave it for the real or usual pattern. Pick Automatic or Sequential for easier driving |
+| Ring for reverse and park | On | A locked reverse, and the Automatic's P and R, need the ring held (Z, the right mouse button, or clutch + X) | Off if you don't want a second button for reverse |
+| Brake for reverse and park | Off | The same places need the brake pedal held. With the ring on too, both | On for a brake lock like a real automatic's. Not used with Hold brake to reverse |
+| Real gearboxes | On | The game's trucks get the number of gears and the pattern of their real gearbox | Off to keep the number of gears each truck has in the game |
+
+**Moving the lever**
+
+| Option | Default | What it does | When to use it |
+|---|---|---|---|
+| Mouse swipe | Off | No cursor while the clutch key is held: moving the mouse moves the lever. The AWD key picks which lever | On if dragging the knob with a cursor is too slow |
+| Stick moves place to place | Off | A push on the stick, or a swipe, sends the knob to the next place that way | On if you miss gears with the stick or Mouse swipe |
+| Shifter sensitivity sideways, up and down | 5 | How far the lever moves for a move of the stick or the mouse, from 1 to 10. Doesn't affect dragging | Lower if the lever overshoots, higher if it takes too long a move |
+| Lever switch button | Right stick | With the clutch held on a controller, this button moves the stick to the next lever | Left stick or Off if you press it by accident |
+| AWD button reaches low range | On | On a controller, pressing AWD again soon after goes on from 4H to N and then low range | Off if you end up in N or low range by accident |
+
+**Easier shifting**
+
+| Option | Default | What it does | When to use it |
+|---|---|---|---|
+| Shift gears with buttons | Off | Two buttons go up and down through the gears, with no clutch or ring, on any pattern | On for paddles or quick shifting. The lever still works |
+| Hold brake to reverse | Off | Holding the brake when stopped goes into reverse, and the brake then drives backwards. Hold the throttle when stopped to go forward | On to back up as in the normal game |
+
+**Driving**
+
+| Option | Default | What it does | When to use it |
+|---|---|---|---|
+| Clutch | On | In gear with the clutch up, the engine holds the truck on a slope, pulls away at idle, and stalls if you brake to a stop | Off for gears without stalling. The clutch key still works the lever |
+| Stall in high gears | On | The engine stalls if the truck stays too slow for the gear for a second. First gear, reverse and low range don't stall this way | Off if you want to pull away in any gear |
+| Progressive pedals | On | On a keyboard, throttle and brake build up over a moment | Off for full throttle at once. No effect on a controller or wheel |
+| Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
+| Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
+
+With the **Automatic** pattern, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.
+
+**Damage and modded trucks**
+
+| Option | Default | What it does | When to use it |
+|---|---|---|---|
+| Money shift damage | On | Shifting into a gear too low for your speed damages the gearbox | Off while you learn the shifter |
+| Towing damage | On | Towing a truck with its engine off wears its gearbox, fast if it's in gear | Leave it on and put the truck's transfer case in N before towing, or switch it off |
+| Rework modded trucks' gears | On | Modded trucks get evenly spaced gears, like the game's own | Off to keep the gears the modder made. They still get low range |
+| Next Gen Gameplay support | Off | This mod only picks the gears, and Next Gen Gameplay does the driving | On only with that mod. See [below](#with-next-gen-gameplay) |
+
+**Keys:** the ring, the second switch, gear up, gear down, automatic on or off, and picking the lever before the clutch can be changed on the
+same screen.
+[Features and controls](CONTROLS.md) lists them all.
 
 ## With Next Gen Gameplay
 
-1. In Next Gen Gameplay's menu, set the gearbox to **Mod gearbox**.
-2. On its Controls tab, set **Driven with** to **Pad** or **Keyboard**. It starts on Wheel pedals, and then it refuses every gear you pick
-   with this mod.
-3. Leave its own **Clutch** without a key and **Require clutch** off, as they start. Use this mod's clutch key.
-4. In this mod's options, switch on **Next Gen Gameplay support** and restart the game.
+**In this mod:** switch on **Next Gen Gameplay support** and restart the game.
 
-This mod then only picks the gears, the range and the transfer case, and Next Gen Gameplay does the engine and the rest. By itself it slips
-the clutch to keep the engine going in every gear. **Stall in high gears**, on by default, leaves that to first and low range. Its dial counts
-low and high gears as one list, so high 2 on a 6-speed shows as 8.
+**In Next Gen Gameplay's menu:**
 
-It can't read a gearbox with more than 30 gears, so trucks with 16 or more get no low range with it. With a gearbox that has low range, their
-own gears start that low.
+| Tab | Setting | Set it to | Why |
+|---|---|---|---|
+| Gearbox | Gearbox | **Mod gearbox** | Needed |
+| Controls | Driven with | **Pad** or **Keyboard** | Needed. On Wheel pedals, the default, it refuses every gear you pick with this mod |
+| Gearbox | Ignore shifter | Off | Needed. On, it refuses them too |
+| Gearbox | Require clutch | Off | It doesn't see this mod's clutch, so every shift would count as one without it |
+| Controls | Clutch | No key | Use this mod's clutch key |
+| Controls | Gear up, Gear down, Neutral, Reverse, D | No key | They change gear without moving the lever, so the two no longer match |
+| Gearbox | H shifter | Off | For its own gear keys only |
+| Gearbox | Back to D | Never | This mod's lever picks the gear |
+| Gearbox | Creep in held gear | Your choice | On to pull away at idle, as with this mod's Clutch. The engine then stalls if the truck is stuck in gear |
+
+Ignore shifter, Require clutch, Clutch, H shifter and Back to D start that way. The rest of its settings are up to you.
+
+**What changes:**
+
+- Next Gen Gameplay does the engine and the clutch. These options here do nothing and are greyed out: Hold brake to reverse, Progressive
+  pedals, Engine braking, Shift momentum, Money shift damage and Towing damage.
+- By itself it slips the clutch to keep the engine going in every gear. **Stall in high gears** leaves that to first and low range.
+- Its dial counts low and high gears as one list, so high 2 on a 6-speed shows as 8.
+- It can't read a gearbox with more than 30 gears, so trucks with 16 or more get no low range. With a gearbox that has low range, their own
+  gears start that low.
 
 ## For modders
 
