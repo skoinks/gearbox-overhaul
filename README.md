@@ -242,7 +242,7 @@ Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `D
 Free to use. Please don't reupload or modify it. Patterns you draw with the designer are yours to ship in your mods. The source code is
 not included.
 
-See also [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Tank Tracks](https://github.com/skoinks/tank-tracks) and
-[Sideloader](https://github.com/skoinks/sideloader).
+See also [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Walk Around](https://github.com/skoinks/walk-around),
+[Tank Tracks](https://github.com/skoinks/tank-tracks) and [Sideloader](https://github.com/skoinks/sideloader).
 
 Not affiliated with Saber Interactive or Focus Entertainment.
