@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.13
+
+- Ring for reverse and park: switch it off and the lever goes into reverse, and the automatic's P and R, without holding a second button.
+- Brake for reverse and park: those places need the brake pedal held, like in a real automatic. Off by default.
+
 ## 1.12
 
 - Fixed the mod not working when another mod's loader starts it early, for example in a setup with Spotter. Thanks to Ruby_ for reporting

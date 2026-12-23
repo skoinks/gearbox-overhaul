@@ -114,7 +114,7 @@ same gears again, 2.61 times slower.
 **Shift pattern** in the MODS screen puts one of the nine patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
 the pattern a modder made for that truck, or its real one with **Real gearboxes** on.
 
-**Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring.
+**Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring, unless you change that in the options.
 
 **Any other pattern can shift by itself too.** Press Numpad * (D-pad left + RB on a controller) and the truck does the shifting, with an A
 beside the gear. Shift by hand at any time, with the lever or the buttons, and you have it back. It's off each time you get in a truck. The
@@ -125,6 +125,8 @@ key can be changed in MODS.
 - **Mouse swipe:** no cursor while the clutch key is held. Moving the mouse moves the lever, and the AWD key picks which lever.
 - **Shift gears with buttons:** go up and down through the gears with two buttons instead of the lever, on any pattern, with no clutch or
   ring. Off by default.
+- **Ring for reverse and park:** off, the lever goes into a locked reverse, and the automatic's P and R, without holding the ring.
+- **Brake for reverse and park:** those places need the brake pedal held. With both on it takes both. Off by default.
 - **Hold brake to reverse:** holding the brake when stopped goes into reverse. Off, you shift into reverse yourself.
 - **Stick moves place to place:** a push on the stick, or a swipe, sends the knob to the next gear that way.
 - **Shifter sensitivity sideways** and **up and down:** how far to move the stick or the mouse.

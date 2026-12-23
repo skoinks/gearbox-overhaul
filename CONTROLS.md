@@ -13,6 +13,8 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - Automatic: P R N D 3 2 1. D shifts by itself and shifts down when floored. 3, 2 and 1 hold it to that many gears. P holds
   the truck without the handbrake. It creeps in D and R.
 - Gates: a ring to hold for reverse or a range, stiff gates and one-way gates, depending on the pattern.
+- Ring for reverse and park, and Brake for reverse and park: what a locked reverse and the automatic's P and R need. The ring, the brake
+  pedal, both or neither. With the brake on, the gear buttons need it there too.
 - A knob let go between two gears stays there, in neutral.
 - A worn gearbox makes the shifter slow and stiff. A broken one stays in neutral.
 - Shift gears with buttons: two buttons go through reverse, neutral and the gears one at a time, on any pattern, with no clutch or ring.
@@ -53,7 +55,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 |---|---|
 | Left Shift (hold) | The clutch. The cursor comes up so you can drag the levers |
 | Left mouse button | Drag a lever's knob: the shifter, the transfer case or any other lever the truck has |
-| Z, or the right mouse button | Hold the ring (reverse ring, range ring, the automatic's P and R). On a pattern with a switch and no ring, switches it |
+| Z, or the right mouse button | Hold the ring (reverse ring, range ring, the automatic's P and R). On a pattern with a switch and no ring, or with Ring for reverse and park off, switches it |
 | H | The second switch |
 | Numpad + / Numpad - | Gear up / gear down, with Shift gears with buttons on. On the Automatic: P, R, N, D |
 | Numpad * | Automatic on or off |
