@@ -38,6 +38,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - Towing damage: a truck towed with its engine off wears its gearbox unless its transfer case is in N.
 - Progressive pedals on a keyboard.
 - The engine sound follows the revs.
+- Gearbox and axle sound: a gearbox whine with the engine's revs, and an axle and transfer case whine with speed. Off, Quiet, Normal or Loud.
 - In forklift mode the clutch key works the forks and the game's automatic drives. Your gear goes back in after.
 
 **Gears** (sr_gearbox.asi)

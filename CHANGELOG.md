@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.18
+
+- Gearbox and axle sound: the gearbox whines with the engine's revs, louder in low gears and under load, and the axles and the transfer case
+  whine with speed. Russian trucks have the louder gearbox. Off, Quiet, Normal or Loud. Not used with Next Gen Gameplay support.
+- The engine's sound rises and falls more with the revs, and shifting up is no longer louder in higher gears.
+- Automatic: the places are labelled left and right in turns, so the labels have more room.
+- The ENGINE button lights up in the same colour as the game's AWD and diff lock.
+- In MODS, a key can have any controller button, or any two pressed together, B, X, View and the triggers too. The message that the game
+  uses a button is gone. On a key's row, hold left for the original button or right for none.
+
 ## 1.17
 
 - The same loader as Overdue Maintenance 1.17, whose new Controller buttons mod needs it. Nothing else has changed.

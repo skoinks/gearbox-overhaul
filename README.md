@@ -163,6 +163,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Progressive pedals | On | On a keyboard, throttle and brake build up over a moment | Off for full throttle at once. No effect on a controller or wheel |
 | Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
 | Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
+| Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. Russian trucks have the louder gearbox | Quiet, Loud or Off, to taste |
 
 With the **Automatic** pattern, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.
 
@@ -202,7 +203,7 @@ Ignore shifter, Require clutch, Clutch, H shifter and Back to D start that way. 
 **What changes:**
 
 - Next Gen Gameplay does the engine and the clutch. These options here do nothing and are greyed out: Hold brake to reverse, Progressive
-  pedals, Engine braking, Shift momentum, Money shift damage and Towing damage.
+  pedals, Engine braking, Shift momentum, Gearbox and axle sound, Money shift damage and Towing damage.
 - By itself it slips the clutch to keep the engine going in every gear. **Stall in high gears** leaves that to first and low range.
 - Its dial counts low and high gears as one list, so high 2 on a 6-speed shows as 8.
 - It can't read a gearbox with more than 30 gears, so trucks with 16 or more get no low range. With a gearbox that has low range, their own
