@@ -90,11 +90,11 @@ Hold the game's **Clutch** key (Left Shift, or LB) to shift. [Features and contr
 
 - **Mouse:** hold the clutch key and drag the knob. To the left of the shifter is the transfer case: 2H, 4H, N and L.
 - **Controller:** hold the clutch and move the right stick. Press the stick to move to the transfer case and back. The AWD button
-  switches 2H and 4H; pressed again soon after, it goes on to N and L. To lose less time without drive, pick the lever first: D-pad left +
+  (LB + X) switches 2H and 4H; pressed again soon after, it goes on to N and L. To lose less time without drive, pick the lever first: D-pad left +
   right stick press, and the clutch then goes straight to it.
 - **Steering wheel:** the game's gear inputs work. Low 1 to 3, Auto and High pick 1st to 5th, and High again goes up a gear.
 - **Ring and switches** (range, splitter, reverse ring): Z, or the right mouse button while the cursor is up. H is a second switch. On
-  a controller it's X or B with the clutch held.
+  a controller, hold the clutch and use the D-pad: up and down for the range, right and left for the splitter. Hold it down for the ring.
 
 With a gear in and the clutch up, the engine drives the wheels: it holds the truck on a slope, pulls away at idle and stalls if you
 brake to a stop. Shifting into a gear too low for your speed damages the transmission. In forklift mode the clutch key works the
@@ -106,8 +106,8 @@ On the transfer case, the small lever to the left of the shifter. In 4L (2L on a
 same gears again, 2.61 times slower.
 
 - **Mouse:** hold the clutch key and drag that lever down to 4L.
-- **Controller:** press X (AWD), then again soon after to go on to N and 4L. Or hold LB, press the right stick to switch levers and move
-  it to 4L.
+- **Controller:** hold LB and press X (AWD), then again soon after to go on to N and 4L. Or hold LB, press the right stick to switch
+  levers and move it to 4L.
 - **Steering wheel:** the AWD button, as on a controller.
 
 **No 4L or 2L on the lever?** That gearbox has no low range. Fit one that does, from the list in [How it works](#how-it-works).

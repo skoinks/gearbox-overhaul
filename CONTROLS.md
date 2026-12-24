@@ -79,20 +79,23 @@ The game's own gear keys and the AWD key don't change gear or range: the levers 
 
 ## Controller (Xbox names)
 
+For the game's default controller layout. In its other layouts the clutch, AWD, headlights and handbrake can be on other buttons.
+
 | Button | What it does |
 |---|---|
 | LB (hold) | The clutch. The right stick moves the lever |
-| LB + right stick press | Next lever: the gearbox, then the transfer case, then any others, then back. Lever switch button changes it to the left stick or turns it off |
+| LB + right stick press | Next lever: the gearbox, then the transfer case, then any others, then back. Lever switch button changes it to the left stick or turns it off. It's the left stick in the layout with the clutch on the right stick press |
 | D-pad left + right stick press | Picks the next lever before the clutch, so LB goes straight to it. The lever lights up |
-| X | AWD: switches 2H and 4H. Pressed again soon after, goes on to N and then L (turn this off with AWD button reaches low range) |
-| LB + X | Hold the ring, or the first switch |
-| LB + B | The second switch |
-| D-pad left + X / B | The same as LB + X / B, without the clutch |
+| LB + D-pad up / down | Range high / low, or the next and previous place of a lever |
+| LB + D-pad right / left | Splitter high / low |
+| LB + D-pad down (hold) | The ring, on patterns where reverse or park needs it |
+| LB + X | AWD: switches 2H and 4H. Pressed again soon after, goes on to N and then L (turn this off with AWD button reaches low range) |
+| D-pad left + X / B | The first and the second switch without the clutch |
 | D-pad left + Y / A | Gear up / gear down, with Shift gears with buttons on |
 | D-pad left + RB | Automatic on or off |
 | RT / LT | Throttle and brake |
 | RB | Handbrake |
-| A | Engine |
+| LB + A / B / Y | Engine, headlights, diff lock |
 
 Letting go of LB goes back to the gearbox. **Stick moves place to place** makes a push send the knob to the next gear that way.
 **Shifter sensitivity sideways** and **up and down** set how far to push. The same push passes as many gears

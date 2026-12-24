@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.15
+
+- Controller: the range and the splitter are on the D-pad with the clutch held. Up and down for the range, right and left for the splitter.
+  Hold it down for the reverse ring.
+- Fixed: on gearboxes with a range or a splitter, LB + X and LB + B did those instead of AWD and the headlights. They're the game's again.
+- Fixed: in the controller layout with the clutch on the right stick press, the same press switched levers. There it's the left stick now.
+
 ## 1.14
 
 - Fixed: the mods didn't load ("the game's way of opening files wasn't found") with a second ASI loader or another plugin that opens files.
