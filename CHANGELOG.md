@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.17
+
+- The same loader as Overdue Maintenance 1.17, whose new Controller buttons mod needs it. Nothing else has changed.
+
 ## 1.16
 
 - Fixed: with another plugin that gives the game its own `initial.pak`, such as Every Log Counts, that plugin's changes were lost, and a save
