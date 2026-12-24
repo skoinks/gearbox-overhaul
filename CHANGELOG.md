@@ -6,6 +6,7 @@
   Hold it down for the reverse ring.
 - Fixed: on gearboxes with a range or a splitter, LB + X and LB + B did those instead of AWD and the headlights. They're the game's again.
 - Fixed: in the controller layout with the clutch on the right stick press, the same press switched levers. There it's the left stick now.
+- Fixed: the range and splitter's label above the pattern was cut off, so the splitter's L or H didn't show.
 
 ## 1.14
 
