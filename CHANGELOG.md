@@ -7,7 +7,7 @@
 - The engine's sound rises and falls more with the revs, and shifting up is no longer louder in higher gears.
 - Automatic: the places are labelled left and right in turns, so the labels have more room.
 - The ENGINE button lights up in the same colour as the game's AWD and diff lock.
-- In MODS, a key can have any controller button, or any two pressed together, B, X, View and the triggers too. The message that the game
+- In MODS, a key can have almost any controller button, or two pressed together, B, X, View and the triggers too. The message that the game
   uses a button is gone. On a key's row, hold left for the original button or right for none.
 
 ## 1.17
