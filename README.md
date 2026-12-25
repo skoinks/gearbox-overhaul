@@ -166,7 +166,8 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 |---|---|---|---|
 | Clutch | On | In gear with the clutch up, the engine holds the truck on a slope, pulls away at idle, and stalls if you brake to a stop | Off for gears without stalling. The clutch key still works the lever |
 | Stall in high gears | On | The engine stalls if the truck stays too slow for the gear for a second. First gear, reverse and low range don't stall this way | Off if you want to pull away in any gear |
-| Stall and gear warnings | On | With the clutch key held, the gears too low for your speed are red on the lever. Picking one says so on the right of the screen. It also says when the engine is about to stall, and shows the game's mark when it has | Off for no warnings. The red gears need Money shift damage |
+| Stall warning | On | The game's dial with a falling needle shows when the engine is about to stall, and its mark over the cab when it has | Off for no warning |
+| Low gear warning | On | With the clutch key held, the gears too low for your speed are red on the lever. Picking one says so on the right of the screen | Off for no warning. Needs Money shift damage |
 | Progressive pedals | On | On a keyboard, throttle and brake build up over a moment | Off for full throttle at once. No effect on a controller or wheel |
 | Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
 | Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
