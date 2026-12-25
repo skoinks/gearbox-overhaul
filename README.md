@@ -45,10 +45,14 @@ Better gearboxes from the garage still matter: they have more or faster gears, a
 
 | Gearbox in the garage | Low range |
 |---|---|
-| Offroad, Highrange, Fine-tune, Highway, Freeway, Multipurpose, Advanced Special | Has low range |
+| Fine-tune | The slowest: 5 times slower than high range |
+| Offroad, Special Offroad, Advanced Special, SnowRunner | Slow: 4 times slower |
+| Highrange, Highway, Freeway, Multipurpose, Sport, Archaic | 2.61 times slower |
 | Stock, Balanced, Special, Custom | No low range |
 
-These are the game's own names. A modded gearbox gets low range if it has the game's low gear, unless it's named as a default one.
+Offroad and Fine-tune are for crawling, Highrange is for speed. These are the game's own names, and two trucks differ: the Highrange of
+the HIB Billert M816 and the Multipurpose of the Mack Defense M917 are 4 times slower. A modded gearbox gets low range if it has the game's
+low gear, unless it's named as a default one. With the game's L- it gets the slower one.
 To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** in the main menu's
 MODS and restart the game.
 
@@ -109,7 +113,7 @@ forks and the game's automatic drives.
 ## Where is low range?
 
 On the transfer case, the small lever to the left of the shifter. In 4L (2L on a truck without AWD) you have all the
-same gears again, 2.61 times slower.
+same gears again, 2.61 to 5 times slower. [How it works](#how-it-works) lists them.
 
 - **Mouse:** hold the clutch key and drag that lever down to 4L.
 - **Controller:** hold LB and press X (AWD), then again soon after to go on to N and 4L. Or hold LB, press the right stick to switch

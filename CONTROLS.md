@@ -44,8 +44,8 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 **Gears** (sr_gearbox.asi)
 - Every gearbox reworked as the game loads: evenly spaced gears, an overdrive top gear where it has High, and no random drops to
   neutral.
-- A real low range: the same gears again, 2.61 times slower, on gearboxes that have low gear in the game (not a truck's default
-  gearbox).
+- A real low range: the same gears again, slower, on gearboxes that have low gear in the game (not a truck's default gearbox).
+  5 times slower on Fine-tune, 4 on Offroad and others with the game's L-, 2.61 on the rest.
 - Modded trucks get the same, or only the low range with Rework modded trucks' gears off.
 
 **Other**
