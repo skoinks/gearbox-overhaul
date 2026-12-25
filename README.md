@@ -91,6 +91,9 @@ WINEDLLOVERRIDES="dinput8=n,b" %command%
 
 To update, copy the new `scripts` folder over the old one, also over Real transmission (the old name). Your settings are kept.
 
+`srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
+[Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
+
 To uninstall, delete `scripts\sr_gearbox.asi` and `scripts\srmods\real_transmission.srmod`. If you use no other Sideloader mods, delete
 `scripts\srloader.asi` and `scripts\srmods` too.
 
@@ -169,9 +172,11 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Clutch | On | In gear with the clutch up, the engine holds the truck on a slope, pulls away at idle, and stalls if you brake to a stop | Off for gears without stalling. The clutch key still works the lever |
+| Throttle starts the engine | Off | With the engine off, pressing the throttle starts it. After a stall, let go and press again | On if you don't want to press the engine key after a stall. With Clutch off the pedals always start it |
 | Stall in high gears | On | The engine stalls if the truck stays too slow for the gear for a second. First gear, reverse and low range don't stall this way | Off if you want to pull away in any gear |
 | Stall warning | On | The game's dial with a falling needle shows when the engine is about to stall, and its mark over the cab when it has | Off for no warning |
 | Low gear warning | On | With the clutch key held, the gears too low for your speed are red on the lever. Picking one says so on the right of the screen | Off for no warning. Needs Money shift damage |
+| Shifter vibration | Normal | The controller shakes once when a gear goes in, twice when it misses or jumps out, and while the gearbox grinds or the engine is about to stall. Off, Light, Normal or Strong | Light or Strong, to taste. Needs Vibration on in the game's settings |
 | Progressive pedals | On | On a keyboard, throttle and brake build up over a moment | Off for full throttle at once. No effect on a controller or wheel |
 | Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
 | Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
@@ -251,12 +256,16 @@ The `for_modders` folder in the zip has:
 
 Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `Documents\My Games\SnowRunner`.
 
+## My other mods
+
+- [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
+- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
+- [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
 ## Terms
 
 Free to use. Please don't reupload or modify it. Patterns you draw with the designer are yours to ship in your mods. The source code is
 not included.
-
-See also [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Walk Around](https://github.com/skoinks/walk-around),
-[Tank Tracks](https://github.com/skoinks/tank-tracks) and [Sideloader](https://github.com/skoinks/sideloader).
 
 Not affiliated with Saber Interactive or Focus Entertainment.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.20
+
+- Shifter vibration: a new option. The controller shakes once when a gear goes in, twice when it misses or jumps out, and while the gearbox
+  grinds or the engine is about to stall.
+- Throttle starts the engine: a new option, off by default. After a stall, let go of the throttle and press it again.
+
 ## 1.19
 
 - Sound, rebuilt: the engine is louder and set for each truck, and the gearbox, axles and turbo no longer cover it. Russian trucks have a

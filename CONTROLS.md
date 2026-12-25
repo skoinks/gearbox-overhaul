@@ -32,6 +32,9 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - Stall in high gears: with the clutch up, the engine stalls when the truck stays too slow for the gear for a second. That's about 2 km/h in a
   usual second gear and more in taller ones. First, reverse and low range don't stall this way, and neither does an automatic. Works with Next
   Gen Gameplay too, where the clutch or neutral lets the throttle start the engine again. On by default.
+- Throttle starts the engine: with the engine off, pressing the throttle starts it. After a stall, let go and press again. Off by default.
+- Shifter vibration: the controller shakes once when a gear goes in, twice when it misses or jumps out, and while the gearbox grinds or the
+  engine is about to stall. Off, Light, Normal or Strong.
 - Engine braking downhill.
 - Shift momentum: the truck carries its speed through a shift.
 - Money shift damage: a gear too low for your speed damages the transmission.
