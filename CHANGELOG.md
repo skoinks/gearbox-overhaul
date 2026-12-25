@@ -3,9 +3,10 @@
 ## 1.20
 
 - Synchros: a new option, on by default. Each gear needs a short push before it goes in, and a gear too low for your speed has to be forced.
-- Shifter vibration: a new option. On a controller you feel the gates, the synchros and the clutch, one shake for a gear and two taps for a
-  miss. It also shakes when the gearbox grinds or the engine is about to stall.
+- Shifter vibration: a new option. On a controller you feel the gates, the synchros, the clutch, the ring and the range switches, one shake for
+  a gear and two taps for a miss. It also shakes when the gearbox grinds or the engine is about to stall.
 - Throttle starts the engine: a new option, off by default. After a stall, let go of the throttle and press it again.
+- Fixed: a truck started in neutral for the first time got a small shove forward.
 - A message in the game when the new gears and low range can't work, such as on another version of the game.
 
 ## 1.19
