@@ -33,8 +33,10 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
   usual second gear and more in taller ones. First, reverse and low range don't stall this way, and neither does an automatic. Works with Next
   Gen Gameplay too, where the clutch or neutral lets the throttle start the engine again. On by default.
 - Throttle starts the engine: with the engine off, pressing the throttle starts it. After a stall, let go and press again. Off by default.
-- Shifter vibration: the controller shakes once when a gear goes in, twice when it misses or jumps out, and while the gearbox grinds or the
-  engine is about to stall. Off, Light, Normal or Strong.
+- Synchros: each gear needs a short push before it goes in, longer the further its speed is from the last gear's. A gear too low for your
+  speed has to be forced for about a second. Let go too early and you're in neutral. On by default.
+- Shifter vibration: on a controller you feel the gates, the synchros and the clutch coming up. One shake when a gear goes in, two taps when
+  it misses or jumps out. It also shakes when the gearbox grinds or the engine is about to stall. Off, Light, Normal or Strong.
 - Engine braking downhill.
 - Shift momentum: the truck carries its speed through a shift.
 - Money shift damage: a gear too low for your speed damages the transmission.
