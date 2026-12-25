@@ -6,6 +6,7 @@
 - Shifter vibration: a new option. On a controller you feel the gates, the synchros and the clutch, one shake for a gear and two taps for a
   miss. It also shakes when the gearbox grinds or the engine is about to stall.
 - Throttle starts the engine: a new option, off by default. After a stall, let go of the throttle and press it again.
+- A message in the game when the new gears and low range can't work, such as on another version of the game.
 
 ## 1.19
 

@@ -254,8 +254,8 @@ The `for_modders` folder in the zip has:
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
   `Sources\Bin\scripts`.
 - **The mod is missing:** the message at startup says why. After a game update, it may need an update too.
-- **The lever works, but there is no low range and the gears are the game's own:** open `sr_gearbox.log`. If it says `not the game build this
-  was made for`, your game is another version than the current Steam one. Update the game. The gears need that exact version.
+- **The lever works, but there is no low range and the gears are the game's own:** the gears need the current Steam version of the game,
+  and a message says so when you start driving. If yours is another version, update it. `sr_gearbox.log` has the details.
 
 Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `Documents\My Games\SnowRunner`.
 
