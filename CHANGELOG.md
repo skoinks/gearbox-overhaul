@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.19
+
+- Sound, rebuilt: the engine is louder and set for each truck, and the gearbox, axles and turbo no longer cover it. Russian trucks have a
+  clear gearbox whine, the rest mostly the transfer case.
+- Turbo sound: a new option. Off, Quiet, Normal or Loud. Before, no option changed the turbo.
+- Low range is slower on Offroad and Fine-tune: 4 and 5 times slower than high range. Highrange stays at 2.61.
+- Stall warning: the game's dial with the falling needle shows when the engine is about to stall, and a mark shows when it has. It can be
+  switched off.
+- Low gear warning: with the clutch key held, the gears too low for your speed are red, and picking one says so. It can be switched off.
+- Towing damage no longer counts trucks carried on a trailer or other players' trucks.
+- Fixed: letting go of the fork key in forklift mode could damage the gearbox.
+- Fixed: the gears remembered for one save could overwrite another's.
+- Your own gearbox files: a truck can use a gearbox from any of them, and a mistake on one line no longer stops the rest.
+- Fixed: the mods didn't load with some versions of `initial.pak` rebuilt by other mods, with the message "not back to back with the entry
+  before it". Next Gen Graphics is likely one of them.
+- If one mod fails or two clash, the others keep working.
+- The README has the launch options for Linux and Steam Deck.
+
 ## 1.18
 
 - Gearbox and axle sound: the gearbox whines with the engine's revs, louder in low gears and under load, and the axles and the transfer case
