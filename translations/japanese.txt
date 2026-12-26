@@ -1,0 +1,558 @@
+Japanese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+メインメニューの「MOD」でのみ変更できます。
+
+[core 2]
+Press a key
+キーを押す
+
+[core 3]
+or
+または
+
+[core 4]
+D-pad up
+十字キー上
+
+[core 5]
+D-pad down
+十字キー下
+
+[core 6]
+D-pad left
+十字キー左
+
+[core 7]
+D-pad right
+十字キー右
+
+[core 8]
+left stick
+左スティック
+
+[core 9]
+right stick
+右スティック
+
+[core 10]
+Cross
+×ボタン
+
+[core 11]
+Circle
+○ボタン
+
+[core 12]
+Square
+□ボタン
+
+[core 13]
+Triangle
+△ボタン
+
+[core 14]
+The same key is also {1}.
+同じキーが「{1}」にも使われています。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+左右でキーボードかコントローラーを選び、押して変更します。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
+
+[core 17]
+To change the controller button
+コントローラーのボタンの変更:
+
+[core 18]
+Press a button
+ボタンを押す
+
+[core 19]
+Keyboard
+キーボード
+
+[core 20]
+Controller
+コントローラー
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Modがありません。.srmodファイルをscripts/srmodsフォルダーに入れて、ゲームを再起動してください。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+新しいボタンを押します。2つ同時の場合は、1つ目を押したまま2つ目を押します。何も押さずに待つと元のままです。この行で左を長押しすると初期設定に戻り、右を長押しすると割り当てなしになります。
+
+[core 23]
+The same controller button is also {1}.
+同じコントローラーのボタンが「{1}」にも使われています。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+トラックの外でのみ働くので、運転中に別の操作をするボタンも使えます。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+単独のボタンを割り当てると、運転中はそのボタンの本来の操作ができなくなります。
+
+[core 26]
+Can't use {1}
+{1}は使えません
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 28]
+type
+入力
+
+[core 29]
+delete
+削除
+
+[core 30]
+space
+スペース
+
+[core 31]
+capital
+大文字
+
+[core 32]
+done
+完了
+
+[core 33]
+cancel
+キャンセル
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+対応がオンの間は、Next Gen Gameplayがこれを行います。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は使われません。
+
+[core 36]
+Needs Clutch on.
+「クラッチ」をオンにする必要があります。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+「クラッチ」か「Next Gen Gameplay対応」をオンにする必要があります。
+
+[core 38]
+Needs Stall in high gears on.
+「高いギアでのエンスト」をオンにする必要があります。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「クラッチ」がオフの間は、常にペダルでエンジンがかかります。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 41]
+Not used with the Automatic shift pattern.
+シフトパターンが「オートマチック」のときは使われません。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+シフトパターンが「オートマチック」で「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 43]
+Needs Money shift damage on.
+「オーバーレブのダメージ」をオンにする必要があります。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「ブレーキ長押しでバック」がオンの間は使われません。
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+オートマとギアセレクターの代わりに、レバーで操作するマニュアルギアボックスです。クラッチキーを押したまま、マウスでレバーのノブをドラッグします。ギアはHシフター、AWDとローレンジはトランスファーのレバーです。オン/オフを切り替えたらゲームを再起動してください。
+
+[real_transmission 3]
+The truck's own
+トラック専用
+
+[real_transmission 4]
+Shift pattern
+シフトパターン
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+「トラック専用」は、通常のHかそのトラックに合わせたパターンです。ほかのパターンはすべてのトラックに適用されます。レンジやリングはZキーかマウスの右ボタン、コントローラーではクラッチキーを押したままXで操作します。
+
+[real_transmission 6]
+Ring for reverse and park
+バックとパーキングのリング
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+バックにロックがあるパターンと「オートマチック」のPとRでは、リングを引いておく必要があります。Zキーかマウスの右ボタン、コントローラーではクラッチキーを押したままXです。オフの場合は、リングなしでレバーが入ります。
+
+[real_transmission 8]
+Brake for reverse and park
+バックとパーキングのブレーキ
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+同じ位置に入れるとき、ブレーキペダルを踏んでおく必要があります。リングもオンなら両方が必要です。「ブレーキ長押しでバック」とは併用できません。
+
+[real_transmission 10]
+Real gearboxes
+実車のギアボックス
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+ゲーム内の各トラックが、実車のギアボックスと同じ段数とシフトパターンになります。オフの場合はゲームの段数のままです。「シフトパターン」で選んだパターンが優先されます。ゲームの再起動後に反映されます。
+
+[real_transmission 12]
+Mouse swipe
+マウススワイプ
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+クラッチキーを押している間はカーソルが消え、マウスの動きでレバーが動きます。クラッチキーを押す前か押している間にAWDキーでレバーを選びます。ギアボックス、トランスファー、パターンのその他のレバーの順です。
+
+[real_transmission 14]
+Stick moves place to place
+スティックで1つずつ移動
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+コントローラーや「マウススワイプ」で、一度倒すとノブがその方向の次の位置に移ります。倒し続けるとさらに次へ進みます。オフの場合、ノブはスティックやマウスの動きに従います。
+
+[real_transmission 16]
+Shifter sensitivity sideways
+シフターの感度（左右）
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+スティックや「マウススワイプ」でレバーが左右に動く量です。低いほど大きく動かす必要があります。
+
+[real_transmission 18]
+Shifter sensitivity up and down
+シフターの感度（上下）
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+スティックや「マウススワイプ」でレバーが上下に動く量です。低いほど大きく動かす必要があります。
+
+[real_transmission 20]
+Right stick
+右スティック
+
+[real_transmission 21]
+Left stick
+左スティック
+
+[real_transmission 22]
+Off
+オフ
+
+[real_transmission 23]
+Lever switch button
+レバー切り替えボタン
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+コントローラーでクラッチキーを押したままこのボタンを押すと、スティックで動かすレバーが切り替わります。ギアボックス、トランスファー、パターンのその他のレバーの順です。
+
+[real_transmission 25]
+AWD button reaches low range
+AWDボタンでローレンジ
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+コントローラーでAWDボタンを続けて押すと、4Hからニュートラル、ローレンジへと進みます。オフの場合は2Hと4Hだけを切り替えます。
+
+[real_transmission 27]
+Light
+弱
+
+[real_transmission 28]
+Normal
+標準
+
+[real_transmission 29]
+Strong
+強
+
+[real_transmission 30]
+Shifter vibration
+シフターの振動
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+ゲート、シンクロ、クラッチの感触がコントローラーに伝わります。ギアが入ると1回、入り損ねると2回振動します。ギア鳴りやエンスト寸前にも振動します。ゲーム本体の設定で「振動」をオンにする必要があります。
+
+[real_transmission 32]
+Shift gears with buttons
+ボタンで変速
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+レバーの代わりに2つのボタンでギアを上げ下げします。どのパターンでも使え、クラッチやリングは不要です。バックにはほぼ停車しているときだけ入ります。ボタンは「シフトアップ」と「シフトダウン」の行で設定します。
+
+[real_transmission 34]
+Hold brake to reverse
+ブレーキ長押しでバック
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+停車中にブレーキを踏み続けるとバックに入ります。その間はブレーキで後退し、アクセルで減速します。停車中にアクセルを踏み続けると前進に戻ります。オフの場合は自分でバックに入れます。
+
+[real_transmission 36]
+Clutch
+クラッチ
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+クラッチキーがクラッチとして働きます。ギアを入れてキーを離していると、坂ではエンジンが車体を支え、アイドリングで発進します。ギアを入れたままエンジンをかけると車体が飛び出し、停車するとエンストします。Next Gen Gameplayと使うときはこのクラッチキーを使い、そちらのメニューのClutchにはキーを割り当てないでください。
+
+[real_transmission 38]
+Throttle starts the engine
+アクセルでエンジン始動
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+エンジンが止まっているときにアクセルを踏むと始動します。エンスト後は、アクセルを離してからもう一度踏みます。オフの場合はエンジンキーで始動します。「クラッチ」がオフの間は、常にペダルで始動します。
+
+[real_transmission 40]
+Stall in high gears
+高いギアでのエンスト
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+クラッチをつないだまま、ギアに対して遅すぎる速度が1秒続くとエンストします。1速とローレンジではこのエンストは起きません。「クラッチ」か「Next Gen Gameplay対応」をオンにする必要があります。
+
+[real_transmission 42]
+Progressive pedals
+ペダルの踏み込み
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+キーボードでは、アクセルが約0.5秒かけて強まります。ブレーキはすぐに半分まで効き、残りは0.25秒かけて強まります。離したときはすぐに戻ります。
+
+[real_transmission 44]
+Engine braking
+エンジンブレーキ
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+ギアを入れたままアクセルを離して坂を下ると、エンジンが減速させます。坂が急なほど、ギアが低いほど強く効きます。「クラッチ」をオンにする必要があります。
+
+[real_transmission 46]
+Shift momentum
+変速中の勢い
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+変速中も少しの間だけ前のギアを保ち、速度を落とさずに走ります。ブレーキを踏むと終わります。「クラッチ」をオンにする必要があります。
+
+[real_transmission 48]
+Synchros
+シンクロ
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+ギアを入れるには、レバーを少しの間押し込む必要があります。前のギアとの回転差が大きいほど長くかかります。速度に対して低すぎるギアには、無理に押し込まないと入りません。早く離すとニュートラルのままです。オフの場合、レバーはすぐに入ります。
+
+[real_transmission 50]
+Money shift damage
+オーバーレブのダメージ
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+速度に対して低すぎるギアに入れると、トランスミッションが損傷します。
+
+[real_transmission 52]
+Stall warning
+エンストの警告
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+エンスト寸前に、針が下がっていくゲームのメーターを表示します。エンストすると、キャブの上にゲームのマークが出ます。
+
+[real_transmission 54]
+Low gear warning
+低すぎるギアの警告
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+クラッチキーを押している間、速度に対して低すぎるギアがレバー上で赤くなります。選ぶと画面の右側に警告が出ます。
+
+[real_transmission 56]
+Towing damage
+牽引によるダメージ
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+エンジンを切ったトラックを牽引すると、トランスファーがニュートラルでない限りギアボックスが傷みます。ギアが入っていると早く傷みます。
+
+[real_transmission 58]
+Quiet
+小さい
+
+[real_transmission 59]
+Loud
+大きい
+
+[real_transmission 60]
+Gearbox and axle sound
+ギアボックスとアクスルの音
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+ギアボックスのうなりはエンジンの回転数とともに変わり、低いギアや負荷がかかったときに大きくなります。アクスルとトランスファーは速度に応じてうなります。ロシアのトラックではギアボックスの音がはっきり聞こえ、ほかは主にトランスファーの音です。バック時のうなりもこの設定で変わります。
+
+[real_transmission 62]
+Turbo sound
+ターボの音
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+エンジン音に対するターボの音量です。回転数とアクセルで大きくなり、アクセルを離すと下がります。ターボの音があるトラックのみです。
+
+[real_transmission 64]
+Rework modded trucks' gears
+Modトラックのギアを調整
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+Modトラックのギア比を、ゲーム本来のトラックのように均等な間隔にします。オフの場合は元のギアのままで、ローレンジだけを追加します。ゲームの再起動後に反映されます。
+
+[real_transmission 66]
+Next Gen Gameplay support
+Next Gen Gameplay対応
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+Next Gen Gameplayと一緒に使うための設定です。そのメニューでgearboxをMod gearboxに、Driven withをPadかKeyboardにしてください。Wheel pedalsでは、ここで選んだギアがすべて拒否されます。ギアとレンジはこちらのレバーで選び、走りはNext Gen Gameplayが受け持ちます。クリープ、エンスト、エンジンブレーキ、エンジン音はあちらのものになり、こちらのペダルとダメージの設定は働きません。変更したらゲームを再起動してください。オンの場合、16段以上のトラックにはローレンジがありません。
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul: ローレンジと新しいギアはオフです。
+
+[real_transmission 69]
+ENGINE
+エンジン
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+このトラックは{1}、ギアは{2}段です: {3}。
+
+[real_transmission 71]
+They need the current Steam version of the game.
+ゲームの最新のSteam版が必要です。
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+ほかのModが干渉している可能性があります。sr_gearbox.logを確認してください
+
+[real_transmission 73]
+Usual H
+通常のH
+
+[real_transmission 74]
+Dogleg
+ドッグレッグ
+
+[real_transmission 75]
+Range box
+レンジ切り替え
+
+[real_transmission 76]
+Splitter
+スプリッター
+
+[real_transmission 77]
+Double H
+ダブルH
+
+[real_transmission 78]
+Ring for reverse
+バック用リング
+
+[real_transmission 79]
+Twin stick
+ツインスティック
+
+[real_transmission 80]
+Sequential
+シーケンシャル
+
+[real_transmission 81]
+Wave
+ウェーブ
+
+[real_transmission 82]
+Spiral
+スパイラル
+
+[real_transmission 83]
+Star
+スター
+
+[real_transmission 84]
+Rotary
+ロータリー
+
+[real_transmission 85]
+Zigzag
+ジグザグ
+
+[real_transmission 86]
+Figure eight
+8の字
+
+[real_transmission 87]
+Automatic
+オートマチック
+
+[real_transmission 88]
+its modder's own
+Mod作者独自
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+このギアには速すぎます
+
+[real_transmission 90]
+Range or ring on the lever
+レバーのレンジ/リング
+
+[real_transmission 91]
+Second switch on the lever
+レバーの2つ目のスイッチ
+
+[real_transmission 92]
+Gear up
+シフトアップ
+
+[real_transmission 93]
+Gear down
+シフトダウン
+
+[real_transmission 94]
+Automatic on or off
+オートマのオン/オフ
+
+[real_transmission 95]
+Pick the lever before the clutch
+クラッチの前にレバーを選択

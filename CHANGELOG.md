@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.22
+
+- New: the mod follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.
+- Fixed: with Next Gen Gameplay support on, Next Gen Gameplay's own keys for gears and AWD didn't work or were undone. Now they work and the
+  levers follow them, also when its automatic shifts.
+
 ## 1.21
 
 - Real gearboxes, corrected to match the lever and pedals in the truck's cab: the GMC Brigadier 8000, Kenworth C500, Navistar 5000-MV and

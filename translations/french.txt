@@ -1,0 +1,558 @@
+French. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Modifiable uniquement dans le menu principal, sous MODS.
+
+[core 2]
+Press a key
+Pressez une touche
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+flèche haut
+
+[core 5]
+D-pad down
+flèche bas
+
+[core 6]
+D-pad left
+flèche gauche
+
+[core 7]
+D-pad right
+flèche droite
+
+[core 8]
+left stick
+stick gauche
+
+[core 9]
+right stick
+stick droit
+
+[core 10]
+Cross
+Croix
+
+[core 11]
+Circle
+Rond
+
+[core 12]
+Square
+Carré
+
+[core 13]
+Triangle
+Triangle
+
+[core 14]
+The same key is also {1}.
+La même touche sert aussi à : {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modifier.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
+
+[core 17]
+To change the controller button
+Pour changer le bouton de la manette,
+
+[core 18]
+Press a button
+Pressez un bouton
+
+[core 19]
+Keyboard
+Clavier
+
+[core 20]
+Controller
+Manette
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Aucun mod installé. Placez des fichiers .srmod dans le dossier scripts/srmods et redémarrez le jeu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+appuyez sur le nouveau. Pour en combiner deux, maintenez le premier et appuyez sur le second. Attendez pour garder l'ancien. Sur cette ligne, maintenez gauche pour celui d'origine ou droite pour aucun.
+
+[core 23]
+The same controller button is also {1}.
+Le même bouton de manette sert aussi à : {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Il ne sert qu'hors du camion : ce peut donc être un bouton qui fait autre chose quand vous conduisez.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Un bouton seul perd sa fonction du jeu pendant que vous conduisez.
+
+[core 26]
+Can't use {1}
+{1} inutilisable
+
+[core 27]
+{1} had an error and is off until you load again
+{1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 28]
+type
+écrire
+
+[core 29]
+delete
+effacer
+
+[core 30]
+space
+espace
+
+[core 31]
+capital
+majuscule
+
+[core 32]
+done
+terminé
+
+[core 33]
+cancel
+annuler
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Sans effet quand « Compatibilité Next Gen Gameplay » est activé.
+
+[core 36]
+Needs Clutch on.
+« Embrayage » doit être activé.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+« Embrayage » ou « Compatibilité Next Gen Gameplay » doit être activé.
+
+[core 38]
+Needs Stall in high gears on.
+« Calage sur rapports longs » doit être activé.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Quand « Embrayage » est désactivé, les pédales démarrent toujours le moteur.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Quand « Compatibilité Next Gen Gameplay » est activé, les pédales démarrent toujours le moteur.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Sans effet avec la grille de vitesses « Automatique ».
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Avec la grille de vitesses « Automatique » et « Compatibilité Next Gen Gameplay », les pédales démarrent toujours le moteur.
+
+[core 43]
+Needs Money shift damage on.
+« Dégâts de surrégime » doit être activé.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Sans effet quand « Maintenir frein pour reculer » est activé.
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+Une boîte manuelle avec des leviers à la place de l'automatique et du sélecteur. Maintenez la touche d'embrayage et déplacez le pommeau d'un levier à la souris : le levier en H pour les rapports et la boîte de transfert pour l'AWD et la gamme courte. Redémarrez le jeu après l'avoir activé ou désactivé.
+
+[real_transmission 3]
+The truck's own
+Celle du camion
+
+[real_transmission 4]
+Shift pattern
+Grille de vitesses
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+« Celle du camion » est le H classique ou une grille faite pour ce camion. Les autres vont sur tous les camions. Une gamme ou une bague est sur Z ou le clic droit. À la manette, c'est X avec la touche d'embrayage maintenue.
+
+[real_transmission 6]
+Ring for reverse and park
+Bague pour marche AR et parking
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+Les grilles à marche arrière verrouillée et les P et R de l'automatique demandent de maintenir la bague : Z ou le clic droit, ou X à la manette avec la touche d'embrayage maintenue. Désactivé : le levier s'enclenche sans elle.
+
+[real_transmission 8]
+Brake for reverse and park
+Frein pour marche AR et parking
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+Les mêmes positions demandent de maintenir la pédale de frein. Si la bague est aussi activée, il faut les deux. Sans effet avec « Maintenir frein pour reculer ».
+
+[real_transmission 10]
+Real gearboxes
+Vraies boîtes
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+Chaque camion du jeu reçoit le nombre de rapports et la grille de sa vraie boîte. Désactivé : il garde le nombre de rapports du jeu. Une grille choisie dans « Grille de vitesses » passe avant. Prend effet au redémarrage du jeu.
+
+[real_transmission 12]
+Mouse swipe
+Glissé souris
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+Avec la touche d'embrayage maintenue, il n'y a pas de curseur et la souris déplace le levier. La touche AWD choisit le levier, avant ou pendant : la boîte de vitesses, puis la boîte de transfert, puis les autres leviers de la grille.
+
+[real_transmission 14]
+Stick moves place to place
+Stick de position en position
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+À la manette ou avec « Glissé souris », une impulsion envoie le pommeau à la position suivante dans cette direction. Maintenue, elle continue vers la suivante. Désactivé : le pommeau suit le stick ou la souris.
+
+[real_transmission 16]
+Shifter sensitivity sideways
+Sensibilité latérale du levier
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+De combien le stick ou « Glissé souris » déplace le levier à gauche et à droite. Une valeur basse demande un geste plus long.
+
+[real_transmission 18]
+Shifter sensitivity up and down
+Sensibilité verticale du levier
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+De combien le stick ou « Glissé souris » déplace le levier vers le haut et le bas. Une valeur basse demande un geste plus long.
+
+[real_transmission 20]
+Right stick
+Stick droit
+
+[real_transmission 21]
+Left stick
+Stick gauche
+
+[real_transmission 22]
+Off
+Désactivé
+
+[real_transmission 23]
+Lever switch button
+Bouton de changement de levier
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+À la manette, avec la touche d'embrayage maintenue, ce bouton passe le stick au levier suivant : la boîte de vitesses, puis la boîte de transfert, puis les autres leviers de la grille.
+
+[real_transmission 25]
+AWD button reaches low range
+Bouton AWD jusqu'en gamme courte
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+À la manette, appuyer de nouveau sur le bouton AWD peu après passe de 4H au neutre, puis à la gamme courte. Désactivé : il alterne seulement entre 2H et 4H.
+
+[real_transmission 27]
+Light
+Légère
+
+[real_transmission 28]
+Normal
+Normale
+
+[real_transmission 29]
+Strong
+Forte
+
+[real_transmission 30]
+Shifter vibration
+Vibration du levier
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+La manette vous fait sentir la grille, les synchros et l'embrayage. Une secousse quand un rapport passe et deux petites quand il ne passe pas. Elle vibre aussi quand la boîte craque ou que le moteur va caler. « Vibration » doit être activé dans les paramètres du jeu.
+
+[real_transmission 32]
+Shift gears with buttons
+Passer les rapports aux boutons
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+Montez et descendez les rapports avec deux boutons au lieu du levier. Marche avec toutes les grilles, sans embrayage ni bague. La marche arrière ne passe que presque à l'arrêt. Réglez les boutons aux lignes « Rapport + » et « Rapport - ».
+
+[real_transmission 34]
+Hold brake to reverse
+Maintenir frein pour reculer
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+Maintenez le frein à l'arrêt pour passer la marche arrière. Le frein fait alors reculer et l'accélérateur freine. Maintenez l'accélérateur à l'arrêt pour repartir en avant. Désactivé : vous passez la marche arrière vous-même.
+
+[real_transmission 36]
+Clutch
+Embrayage
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+La touche d'embrayage agit comme un embrayage. Rapport engagé et touche relâchée, le moteur retient le camion en pente et démarre au ralenti. Démarrer le moteur avec un rapport engagé donne un à-coup et s'arrêter ainsi le fait caler. Avec Next Gen Gameplay, utilisez cette touche d'embrayage et laissez « Clutch » sans touche dans son propre menu.
+
+[real_transmission 38]
+Throttle starts the engine
+Accélérer démarre le moteur
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+Accélérer moteur éteint le démarre. Après un calage, relâchez l'accélérateur et appuyez de nouveau. Désactivé : vous le démarrez avec la touche du moteur. Quand « Embrayage » est désactivé, les pédales le démarrent toujours.
+
+[real_transmission 40]
+Stall in high gears
+Calage sur rapports longs
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+Embrayage relâché, le moteur cale si le camion reste une seconde trop lent pour le rapport. La première et la gamme courte ne calent pas ainsi. « Embrayage » ou « Compatibilité Next Gen Gameplay » doit être activé.
+
+[real_transmission 42]
+Progressive pedals
+Pédales progressives
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+Au clavier, l'accélérateur monte en une demi-seconde environ. Le frein prend la moitié d'un coup et le reste en un quart de seconde. Le relâchement reste immédiat.
+
+[real_transmission 44]
+Engine braking
+Frein moteur
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+En descente, rapport engagé et sans accélérer, le moteur retient le camion. Plus la pente est raide et le rapport court, plus il retient. « Embrayage » doit être activé.
+
+[real_transmission 46]
+Shift momentum
+Élan au passage
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+Le camion garde sa vitesse au passage d'un rapport en restant un instant sur l'ancien. Freiner y met fin. « Embrayage » doit être activé.
+
+[real_transmission 48]
+Synchros
+Synchros
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+Le levier doit pousser un rapport un instant, et plus longtemps si son régime est loin du précédent. Un rapport trop court pour votre vitesse doit être forcé. Relâché trop tôt, il reste au neutre. Désactivé : le levier s'enclenche directement.
+
+[real_transmission 50]
+Money shift damage
+Dégâts de surrégime
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+Passer un rapport trop court pour la vitesse endommage la transmission.
+
+[real_transmission 52]
+Stall warning
+Alerte de calage
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+Affiche le cadran du jeu avec une aiguille qui tombe quand le moteur va caler. Une fois calé, le symbole du jeu apparaît au-dessus de la cabine.
+
+[real_transmission 54]
+Low gear warning
+Alerte rapport court
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+Avec la touche d'embrayage maintenue, les rapports trop courts pour votre vitesse sont en rouge sur le levier. En choisir un l'indique à droite de l'écran.
+
+[real_transmission 56]
+Towing damage
+Dégâts de remorquage
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+Remorquer un camion moteur éteint use sa boîte, sauf si sa boîte de transfert est au neutre. Avec un rapport engagé, elle s'use vite.
+
+[real_transmission 58]
+Quiet
+Discret
+
+[real_transmission 59]
+Loud
+Fort
+
+[real_transmission 60]
+Gearbox and axle sound
+Son de boîte et de ponts
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+La boîte siffle avec le régime du moteur, plus fort sur les rapports courts et en charge. Les ponts et la boîte de transfert sifflent avec la vitesse. Sur les camions russes, on entend nettement la boîte ; sur les autres, surtout la boîte de transfert. Règle aussi le sifflement en marche arrière.
+
+[real_transmission 62]
+Turbo sound
+Son du turbo
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+Le volume du turbo par rapport au moteur. Il monte avec le régime et l'accélérateur et retombe quand vous relâchez. Seulement pour les camions avec un son de turbo.
+
+[real_transmission 64]
+Rework modded trucks' gears
+Adapter les rapports des mods
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+Les camions de mods reçoivent des rapports régulièrement étagés, comme ceux du jeu. Désactivé : ils gardent leurs propres rapports et n'ont que la gamme courte en plus. Prend effet au redémarrage du jeu.
+
+[real_transmission 66]
+Next Gen Gameplay support
+Compatibilité Next Gen Gameplay
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+Pour jouer avec le mod Next Gen Gameplay. Dans son menu, réglez la boîte sur « Mod gearbox » et « Driven with » sur « Pad » ou « Keyboard ». Sur « Wheel pedals », il refuse tous les rapports choisis ici. Les leviers choisissent alors les rapports et la gamme, et Next Gen Gameplay gère la conduite : son avance au ralenti, ses calages, son frein moteur et son bruit de moteur remplacent ceux de ce mod. Les options de pédales et de dégâts d'ici n'ont alors plus d'effet. Redémarrez le jeu après l'avoir changé : les camions de 16 rapports ou plus n'ont alors pas de gamme courte.
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul : gamme courte et nouveaux rapports désactivés.
+
+[real_transmission 69]
+ENGINE
+MOTEUR
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+Ce camion : {1}, {2} rapports, grille : {3}.
+
+[real_transmission 71]
+They need the current Steam version of the game.
+Il leur faut la version Steam actuelle du jeu.
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+Un autre mod gêne peut-être : voir sr_gearbox.log
+
+[real_transmission 73]
+Usual H
+H classique
+
+[real_transmission 74]
+Dogleg
+1re en bas
+
+[real_transmission 75]
+Range box
+Boîte à gammes
+
+[real_transmission 76]
+Splitter
+Splitter
+
+[real_transmission 77]
+Double H
+Double H
+
+[real_transmission 78]
+Ring for reverse
+Bague de marche arrière
+
+[real_transmission 79]
+Twin stick
+Deux leviers
+
+[real_transmission 80]
+Sequential
+Séquentielle
+
+[real_transmission 81]
+Wave
+Vague
+
+[real_transmission 82]
+Spiral
+Spirale
+
+[real_transmission 83]
+Star
+Étoile
+
+[real_transmission 84]
+Rotary
+Rotative
+
+[real_transmission 85]
+Zigzag
+Zigzag
+
+[real_transmission 86]
+Figure eight
+Huit
+
+[real_transmission 87]
+Automatic
+Automatique
+
+[real_transmission 88]
+its modder's own
+celle du moddeur
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+TROP VITE POUR CE RAPPORT
+
+[real_transmission 90]
+Range or ring on the lever
+Gamme ou bague du levier
+
+[real_transmission 91]
+Second switch on the lever
+Second bouton du levier
+
+[real_transmission 92]
+Gear up
+Rapport +
+
+[real_transmission 93]
+Gear down
+Rapport -
+
+[real_transmission 94]
+Automatic on or off
+Automatique M/A
+
+[real_transmission 95]
+Pick the lever before the clutch
+Choisir le levier avant d'embrayer

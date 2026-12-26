@@ -1,0 +1,558 @@
+Polish. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Można zmienić tylko w menu głównym, w sekcji MODY.
+
+[core 2]
+Press a key
+Naciśnij klawisz
+
+[core 3]
+or
+lub
+
+[core 4]
+D-pad up
+krzyżak w górę
+
+[core 5]
+D-pad down
+krzyżak w dół
+
+[core 6]
+D-pad left
+krzyżak w lewo
+
+[core 7]
+D-pad right
+krzyżak w prawo
+
+[core 8]
+left stick
+lewy drążek
+
+[core 9]
+right stick
+prawy drążek
+
+[core 10]
+Cross
+Krzyżyk
+
+[core 11]
+Circle
+Kółko
+
+[core 12]
+Square
+Kwadrat
+
+[core 13]
+Triangle
+Trójkąt
+
+[core 14]
+The same key is also {1}.
+Ten sam klawisz to także: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+W lewo i w prawo wybierasz klawiaturę lub kontroler. Potem naciśnij, aby zmienić.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klawiatura: naciśnij nowy klawisz. Esc zostawia stary. Delete przywraca pierwotny. Backspace usuwa przypisanie.
+
+[core 17]
+To change the controller button
+Aby zmienić przycisk kontrolera,
+
+[core 18]
+Press a button
+Naciśnij przycisk
+
+[core 19]
+Keyboard
+Klawiatura
+
+[core 20]
+Controller
+Kontroler
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Brak zainstalowanych modów. Umieść pliki .srmod w folderze scripts/srmods i uruchom grę ponownie.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+naciśnij nowy. Aby użyć dwóch naraz, przytrzymaj pierwszy i naciśnij drugi. Poczekaj, aby zostawić stary. W tym wierszu przytrzymaj w lewo, aby przywrócić pierwotny, lub w prawo, aby usunąć przypisanie.
+
+[core 23]
+The same controller button is also {1}.
+Ten sam przycisk kontrolera to także: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Działa tylko poza pojazdem, więc może to być przycisk, który podczas jazdy robi coś innego.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Pojedynczy przycisk przestaje podczas jazdy robić to, do czego używa go gra.
+
+[core 26]
+Can't use {1}
+Nie można użyć: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: wystąpił błąd, wyłączono do następnego wczytania gry
+
+[core 28]
+type
+wpisz
+
+[core 29]
+delete
+usuń
+
+[core 30]
+space
+spacja
+
+[core 31]
+capital
+wielka litera
+
+[core 32]
+done
+gotowe
+
+[core 33]
+cancel
+anuluj
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Robi to Next Gen Gameplay, gdy jego obsługa jest włączona.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nie działa przy włączonej opcji „Obsługa Next Gen Gameplay”.
+
+[core 36]
+Needs Clutch on.
+Wymaga opcji „Sprzęgło”.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Wymaga opcji „Sprzęgło” lub „Obsługa Next Gen Gameplay”.
+
+[core 38]
+Needs Stall in high gears on.
+Wymaga opcji „Gaśnięcie na wysokich biegach”.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Przy wyłączonej opcji „Sprzęgło” pedały zawsze uruchamiają silnik.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Przy włączonej opcji „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nie działa z układem biegów „Automatyczny”.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Z układem biegów „Automatyczny” i opcją „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 43]
+Needs Money shift damage on.
+Wymaga opcji „Uszkodzenia od złej redukcji”.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nie działa przy włączonej opcji „Cofanie hamulcem”.
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+Manualna skrzynia biegów z dźwigniami zamiast automatu i wybieraka. Przytrzymaj klawisz sprzęgła i przeciągaj gałkę dźwigni myszą: dźwignia zmiany biegów wybiera biegi, a dźwignia skrzyni rozdzielczej AWD i reduktor. Po włączeniu lub wyłączeniu uruchom grę ponownie.
+
+[real_transmission 3]
+The truck's own
+Własny układ pojazdu
+
+[real_transmission 4]
+Shift pattern
+Układ biegów
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+„Własny układ pojazdu” to zwykłe H lub układ przygotowany dla tego pojazdu. Pozostałe działają w każdym pojeździe. Zakres lub pierścień jest pod Z albo prawym przyciskiem myszy, a na kontrolerze pod X przy wciśniętym klawiszu sprzęgła.
+
+[real_transmission 6]
+Ring for reverse and park
+Pierścień dla R i P
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+Układy z blokadą wstecznego oraz P i R w układzie „Automatyczny” wymagają przytrzymania pierścienia: Z, prawy przycisk myszy lub X na kontrolerze przy wciśniętym klawiszu sprzęgła. Wyłączone: dźwignia wchodzi bez niego.
+
+[real_transmission 8]
+Brake for reverse and park
+Hamulec dla R i P
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+Te same pozycje wymagają wciśniętego hamulca. Gdy włączony jest też pierścień, potrzeba obu. Nie działa przy włączonej opcji „Cofanie hamulcem”.
+
+[real_transmission 10]
+Real gearboxes
+Prawdziwe skrzynie biegów
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+Każdy pojazd z gry dostaje liczbę i układ biegów swojej prawdziwej skrzyni. Wyłączone: liczba biegów jest taka jak w grze. Układ wybrany w „Układ biegów” ma pierwszeństwo. Działa po ponownym uruchomieniu gry.
+
+[real_transmission 12]
+Mouse swipe
+Ruch myszą
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+Przy wciśniętym klawiszu sprzęgła nie ma kursora, a ruch myszy porusza dźwignią. Klawisz AWD wybiera dźwignię przed wciśnięciem sprzęgła lub w trakcie: skrzynia biegów, skrzynia rozdzielcza, a potem inne, jeśli układ je ma.
+
+[real_transmission 14]
+Stick moves place to place
+Drążek skacze po pozycjach
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+Na kontrolerze lub z opcją „Ruch myszą” jedno pchnięcie przenosi gałkę do następnej pozycji w tę stronę. Przytrzymane prowadzi dalej. Wyłączone: gałka podąża za drążkiem lub myszą.
+
+[real_transmission 16]
+Shifter sensitivity sideways
+Czułość dźwigni na boki
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+Jak daleko drążek lub „Ruch myszą” przesuwa dźwignię w lewo i w prawo. Mniejsza wartość wymaga dłuższego ruchu.
+
+[real_transmission 18]
+Shifter sensitivity up and down
+Czułość dźwigni w górę i w dół
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+Jak daleko drążek lub „Ruch myszą” przesuwa dźwignię w górę i w dół. Mniejsza wartość wymaga dłuższego ruchu.
+
+[real_transmission 20]
+Right stick
+Prawy drążek
+
+[real_transmission 21]
+Left stick
+Lewy drążek
+
+[real_transmission 22]
+Off
+Wył.
+
+[real_transmission 23]
+Lever switch button
+Przycisk zmiany dźwigni
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+Na kontrolerze przy wciśniętym klawiszu sprzęgła ten przycisk przenosi drążek na następną dźwignię: skrzynia biegów, skrzynia rozdzielcza, a potem inne, jeśli układ je ma.
+
+[real_transmission 25]
+AWD button reaches low range
+Przycisk AWD włącza reduktor
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+Na kontrolerze szybkie ponowne naciśnięcie przycisku AWD przechodzi z 4H na luz, a potem na reduktor. Wyłączone: przełącza tylko między 2H i 4H.
+
+[real_transmission 27]
+Light
+Słabe
+
+[real_transmission 28]
+Normal
+Normalne
+
+[real_transmission 29]
+Strong
+Mocne
+
+[real_transmission 30]
+Shifter vibration
+Wibracje dźwigni
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+Na kontrolerze czuć pozycje dźwigni, synchronizatory i sprzęgło. Jedno drgnięcie, gdy bieg wejdzie, i dwa, gdy nie wejdzie. Kontroler drży też, gdy skrzynia zgrzyta lub silnik zaraz zgaśnie. Wymaga włączonych wibracji w ustawieniach gry.
+
+[real_transmission 32]
+Shift gears with buttons
+Zmiana biegów przyciskami
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+Zmieniaj biegi w górę i w dół dwoma przyciskami zamiast dźwignią. Działa z każdym układem, bez sprzęgła i pierścienia. Wsteczny wchodzi tylko prawie na postoju. Przyciski ustawisz w wierszach „Bieg wyżej” i „Bieg niżej”.
+
+[real_transmission 34]
+Hold brake to reverse
+Cofanie hamulcem
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+Przytrzymaj hamulec na postoju, a wejdzie wsteczny. Wtedy hamulec jedzie do tyłu, a gaz hamuje. Aby znów jechać do przodu, przytrzymaj gaz na postoju. Wyłączone: wsteczny wrzucasz samodzielnie.
+
+[real_transmission 36]
+Clutch
+Sprzęgło
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+Klawisz sprzęgła działa jak prawdziwe sprzęgło. Gdy bieg jest wrzucony, a klawisz puszczony, silnik trzyma pojazd na zboczu i rusza na wolnych obrotach. Uruchomienie silnika na biegu szarpie pojazdem, a zatrzymanie na biegu gasi silnik. Z Next Gen Gameplay używaj tego klawisza sprzęgła, a „Clutch” w jego menu zostaw bez klawisza.
+
+[real_transmission 38]
+Throttle starts the engine
+Gaz uruchamia silnik
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+Wciśnięcie gazu przy wyłączonym silniku go uruchamia. Gdy silnik zgaśnie, puść gaz i wciśnij go ponownie. Wyłączone: silnik uruchamiasz klawiszem silnika. Przy wyłączonej opcji „Sprzęgło” pedały zawsze uruchamiają silnik.
+
+[real_transmission 40]
+Stall in high gears
+Gaśnięcie na wysokich biegach
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+Przy puszczonym sprzęgle silnik gaśnie, jeśli pojazd przez sekundę jedzie za wolno na ten bieg. Nie dotyczy to pierwszego biegu ani reduktora. Wymaga opcji „Sprzęgło” lub „Obsługa Next Gen Gameplay”.
+
+[real_transmission 42]
+Progressive pedals
+Płynne pedały
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+Na klawiaturze gaz narasta przez około pół sekundy. Hamulec od razu działa w połowie, a reszta dochodzi w ćwierć sekundy. Puszczenie działa natychmiast.
+
+[real_transmission 44]
+Engine braking
+Hamowanie silnikiem
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+Gdy zjeżdżasz na biegu bez gazu, silnik przyhamowuje pojazd. Im bardziej stromo i im niższy bieg, tym mocniej. Wymaga opcji „Sprzęgło”.
+
+[real_transmission 46]
+Shift momentum
+Rozpęd przy zmianie biegu
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+Podczas zmiany biegu pojazd zachowuje prędkość, bo przez chwilę zostaje na starym biegu. Hamulec to przerywa. Wymaga opcji „Sprzęgło”.
+
+[real_transmission 48]
+Synchros
+Synchronizatory
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+Dźwignia musi przez chwilę wciskać bieg, tym dłużej, im dalej jego prędkość jest od poprzedniego. Bieg zbyt niski na twoją prędkość trzeba wcisnąć na siłę. Puść za wcześnie, a zostanie luz. Wyłączone: dźwignia wchodzi od razu.
+
+[real_transmission 50]
+Money shift damage
+Uszkodzenia od złej redukcji
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+Wrzucenie biegu zbyt niskiego na daną prędkość uszkadza skrzynię biegów.
+
+[real_transmission 52]
+Stall warning
+Ostrzeżenie o gaśnięciu
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+Pokazuje zegar z gry z opadającą wskazówką, gdy silnik zaraz zgaśnie. Gdy zgaśnie, nad kabiną widać znacznik z gry.
+
+[real_transmission 54]
+Low gear warning
+Ostrzeżenie o niskim biegu
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+Przy wciśniętym klawiszu sprzęgła biegi zbyt niskie na twoją prędkość są na dźwigni czerwone. Gdy taki wybierzesz, po prawej stronie ekranu pojawi się napis.
+
+[real_transmission 56]
+Towing damage
+Uszkodzenia przy holowaniu
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+Holowanie pojazdu z wyłączonym silnikiem zużywa jego skrzynię biegów, chyba że skrzynia rozdzielcza jest na luzie. Na biegu zużywa się szybko.
+
+[real_transmission 58]
+Quiet
+Cicho
+
+[real_transmission 59]
+Loud
+Głośno
+
+[real_transmission 60]
+Gearbox and axle sound
+Dźwięk skrzyni i mostów
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+Skrzynia wyje zgodnie z obrotami silnika, głośniej na niskich biegach i pod obciążeniem. Mosty i skrzynia rozdzielcza wyją zgodnie z prędkością. W rosyjskich pojazdach wyraźnie słychać skrzynię biegów, w pozostałych głównie rozdzielczą. Ustawia też wycie na wstecznym.
+
+[real_transmission 62]
+Turbo sound
+Dźwięk turbo
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+Głośność turbo w porównaniu z silnikiem. Narasta z obrotami i gazem, a cichnie po puszczeniu gazu. Tylko dla pojazdów z dźwiękiem turbo.
+
+[real_transmission 64]
+Rework modded trucks' gears
+Nowe biegi pojazdów z modów
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+Pojazdy z modów dostają równo rozłożone biegi, jak pojazdy z gry. Wyłączone: zachowują swoje biegi i dostają tylko reduktor. Działa po ponownym uruchomieniu gry.
+
+[real_transmission 66]
+Next Gen Gameplay support
+Obsługa Next Gen Gameplay
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+Do gry z modem Next Gen Gameplay. W jego menu ustaw skrzynię na Mod gearbox, a Driven with na Pad lub Keyboard. Przy Wheel pedals odrzuca on każdy bieg wybrany tutaj. Dźwignie wybierają wtedy biegi i zakres, a jazdą steruje Next Gen Gameplay: jego pełzanie, gaśnięcie, hamowanie silnikiem i dźwięk silnika zastępują te z tego moda. Tutejsze opcje pedałów i uszkodzeń wtedy nie działają. Po zmianie uruchom grę ponownie: pojazdy z 16 lub więcej biegami nie mają wtedy reduktora.
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul: reduktor i nowe biegi są wyłączone.
+
+[real_transmission 69]
+ENGINE
+SILNIK
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+Ten pojazd to {1}, liczba biegów: {2}, układ: {3}.
+
+[real_transmission 71]
+They need the current Steam version of the game.
+Wymagają aktualnej wersji gry ze Steam.
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+Może przeszkadzać inny mod: zobacz sr_gearbox.log
+
+[real_transmission 73]
+Usual H
+Zwykłe H
+
+[real_transmission 74]
+Dogleg
+Jedynka w dół
+
+[real_transmission 75]
+Range box
+Dwa zakresy
+
+[real_transmission 76]
+Splitter
+Z półbiegami
+
+[real_transmission 77]
+Double H
+Podwójne H
+
+[real_transmission 78]
+Ring for reverse
+Pierścień dla R
+
+[real_transmission 79]
+Twin stick
+Dwie dźwignie
+
+[real_transmission 80]
+Sequential
+Sekwencyjny
+
+[real_transmission 81]
+Wave
+Fala
+
+[real_transmission 82]
+Spiral
+Spirala
+
+[real_transmission 83]
+Star
+Gwiazda
+
+[real_transmission 84]
+Rotary
+Kołowy
+
+[real_transmission 85]
+Zigzag
+Zygzak
+
+[real_transmission 86]
+Figure eight
+Ósemka
+
+[real_transmission 87]
+Automatic
+Automatyczny
+
+[real_transmission 88]
+its modder's own
+własny, od autora moda
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+ZA SZYBKO NA TEN BIEG
+
+[real_transmission 90]
+Range or ring on the lever
+Zakres lub pierścień na dźwigni
+
+[real_transmission 91]
+Second switch on the lever
+Drugi przełącznik na dźwigni
+
+[real_transmission 92]
+Gear up
+Bieg wyżej
+
+[real_transmission 93]
+Gear down
+Bieg niżej
+
+[real_transmission 94]
+Automatic on or off
+Wł./wył. automat
+
+[real_transmission 95]
+Pick the lever before the clutch
+Wybór dźwigni przed sprzęgłem

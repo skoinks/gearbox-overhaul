@@ -1,0 +1,558 @@
+Traditional Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主選單的「模組」中變更。
+
+[core 2]
+Press a key
+請按一個按鍵
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向鍵上
+
+[core 5]
+D-pad down
+方向鍵下
+
+[core 6]
+D-pad left
+方向鍵左
+
+[core 7]
+D-pad right
+方向鍵右
+
+[core 8]
+left stick
+左搖桿
+
+[core 9]
+right stick
+右搖桿
+
+[core 10]
+Cross
+叉鈕
+
+[core 11]
+Circle
+圓圈鈕
+
+[core 12]
+Square
+方塊鈕
+
+[core 13]
+Triangle
+三角鈕
+
+[core 14]
+The same key is also {1}.
+此按鍵也用於「{1}」。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右選擇鍵盤或控制器，然後按下進行變更。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+鍵盤：按下新按鍵。Esc保留原按鍵，Delete恢復預設，Backspace清除按鍵。
+
+[core 17]
+To change the controller button
+變更控制器按鈕：
+
+[core 18]
+Press a button
+請按一個按鈕
+
+[core 19]
+Keyboard
+鍵盤
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+尚未安裝模組。請將.srmod檔案放入scripts/srmods資料夾，然後重新啟動遊戲。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按鈕。如需組合鍵，按住第一個再按第二個。不按則保留原按鈕。在此列按住左可恢復預設，按住右可清除按鈕。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按鈕也用於「{1}」。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+只在卡車外有效，因此可以使用駕駛時另有用途的按鈕。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+單獨使用一個按鈕時，駕駛中該按鈕原有的遊戲功能會失效。
+
+[core 26]
+Can't use {1}
+無法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」發生錯誤，重新載入前將保持關閉
+
+[core 28]
+type
+輸入
+
+[core 29]
+delete
+刪除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大寫
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支援開啟時，由Next Gen Gameplay負責此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時不使用。
+
+[core 36]
+Needs Clutch on.
+需要開啟「離合器」。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要開啟「離合器」或「Next Gen Gameplay支援」。
+
+[core 38]
+Needs Stall in high gears on.
+需要開啟「高檔位熄火」。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「離合器」關閉時，踩踏板一律會發動引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+換檔配置為「自排」時不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+換檔配置為「自排」且「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要開啟「錯檔超轉損壞」。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「按住剎車倒車」開啟時不使用。
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+用排檔桿操作的手排變速箱，取代自動換檔和檔位選擇器。按住離合器鍵，用滑鼠拖曳排檔桿的排檔頭：H型排檔桿負責檔位，分動箱排檔桿負責四輪傳動和低速檔區。開啟或關閉後請重新啟動遊戲。
+
+[real_transmission 3]
+The truck's own
+卡車原有
+
+[real_transmission 4]
+Shift pattern
+換檔配置
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+「卡車原有」是一般H型或專為該卡車製作的配置，其他配置適用於所有卡車。高低檔區或拉環用Z或滑鼠右鍵操作，使用控制器時按住離合器鍵再按X。
+
+[real_transmission 6]
+Ring for reverse and park
+倒車檔和駐車檔拉環
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+倒車檔有鎖的配置以及「自排」的P和R需要拉住拉環：Z或滑鼠右鍵，使用控制器時按住離合器鍵再按X。關閉則不需拉環即可入檔。
+
+[real_transmission 8]
+Brake for reverse and park
+倒車檔和駐車檔需踩剎車
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+排入上述位置時需要踩住剎車踏板。如果拉環也已開啟，則兩者都需要。不與「按住剎車倒車」同時使用。
+
+[real_transmission 10]
+Real gearboxes
+真實變速箱
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+遊戲中的每輛卡車都採用其真實變速箱的檔位數和換檔配置。關閉則保留遊戲中的檔位數。在「換檔配置」中選擇的配置優先。重新啟動遊戲後生效。
+
+[real_transmission 12]
+Mouse swipe
+滑鼠滑動
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+按住離合器鍵時游標會消失，移動滑鼠即可移動排檔桿。在按住離合器鍵之前或期間，用四輪傳動鍵選擇排檔桿：依序為變速箱、分動箱和該配置的其他排檔桿。
+
+[real_transmission 14]
+Stick moves place to place
+搖桿逐一位置移動
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+使用控制器或「滑鼠滑動」時，推一下，排檔頭就移到該方向的下一個位置，持續推則繼續前進。關閉則排檔頭跟著搖桿或滑鼠移動。
+
+[real_transmission 16]
+Shifter sensitivity sideways
+排檔桿左右靈敏度
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+搖桿或「滑鼠滑動」使排檔桿左右移動的幅度。數值越低，需要移動得越多。
+
+[real_transmission 18]
+Shifter sensitivity up and down
+排檔桿上下靈敏度
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+搖桿或「滑鼠滑動」使排檔桿上下移動的幅度。數值越低，需要移動得越多。
+
+[real_transmission 20]
+Right stick
+右搖桿
+
+[real_transmission 21]
+Left stick
+左搖桿
+
+[real_transmission 22]
+Off
+關
+
+[real_transmission 23]
+Lever switch button
+排檔桿切換鈕
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+使用控制器時，按住離合器鍵再按此鈕，搖桿會切換到下一支排檔桿：依序為變速箱、分動箱和該配置的其他排檔桿。
+
+[real_transmission 25]
+AWD button reaches low range
+四輪傳動鈕可切入低速檔區
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+使用控制器時，短時間內再按一次四輪傳動鈕，會從4H依序切到空檔和低速檔區。關閉則只在2H和4H之間切換。
+
+[real_transmission 27]
+Light
+輕微
+
+[real_transmission 28]
+Normal
+正常
+
+[real_transmission 29]
+Strong
+強烈
+
+[real_transmission 30]
+Shifter vibration
+換檔震動
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+透過控制器感受檔位、同步器和離合器。入檔時震動一下，未入檔時震動兩下。變速箱打齒或引擎即將熄火時也會震動。需要在遊戲設定中開啟「震動」。
+
+[real_transmission 32]
+Shift gears with buttons
+用按鈕換檔
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+用兩個按鈕代替排檔桿來升檔和降檔。適用於所有配置，不需離合器或拉環。只有幾乎停止時才能排入倒車檔。在「升檔」和「降檔」兩列設定按鈕。
+
+[real_transmission 34]
+Hold brake to reverse
+按住剎車倒車
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+停車後按住剎車會排入倒車檔，此時剎車用來倒車，油門用來減速。停車後按住油門則恢復前進。關閉則需自行排入倒車檔。
+
+[real_transmission 36]
+Clutch
+離合器
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+離合器鍵像真正的離合器一樣運作。入檔並放開此鍵時，引擎會在坡上拉住卡車，並能以怠速起步。入檔時發動引擎會使車身暴衝，入檔時停車會熄火。與Next Gen Gameplay一起使用時，請使用此離合器鍵，並且不要在其選單中為Clutch設定按鍵。
+
+[real_transmission 38]
+Throttle starts the engine
+踩油門發動引擎
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+引擎關閉時踩油門即可發動。熄火後需放開油門再踩一次。關閉則用引擎鍵發動。「離合器」關閉時，踩踏板一律會發動引擎。
+
+[real_transmission 40]
+Stall in high gears
+高檔位熄火
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+放開離合器時，如果車速持續一秒低於檔位所需，引擎就會熄火。一檔和低速檔區不會這樣熄火。需要開啟「離合器」或「Next Gen Gameplay支援」。
+
+[real_transmission 42]
+Progressive pedals
+漸進踏板
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+使用鍵盤時，油門在約半秒內逐漸加大。剎車立即達到一半，其餘在四分之一秒內加上。放開時立即歸零。
+
+[real_transmission 44]
+Engine braking
+引擎剎車
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+入檔下坡且不踩油門時，引擎會拉住卡車。坡越陡、檔位越低，效果越強。需要開啟「離合器」。
+
+[real_transmission 46]
+Shift momentum
+換檔慣性
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+換檔時短暫保持原檔位，讓卡車不會掉速。踩剎車會中止。需要開啟「離合器」。
+
+[real_transmission 48]
+Synchros
+同步器
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+入檔時需要用排檔桿推住片刻，與上一檔的轉速相差越大，時間越長。對目前車速過低的檔位需要硬推進去。太早放開會停在空檔。關閉則可直接入檔。
+
+[real_transmission 50]
+Money shift damage
+錯檔超轉損壞
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+排入對目前車速過低的檔位會損壞變速箱。
+
+[real_transmission 52]
+Stall warning
+熄火警告
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+引擎即將熄火時，顯示遊戲中指針下降的儀表。熄火後，駕駛室上方會出現遊戲的標記。
+
+[real_transmission 54]
+Low gear warning
+檔位過低警告
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+按住離合器鍵時，對目前車速過低的檔位在排檔桿上顯示為紅色。選擇這樣的檔位時，螢幕右側會出現提示。
+
+[real_transmission 56]
+Towing damage
+拖曳損壞
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+拖曳引擎關閉的卡車會磨損其變速箱，除非分動箱在空檔。入檔時磨損很快。
+
+[real_transmission 58]
+Quiet
+小聲
+
+[real_transmission 59]
+Loud
+大聲
+
+[real_transmission 60]
+Gearbox and axle sound
+變速箱和車軸聲音
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+變速箱的嘯叫聲隨引擎轉速變化，在低檔位和高負載時更大聲。車軸和分動箱的嘯叫聲隨車速變化。俄系卡車能清楚聽到變速箱，其他卡車主要聽到分動箱。倒車時的嘯叫聲也由此設定。
+
+[real_transmission 62]
+Turbo sound
+渦輪聲音
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+渦輪相對於引擎的音量。隨轉速和油門增大，放開油門時減小。只適用於有渦輪聲音的卡車。
+
+[real_transmission 64]
+Rework modded trucks' gears
+重新調整模組卡車檔位
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+讓模組卡車的檔位像遊戲原有卡車一樣平均分布。關閉則保留其原有檔位，只新增低速檔區。重新啟動遊戲後生效。
+
+[real_transmission 66]
+Next Gen Gameplay support
+Next Gen Gameplay支援
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+用於與Next Gen Gameplay模組一起遊玩。在其選單中將gearbox設為Mod gearbox，將Driven with設為Pad或Keyboard。如果設為Wheel pedals，它會拒絕在此選擇的所有檔位。之後由這裡的排檔桿選擇檔位和高低檔區，由Next Gen Gameplay負責行駛：它的蠕行、熄火、引擎剎車和引擎聲音會取代本模組的，這裡的踏板和損壞選項不起作用。變更後請重新啟動遊戲。開啟後，檔位達到16個以上的卡車沒有低速檔區。
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul：低速檔區和新檔位已關閉。
+
+[real_transmission 69]
+ENGINE
+引擎
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+這輛卡車是{1}，有{2}個檔位：{3}。
+
+[real_transmission 71]
+They need the current Steam version of the game.
+需要遊戲目前的Steam版本。
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+可能與其他模組衝突：請查看sr_gearbox.log
+
+[real_transmission 73]
+Usual H
+一般H型
+
+[real_transmission 74]
+Dogleg
+狗腿式
+
+[real_transmission 75]
+Range box
+高低檔區
+
+[real_transmission 76]
+Splitter
+半檔
+
+[real_transmission 77]
+Double H
+雙H型
+
+[real_transmission 78]
+Ring for reverse
+倒車檔拉環
+
+[real_transmission 79]
+Twin stick
+雙排檔桿
+
+[real_transmission 80]
+Sequential
+序列式
+
+[real_transmission 81]
+Wave
+波浪形
+
+[real_transmission 82]
+Spiral
+螺旋形
+
+[real_transmission 83]
+Star
+星形
+
+[real_transmission 84]
+Rotary
+旋轉式
+
+[real_transmission 85]
+Zigzag
+鋸齒形
+
+[real_transmission 86]
+Figure eight
+8字形
+
+[real_transmission 87]
+Automatic
+自排
+
+[real_transmission 88]
+its modder's own
+模組作者自製
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+車速過快，不適合此檔位
+
+[real_transmission 90]
+Range or ring on the lever
+排檔桿上的高低檔區或拉環
+
+[real_transmission 91]
+Second switch on the lever
+排檔桿上的第二個開關
+
+[real_transmission 92]
+Gear up
+升檔
+
+[real_transmission 93]
+Gear down
+降檔
+
+[real_transmission 94]
+Automatic on or off
+開啟或關閉自排
+
+[real_transmission 95]
+Pick the lever before the clutch
+踩離合器前選擇排檔桿

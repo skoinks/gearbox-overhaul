@@ -1,0 +1,558 @@
+German. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Kann nur im Hauptmenü unter MODS geändert werden.
+
+[core 2]
+Press a key
+Taste drücken
+
+[core 3]
+or
+oder
+
+[core 4]
+D-pad up
+Steuerkreuz hoch
+
+[core 5]
+D-pad down
+Steuerkreuz runter
+
+[core 6]
+D-pad left
+Steuerkreuz links
+
+[core 7]
+D-pad right
+Steuerkreuz rechts
+
+[core 8]
+left stick
+linker Stick
+
+[core 9]
+right stick
+rechter Stick
+
+[core 10]
+Cross
+Kreuz
+
+[core 11]
+Circle
+Kreis
+
+[core 12]
+Square
+Quadrat
+
+[core 13]
+Triangle
+Dreieck
+
+[core 14]
+The same key is also {1}.
+Dieselbe Taste gilt auch für: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Mit links und rechts wählst du Tastatur oder Controller. Dann drücken, um die Taste zu ändern.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Tastatur: neue Taste drücken. Esc behält die alte. Delete stellt die ursprüngliche wieder her. Backspace lässt sie leer.
+
+[core 17]
+To change the controller button
+Zum Ändern der Controllertaste
+
+[core 18]
+Press a button
+Taste drücken
+
+[core 19]
+Keyboard
+Tastatur
+
+[core 20]
+Controller
+Controller
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Keine Mods installiert. Lege .srmod-Dateien in den Ordner scripts/srmods und starte das Spiel neu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+die neue drücken. Für zwei zusammen die erste halten und die zweite drücken. Warten behält die alte. In dieser Zeile links halten für die ursprüngliche oder rechts für keine.
+
+[core 23]
+The same controller button is also {1}.
+Dieselbe Controllertaste gilt auch für: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Wirkt nur außerhalb des Trucks. Es kann also eine Taste sein, die beim Fahren etwas anderes tut.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Eine einzelne Taste verliert beim Fahren ihre Funktion aus dem Spiel.
+
+[core 26]
+Can't use {1}
+{1} geht nicht
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: Fehler, bis zum nächsten Laden aus
+
+[core 28]
+type
+tippen
+
+[core 29]
+delete
+löschen
+
+[core 30]
+space
+Leerzeichen
+
+[core 31]
+capital
+groß
+
+[core 32]
+done
+fertig
+
+[core 33]
+cancel
+abbrechen
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Das übernimmt Next Gen Gameplay, solange der Support dafür an ist.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Ohne Wirkung, wenn der Support für Next Gen Gameplay an ist.
+
+[core 36]
+Needs Clutch on.
+„Kupplung“ muss an sein.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+„Kupplung“ oder „Support für Next Gen Gameplay“ muss an sein.
+
+[core 38]
+Needs Stall in high gears on.
+„Abwürgen in hohen Gängen“ muss an sein.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Ist „Kupplung“ aus, starten die Pedale immer den Motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Ist „Support für Next Gen Gameplay“ an, starten die Pedale immer den Motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Ohne Wirkung beim Schaltschema „Automatik“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Mit dem Schaltschema „Automatik“ und „Support für Next Gen Gameplay“ starten die Pedale immer den Motor.
+
+[core 43]
+Needs Money shift damage on.
+„Schaden durch Verschalten“ muss an sein.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+Ein Schaltgetriebe mit Hebeln statt Automatik und Gangwähler. Halte die Kupplungstaste und zieh den Knauf eines Hebels mit der Maus: die H-Schaltung für die Gänge und das Verteilergetriebe für Allrad und Untersetzung. Starte das Spiel nach dem Ein- oder Ausschalten neu.
+
+[real_transmission 3]
+The truck's own
+Vom Truck
+
+[real_transmission 4]
+Shift pattern
+Schaltschema
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+„Vom Truck“ ist das normale H oder ein Schema, das für diesen Truck gemacht wurde. Die anderen gelten für jeden Truck. Eine Gruppe oder ein Ring liegt auf Z oder der rechten Maustaste. Am Controller ist es X bei gehaltener Kupplungstaste.
+
+[real_transmission 6]
+Ring for reverse and park
+Ring für Rückwärts und Parken
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+Bei Schemas mit Sperre für den Rückwärtsgang und bei P und R der Automatik muss der Ring gehalten werden: Z oder die rechte Maustaste oder am Controller X bei gehaltener Kupplungstaste. Aus: der Hebel geht ohne ihn hinein.
+
+[real_transmission 8]
+Brake for reverse and park
+Bremse für Rückwärts und Parken
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+Für dieselben Positionen muss das Bremspedal gehalten werden. Ist auch der Ring an, braucht es beides. Ohne Wirkung mit „Bremse halten für Rückwärts“.
+
+[real_transmission 10]
+Real gearboxes
+Echte Getriebe
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+Jeder Truck des Spiels bekommt die Gangzahl und das Schaltschema seines echten Getriebes. Aus: die Gangzahl aus dem Spiel bleibt. Ein unter „Schaltschema“ gewähltes Schema hat Vorrang. Wirkt nach einem Neustart des Spiels.
+
+[real_transmission 12]
+Mouse swipe
+Mauswischen
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+Bei gehaltener Kupplungstaste gibt es keinen Mauszeiger und die Mausbewegung bewegt den Hebel. Die Allradtaste wählt den Hebel, vor dem Halten oder dabei: erst das Getriebe, dann das Verteilergetriebe, dann weitere Hebel des Schemas.
+
+[real_transmission 14]
+Stick moves place to place
+Stick springt von Platz zu Platz
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+Am Controller oder mit „Mauswischen“ schickt ein Druck den Knauf zur nächsten Position in dieser Richtung. Gehalten geht es weiter zur übernächsten. Aus: der Knauf folgt dem Stick oder der Maus.
+
+[real_transmission 16]
+Shifter sensitivity sideways
+Hebelempfindlichkeit seitlich
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+Wie weit der Stick oder „Mauswischen“ den Hebel nach links und rechts bewegt. Niedriger braucht eine längere Bewegung.
+
+[real_transmission 18]
+Shifter sensitivity up and down
+Hebelempfindlichkeit hoch/runter
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+Wie weit der Stick oder „Mauswischen“ den Hebel hoch und runter bewegt. Niedriger braucht eine längere Bewegung.
+
+[real_transmission 20]
+Right stick
+Rechter Stick
+
+[real_transmission 21]
+Left stick
+Linker Stick
+
+[real_transmission 22]
+Off
+Aus
+
+[real_transmission 23]
+Lever switch button
+Taste für Hebelwechsel
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+Am Controller schaltet diese Taste bei gehaltener Kupplungstaste den Stick auf den nächsten Hebel: erst das Getriebe, dann das Verteilergetriebe, dann weitere Hebel des Schemas.
+
+[real_transmission 25]
+AWD button reaches low range
+Allradtaste bis Untersetzung
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+Drückst du am Controller die Allradtaste kurz darauf noch einmal, geht es von 4H weiter in Neutral und dann in die Untersetzung. Aus: sie wechselt nur zwischen 2H und 4H.
+
+[real_transmission 27]
+Light
+Leicht
+
+[real_transmission 28]
+Normal
+Normal
+
+[real_transmission 29]
+Strong
+Stark
+
+[real_transmission 30]
+Shifter vibration
+Hebelvibration
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+Der Controller lässt dich Schaltgassen, Synchronringe und Kupplung spüren. Ein Ruck, wenn ein Gang drin ist, und zwei kurze, wenn er nicht reingeht. Er vibriert auch, wenn das Getriebe kratzt oder der Motor gleich abstirbt. In den Einstellungen des Spiels muss „Vibration“ an sein.
+
+[real_transmission 32]
+Shift gears with buttons
+Gänge mit Tasten schalten
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+Schalte mit zwei Tasten statt mit dem Hebel hoch und runter. Geht bei jedem Schema und braucht weder Kupplung noch Ring. Der Rückwärtsgang geht nur fast im Stand hinein. Die Tasten legst du in den Zeilen „Hochschalten“ und „Runterschalten“ fest.
+
+[real_transmission 34]
+Hold brake to reverse
+Bremse halten für Rückwärts
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+Halte im Stand die Bremse, um den Rückwärtsgang einzulegen. Dann fährt die Bremse rückwärts und das Gas bremst. Halte im Stand das Gas, um wieder vorwärts zu fahren. Aus: du legst den Rückwärtsgang selbst ein.
+
+[real_transmission 36]
+Clutch
+Kupplung
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+Die Kupplungstaste funktioniert als Kupplung. Ist ein Gang drin und die Taste losgelassen, hält der Motor den Truck am Hang und fährt im Leerlauf an. Startest du den Motor mit Gang, macht der Truck einen Satz, und hältst du mit Gang an, stirbt der Motor ab. Nutze mit Next Gen Gameplay diese Kupplungstaste und lass „Clutch“ in seinem eigenen Menü ohne Taste.
+
+[real_transmission 38]
+Throttle starts the engine
+Gas startet den Motor
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+Gasgeben bei ausgeschaltetem Motor startet ihn. Nach dem Abwürgen lass das Gas los und drücke es erneut. Aus: du startest ihn mit der Motortaste. Ist „Kupplung“ aus, starten ihn die Pedale immer.
+
+[real_transmission 40]
+Stall in high gears
+Abwürgen in hohen Gängen
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+Bei losgelassener Kupplung stirbt der Motor ab, wenn der Truck eine Sekunde lang zu langsam für den Gang ist. Im ersten Gang und in der Untersetzung passiert das nicht. „Kupplung“ oder „Support für Next Gen Gameplay“ muss an sein.
+
+[real_transmission 42]
+Progressive pedals
+Progressive Pedale
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+Auf der Tastatur baut sich das Gas in etwa einer halben Sekunde auf. Die Bremse greift sofort halb und in einer Viertelsekunde ganz. Loslassen wirkt weiterhin sofort.
+
+[real_transmission 44]
+Engine braking
+Motorbremse
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+Bergab mit Gang und ohne Gas hält der Motor den Truck zurück. Steilere Hänge und niedrigere Gänge bremsen stärker. „Kupplung“ muss an sein.
+
+[real_transmission 46]
+Shift momentum
+Schwung beim Schalten
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+Der Truck behält beim Schalten sein Tempo, weil er kurz im alten Gang bleibt. Bremsen beendet das. „Kupplung“ muss an sein.
+
+[real_transmission 48]
+Synchros
+Synchronringe
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+Der Hebel muss den Gang einen Moment lang hineindrücken, und zwar länger, je weiter dessen Drehzahl vom letzten entfernt ist. Ein zu niedriger Gang für dein Tempo muss mit Kraft hinein. Lässt du zu früh los, bleibt es bei Neutral. Aus: der Hebel geht direkt hinein.
+
+[real_transmission 50]
+Money shift damage
+Schaden durch Verschalten
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+Schalten in einen zu niedrigen Gang für das Tempo beschädigt das Getriebe.
+
+[real_transmission 52]
+Stall warning
+Abwürgwarnung
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+Zeigt die Anzeige des Spiels mit fallender Nadel, wenn der Motor gleich abstirbt. Ist er aus, erscheint das Zeichen des Spiels über dem Fahrerhaus.
+
+[real_transmission 54]
+Low gear warning
+Warnung bei kleinem Gang
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+Bei gehaltener Kupplungstaste sind die für dein Tempo zu niedrigen Gänge am Hebel rot. Wählst du einen, steht es rechts auf dem Bildschirm.
+
+[real_transmission 56]
+Towing damage
+Abschleppschaden
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+Schleppst du einen Truck mit ausgeschaltetem Motor, nutzt sich sein Getriebe ab, außer das Verteilergetriebe steht auf Neutral. Mit Gang geht es schnell.
+
+[real_transmission 58]
+Quiet
+Leise
+
+[real_transmission 59]
+Loud
+Laut
+
+[real_transmission 60]
+Gearbox and axle sound
+Getriebe- und Achsgeräusch
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+Das Getriebe heult mit der Motordrehzahl und wird in niedrigen Gängen und unter Last lauter. Achsen und Verteilergetriebe heulen mit dem Tempo. Bei russischen Trucks hörst du das Getriebe deutlich, bei den anderen vor allem das Verteilergetriebe. Bestimmt auch das Heulen im Rückwärtsgang.
+
+[real_transmission 62]
+Turbo sound
+Turbogeräusch
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+Wie laut der Turbo im Vergleich zum Motor ist. Er wird mit Drehzahl und Gas lauter und fällt ab, wenn du vom Gas gehst. Nur bei Trucks mit Turbogeräusch.
+
+[real_transmission 64]
+Rework modded trucks' gears
+Gänge von Mod-Trucks anpassen
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+Mod-Trucks bekommen gleichmäßig abgestufte Gänge wie die Trucks des Spiels. Aus: sie behalten ihre eigenen Gänge und bekommen nur die Untersetzung dazu. Wirkt nach einem Neustart des Spiels.
+
+[real_transmission 66]
+Next Gen Gameplay support
+Support für Next Gen Gameplay
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+Zum Spielen mit der Mod Next Gen Gameplay. Stelle in ihrem Menü das Getriebe auf „Mod gearbox“ und „Driven with“ auf „Pad“ oder „Keyboard“. Bei „Wheel pedals“ nimmt sie keinen hier gewählten Gang an. Die Hebel wählen dann Gänge und Gruppe, und Next Gen Gameplay übernimmt das Fahren: Kriechen, Abwürgen, Motorbremse und Motorsound kommen von dort statt von dieser Mod. Die Pedal- und Schadensoptionen hier haben dann keine Wirkung. Starte das Spiel nach dem Ändern neu: Trucks mit 16 oder mehr Gängen haben damit keine Untersetzung.
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul: Untersetzung und neue Gänge sind aus.
+
+[real_transmission 69]
+ENGINE
+MOTOR
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+Dieser Truck: {1}, {2} Gänge, Schema: {3}.
+
+[real_transmission 71]
+They need the current Steam version of the game.
+Sie brauchen die aktuelle Steam-Version des Spiels.
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+Vielleicht stört eine andere Mod: siehe sr_gearbox.log
+
+[real_transmission 73]
+Usual H
+Normales H
+
+[real_transmission 74]
+Dogleg
+Dogleg
+
+[real_transmission 75]
+Range box
+Gruppengetriebe
+
+[real_transmission 76]
+Splitter
+Splitter
+
+[real_transmission 77]
+Double H
+Doppel-H
+
+[real_transmission 78]
+Ring for reverse
+Ring für Rückwärts
+
+[real_transmission 79]
+Twin stick
+Zwei Hebel
+
+[real_transmission 80]
+Sequential
+Sequenziell
+
+[real_transmission 81]
+Wave
+Welle
+
+[real_transmission 82]
+Spiral
+Spirale
+
+[real_transmission 83]
+Star
+Stern
+
+[real_transmission 84]
+Rotary
+Drehwähler
+
+[real_transmission 85]
+Zigzag
+Zickzack
+
+[real_transmission 86]
+Figure eight
+Acht
+
+[real_transmission 87]
+Automatic
+Automatik
+
+[real_transmission 88]
+its modder's own
+eigenes des Modders
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+ZU SCHNELL FÜR DIESEN GANG
+
+[real_transmission 90]
+Range or ring on the lever
+Gruppe oder Ring am Hebel
+
+[real_transmission 91]
+Second switch on the lever
+Zweiter Schalter am Hebel
+
+[real_transmission 92]
+Gear up
+Hochschalten
+
+[real_transmission 93]
+Gear down
+Runterschalten
+
+[real_transmission 94]
+Automatic on or off
+Automatik ein/aus
+
+[real_transmission 95]
+Pick the lever before the clutch
+Hebel vor dem Kuppeln wählen

@@ -212,7 +212,7 @@ same screen.
 | Gearbox | Ignore shifter | Off | Needed. On, it refuses them too |
 | Gearbox | Require clutch | Off | It doesn't see this mod's clutch, so every shift would count as one without it |
 | Controls | Clutch | No key | Use this mod's clutch key |
-| Controls | Gear up, Gear down, Neutral, Reverse, D | No key | They change gear without moving the lever, so the two no longer match |
+| Controls | Gear up, Gear down, Neutral, Reverse, D, AWD | Your choice | The levers here follow these keys. In low range AWD stays on |
 | Gearbox | H shifter | Off | For its own gear keys only |
 | Gearbox | Back to D | Never | This mod's lever picks the gear |
 | Gearbox | Creep in held gear | Your choice | On to pull away at idle, as with this mod's Clutch. The engine then stalls if the truck is stuck in gear |
@@ -248,6 +248,13 @@ The `for_modders` folder in the zip has:
 - **[guide.txt](for_modders/guide.txt):** how to make a pattern and put it in your truck, and what every setting does.
 - **[sample_gearbox.xml](for_modders/sample_gearbox.xml):** two finished gearboxes, a 10-speed range box and a 5-speed with an auxiliary
   lever and its own transfer case.
+
+## Languages
+
+The mod follows the game's language: English, Brazilian Portuguese, Chinese (Simplified and Traditional), Czech, French, German, Italian, Japanese, Korean, Polish and Spanish.
+
+The translations are made by AI, and corrections are welcome. The texts are in [translations](translations): open an issue here or leave a
+comment on mod.io with the better wording.
 
 ## Problems
 

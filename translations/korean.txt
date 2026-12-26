@@ -1,0 +1,558 @@
+Korean. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+메인 메뉴의 '모드'에서만 변경할 수 있습니다.
+
+[core 2]
+Press a key
+키를 누르세요
+
+[core 3]
+or
+또는
+
+[core 4]
+D-pad up
+방향 패드 위
+
+[core 5]
+D-pad down
+방향 패드 아래
+
+[core 6]
+D-pad left
+방향 패드 왼쪽
+
+[core 7]
+D-pad right
+방향 패드 오른쪽
+
+[core 8]
+left stick
+왼쪽 스틱
+
+[core 9]
+right stick
+오른쪽 스틱
+
+[core 10]
+Cross
+X 버튼
+
+[core 11]
+Circle
+동그라미 버튼
+
+[core 12]
+Square
+네모 버튼
+
+[core 13]
+Triangle
+세모 버튼
+
+[core 14]
+The same key is also {1}.
+같은 키가 '{1}'에도 사용됩니다.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+왼쪽과 오른쪽으로 키보드나 컨트롤러를 고른 뒤 눌러서 변경합니다.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+키보드: 새 키를 누르세요. Esc는 기존 키 유지, Delete는 기본값 복원, Backspace는 지정 해제입니다.
+
+[core 17]
+To change the controller button
+컨트롤러 버튼 변경:
+
+[core 18]
+Press a button
+버튼을 누르세요
+
+[core 19]
+Keyboard
+키보드
+
+[core 20]
+Controller
+컨트롤러
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+설치된 모드가 없습니다. .srmod 파일을 scripts/srmods 폴더에 넣고 게임을 재시작하세요.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+새 버튼을 누르세요. 두 개를 함께 쓰려면 첫 번째를 누른 채 두 번째를 누르세요. 기다리면 기존 버튼이 유지됩니다. 이 줄에서 왼쪽을 길게 누르면 기본값으로 돌아가고, 오른쪽을 길게 누르면 지정이 해제됩니다.
+
+[core 23]
+The same controller button is also {1}.
+같은 컨트롤러 버튼이 '{1}'에도 사용됩니다.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+트럭 밖에서만 작동하므로 운전 중에 다른 기능을 하는 버튼도 쓸 수 있습니다.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+버튼을 단독으로 지정하면 운전 중에는 그 버튼의 원래 기능이 작동하지 않습니다.
+
+[core 26]
+Can't use {1}
+사용할 수 없음: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+'{1}'에 오류가 발생해 다시 불러올 때까지 꺼집니다
+
+[core 28]
+type
+입력
+
+[core 29]
+delete
+지우기
+
+[core 30]
+space
+띄어쓰기
+
+[core 31]
+capital
+대문자
+
+[core 32]
+done
+완료
+
+[core 33]
+cancel
+취소
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 사용되지 않습니다.
+
+[core 36]
+Needs Clutch on.
+'클러치'를 켜야 합니다.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+'클러치' 또는 'Next Gen Gameplay 지원'을 켜야 합니다.
+
+[core 38]
+Needs Stall in high gears on.
+'고단 기어에서 시동 꺼짐'을 켜야 합니다.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+'클러치'가 꺼져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 41]
+Not used with the Automatic shift pattern.
+변속 패턴이 '자동'이면 사용되지 않습니다.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+변속 패턴이 '자동'이고 'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 43]
+Needs Money shift damage on.
+'과회전 변속 손상'을 켜야 합니다.
+
+[core 44]
+Not used with Hold brake to reverse on.
+'브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+자동 변속과 기어 선택기 대신 레버로 조작하는 수동 기어박스입니다. 클러치 키를 누른 채 마우스로 레버의 손잡이를 끄세요. 기어는 H 시프터로, AWD와 저속 레인지는 트랜스퍼 케이스로 조작합니다. 켜거나 끈 뒤에는 게임을 재시작하세요.
+
+[real_transmission 3]
+The truck's own
+트럭 고유
+
+[real_transmission 4]
+Shift pattern
+변속 패턴
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+'트럭 고유'는 일반 H 또는 그 트럭에 맞춘 패턴입니다. 나머지는 모든 트럭에 적용됩니다. 레인지나 링은 Z 키나 마우스 오른쪽 버튼으로, 컨트롤러에서는 클러치 키를 누른 채 X로 조작합니다.
+
+[real_transmission 6]
+Ring for reverse and park
+후진 및 주차 링
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+후진에 잠금이 있는 패턴과 '자동'의 P와 R은 링을 당기고 있어야 들어갑니다. Z 키나 마우스 오른쪽 버튼, 컨트롤러에서는 클러치 키를 누른 채 X입니다. 끄면 링 없이도 레버가 들어갑니다.
+
+[real_transmission 8]
+Brake for reverse and park
+후진 및 주차 브레이크
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+같은 위치에 넣을 때 브레이크 페달을 밟고 있어야 합니다. 링도 켜져 있으면 둘 다 필요합니다. '브레이크를 길게 눌러 후진'과 함께 쓸 수 없습니다.
+
+[real_transmission 10]
+Real gearboxes
+실제 기어박스
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+게임의 각 트럭이 실제 기어박스의 단수와 변속 패턴을 갖습니다. 끄면 게임의 단수를 유지합니다. '변속 패턴'에서 고른 패턴이 우선합니다. 게임을 재시작하면 적용됩니다.
+
+[real_transmission 12]
+Mouse swipe
+마우스 밀기
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+클러치 키를 누르고 있는 동안 커서가 사라지고 마우스를 움직이면 레버가 움직입니다. 클러치 키를 누르기 전이나 누르는 동안 AWD 키로 레버를 고릅니다. 기어박스, 트랜스퍼 케이스, 패턴의 나머지 레버 순서입니다.
+
+[real_transmission 14]
+Stick moves place to place
+스틱으로 한 칸씩 이동
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+컨트롤러나 '마우스 밀기'에서 한 번 밀면 손잡이가 그 방향의 다음 위치로 갑니다. 계속 밀고 있으면 그다음으로 넘어갑니다. 끄면 손잡이가 스틱이나 마우스를 그대로 따라갑니다.
+
+[real_transmission 16]
+Shifter sensitivity sideways
+시프터 민감도(좌우)
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+스틱이나 '마우스 밀기'로 레버가 좌우로 움직이는 정도입니다. 낮을수록 더 많이 움직여야 합니다.
+
+[real_transmission 18]
+Shifter sensitivity up and down
+시프터 민감도(상하)
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+스틱이나 '마우스 밀기'로 레버가 위아래로 움직이는 정도입니다. 낮을수록 더 많이 움직여야 합니다.
+
+[real_transmission 20]
+Right stick
+오른쪽 스틱
+
+[real_transmission 21]
+Left stick
+왼쪽 스틱
+
+[real_transmission 22]
+Off
+끔
+
+[real_transmission 23]
+Lever switch button
+레버 전환 버튼
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+컨트롤러에서 클러치 키를 누른 채 이 버튼을 누르면 스틱이 다음 레버로 넘어갑니다. 기어박스, 트랜스퍼 케이스, 패턴의 나머지 레버 순서입니다.
+
+[real_transmission 25]
+AWD button reaches low range
+AWD 버튼으로 저속 레인지
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+컨트롤러에서 AWD 버튼을 곧바로 다시 누르면 4H에서 중립, 저속 레인지로 넘어갑니다. 끄면 2H와 4H만 전환합니다.
+
+[real_transmission 27]
+Light
+약하게
+
+[real_transmission 28]
+Normal
+보통
+
+[real_transmission 29]
+Strong
+강하게
+
+[real_transmission 30]
+Shifter vibration
+시프터 진동
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+게이트, 싱크로, 클러치의 느낌이 컨트롤러로 전해집니다. 기어가 들어가면 한 번, 들어가지 않으면 두 번 진동합니다. 기어가 갈리거나 시동이 꺼지려 할 때도 진동합니다. 게임 설정에서 '진동'을 켜야 합니다.
+
+[real_transmission 32]
+Shift gears with buttons
+버튼으로 변속
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+레버 대신 두 버튼으로 기어를 올리고 내립니다. 모든 패턴에서 작동하며 클러치나 링이 필요 없습니다. 후진은 거의 멈췄을 때만 들어갑니다. 버튼은 '기어 올리기'와 '기어 내리기' 줄에서 정하세요.
+
+[real_transmission 34]
+Hold brake to reverse
+브레이크를 길게 눌러 후진
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+멈춘 상태에서 브레이크를 계속 밟으면 후진으로 들어갑니다. 그때는 브레이크로 후진하고 스로틀로 제동합니다. 멈춘 상태에서 스로틀을 계속 밟으면 다시 전진합니다. 끄면 직접 후진 기어를 넣습니다.
+
+[real_transmission 36]
+Clutch
+클러치
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+클러치 키가 실제 클러치처럼 작동합니다. 기어를 넣고 키를 떼면 비탈에서 엔진이 트럭을 잡아 주고, 공회전만으로 출발합니다. 기어를 넣은 채 시동을 걸면 트럭이 튀어 나가고, 멈추면 시동이 꺼집니다. Next Gen Gameplay와 함께 쓸 때는 이 클러치 키를 쓰고, 그 모드의 메뉴에 있는 Clutch에는 키를 지정하지 마세요.
+
+[real_transmission 38]
+Throttle starts the engine
+스로틀로 시동 걸기
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+엔진이 꺼져 있을 때 스로틀을 밟으면 시동이 걸립니다. 시동이 꺼진 뒤에는 스로틀을 뗐다가 다시 밟으세요. 끄면 엔진 키로 시동을 겁니다. '클러치'가 꺼져 있으면 항상 페달로 시동이 걸립니다.
+
+[real_transmission 40]
+Stall in high gears
+고단 기어에서 시동 꺼짐
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+클러치를 뗀 채 기어에 비해 너무 느린 속도가 1초간 이어지면 시동이 꺼집니다. 1단과 저속 레인지에서는 이렇게 꺼지지 않습니다. '클러치' 또는 'Next Gen Gameplay 지원'을 켜야 합니다.
+
+[real_transmission 42]
+Progressive pedals
+점진적 페달
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+키보드에서 스로틀이 약 0.5초에 걸쳐 강해집니다. 브레이크는 바로 절반까지 걸리고 나머지는 0.25초에 걸쳐 강해집니다. 떼면 즉시 풀립니다.
+
+[real_transmission 44]
+Engine braking
+엔진 브레이크
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+기어를 넣고 스로틀을 뗀 채 내리막을 가면 엔진이 트럭의 속도를 잡아 줍니다. 비탈이 가파르고 기어가 낮을수록 강해집니다. '클러치'를 켜야 합니다.
+
+[real_transmission 46]
+Shift momentum
+변속 중 속도 유지
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+변속하는 동안 잠시 이전 기어를 유지해 속도를 잃지 않습니다. 브레이크를 밟으면 끝납니다. '클러치'를 켜야 합니다.
+
+[real_transmission 48]
+Synchros
+싱크로
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+기어를 넣으려면 레버를 잠시 밀고 있어야 하며, 이전 기어와 회전 속도 차이가 클수록 오래 걸립니다. 속도에 비해 너무 낮은 기어는 억지로 밀어 넣어야 합니다. 너무 일찍 놓으면 중립에 머뭅니다. 끄면 레버가 바로 들어갑니다.
+
+[real_transmission 50]
+Money shift damage
+과회전 변속 손상
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+속도에 비해 너무 낮은 기어를 넣으면 트랜스미션이 손상됩니다.
+
+[real_transmission 52]
+Stall warning
+시동 꺼짐 경고
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+시동이 꺼지려 할 때 바늘이 떨어지는 게임의 계기를 표시합니다. 시동이 꺼지면 운전석 위에 게임의 표시가 나타납니다.
+
+[real_transmission 54]
+Low gear warning
+너무 낮은 기어 경고
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+클러치 키를 누르고 있으면 속도에 비해 너무 낮은 기어가 레버에 빨간색으로 표시됩니다. 그 기어를 고르면 화면 오른쪽에 경고가 나옵니다.
+
+[real_transmission 56]
+Towing damage
+견인 손상
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+엔진이 꺼진 트럭을 견인하면 트랜스퍼 케이스가 중립이 아닌 한 기어박스가 마모됩니다. 기어가 들어가 있으면 빨리 마모됩니다.
+
+[real_transmission 58]
+Quiet
+작게
+
+[real_transmission 59]
+Loud
+크게
+
+[real_transmission 60]
+Gearbox and axle sound
+기어박스 및 차축 소리
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+기어박스의 울음소리는 엔진 회전수를 따라가며 저단 기어와 부하가 걸릴 때 커집니다. 차축과 트랜스퍼 케이스는 속도에 따라 소리를 냅니다. 러시아 트럭에서는 기어박스 소리가 뚜렷하고, 나머지는 주로 트랜스퍼 케이스 소리가 들립니다. 후진할 때의 소리도 이 설정을 따릅니다.
+
+[real_transmission 62]
+Turbo sound
+터보 소리
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+엔진 소리에 대한 터보의 음량입니다. 회전수와 스로틀에 따라 커지고 스로틀을 떼면 줄어듭니다. 터보 소리가 있는 트럭에만 적용됩니다.
+
+[real_transmission 64]
+Rework modded trucks' gears
+모드 트럭 기어 재조정
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+모드 트럭의 기어 간격을 게임의 트럭처럼 고르게 만듭니다. 끄면 원래 기어를 유지하고 저속 레인지만 추가합니다. 게임을 재시작하면 적용됩니다.
+
+[real_transmission 66]
+Next Gen Gameplay support
+Next Gen Gameplay 지원
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+Next Gen Gameplay 모드와 함께 플레이하기 위한 설정입니다. 그 모드의 메뉴에서 gearbox를 Mod gearbox로, Driven with를 Pad나 Keyboard로 설정하세요. Wheel pedals로 두면 여기서 고른 기어를 모두 거부합니다. 기어와 레인지는 이 모드의 레버로 고르고, 주행은 Next Gen Gameplay가 맡습니다. 크리프, 시동 꺼짐, 엔진 브레이크, 엔진 소리는 그 모드의 것으로 바뀌고, 이 모드의 페달 및 손상 옵션은 작동하지 않습니다. 변경한 뒤에는 게임을 재시작하세요. 켜면 기어가 16단 이상인 트럭에는 저속 레인지가 없습니다.
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul: 저속 레인지와 새 기어가 꺼져 있습니다.
+
+[real_transmission 69]
+ENGINE
+엔진
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+이 트럭은 {1}, 기어는 {2}단입니다: {3}.
+
+[real_transmission 71]
+They need the current Steam version of the game.
+게임의 최신 Steam 버전이 필요합니다.
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+다른 모드와 충돌하는 것 같습니다. sr_gearbox.log를 확인하세요
+
+[real_transmission 73]
+Usual H
+일반 H
+
+[real_transmission 74]
+Dogleg
+도그레그
+
+[real_transmission 75]
+Range box
+레인지 전환
+
+[real_transmission 76]
+Splitter
+스플리터
+
+[real_transmission 77]
+Double H
+더블 H
+
+[real_transmission 78]
+Ring for reverse
+후진 링
+
+[real_transmission 79]
+Twin stick
+트윈 스틱
+
+[real_transmission 80]
+Sequential
+시퀀셜
+
+[real_transmission 81]
+Wave
+물결
+
+[real_transmission 82]
+Spiral
+나선
+
+[real_transmission 83]
+Star
+별
+
+[real_transmission 84]
+Rotary
+로터리
+
+[real_transmission 85]
+Zigzag
+지그재그
+
+[real_transmission 86]
+Figure eight
+8자
+
+[real_transmission 87]
+Automatic
+자동
+
+[real_transmission 88]
+its modder's own
+모드 제작자 고유
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+이 기어에는 너무 빠름
+
+[real_transmission 90]
+Range or ring on the lever
+레버의 레인지 또는 링
+
+[real_transmission 91]
+Second switch on the lever
+레버의 두 번째 스위치
+
+[real_transmission 92]
+Gear up
+기어 올리기
+
+[real_transmission 93]
+Gear down
+기어 내리기
+
+[real_transmission 94]
+Automatic on or off
+자동 변속 켜기/끄기
+
+[real_transmission 95]
+Pick the lever before the clutch
+클러치 전에 레버 선택

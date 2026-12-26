@@ -1,0 +1,558 @@
+Czech. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Lze změnit pouze v hlavní nabídce v části MODY.
+
+[core 2]
+Press a key
+Stiskni klávesu
+
+[core 3]
+or
+nebo
+
+[core 4]
+D-pad up
+D-pad nahoru
+
+[core 5]
+D-pad down
+D-pad dolů
+
+[core 6]
+D-pad left
+D-pad doleva
+
+[core 7]
+D-pad right
+D-pad doprava
+
+[core 8]
+left stick
+levá páčka
+
+[core 9]
+right stick
+pravá páčka
+
+[core 10]
+Cross
+Křížek
+
+[core 11]
+Circle
+Kolečko
+
+[core 12]
+Square
+Čtverec
+
+[core 13]
+Triangle
+Trojúhelník
+
+[core 14]
+The same key is also {1}.
+Stejná klávesa je také: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
+
+[core 17]
+To change the controller button
+Chceš-li změnit tlačítko ovladače,
+
+[core 18]
+Press a button
+Stiskni tlačítko
+
+[core 19]
+Keyboard
+Klávesnice
+
+[core 20]
+Controller
+Ovladač
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nejsou nainstalované žádné mody. Vlož soubory .srmod do složky scripts/srmods a restartuj hru.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+stiskni nové. Pro dvě najednou podrž první a stiskni druhé. Počkej, chceš-li ponechat staré. Na tomto řádku podrž doleva pro původní nebo doprava pro žádné.
+
+[core 23]
+The same controller button is also {1}.
+Stejné tlačítko ovladače je také: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Funguje jen mimo auto, takže to může být tlačítko, které při jízdě dělá něco jiného.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Samostatné tlačítko přestane při jízdě dělat to, k čemu ho používá hra.
+
+[core 26]
+Can't use {1}
+Nelze použít: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 28]
+type
+napsat
+
+[core 29]
+delete
+smazat
+
+[core 30]
+space
+mezera
+
+[core 31]
+capital
+velké písmeno
+
+[core 32]
+done
+hotovo
+
+[core 33]
+cancel
+zrušit
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nepoužívá se při zapnuté volbě „Podpora Next Gen Gameplay“.
+
+[core 36]
+Needs Clutch on.
+Vyžaduje volbu „Spojka“.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Vyžaduje volbu „Spojka“ nebo „Podpora Next Gen Gameplay“.
+
+[core 38]
+Needs Stall in high gears on.
+Vyžaduje volbu „Zhasínání na vysoký stupeň“.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Při vypnuté volbě „Spojka“ pedály vždy nastartují motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Při zapnuté volbě „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nepoužívá se se schématem řazení „Automatické“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Se schématem řazení „Automatické“ a volbou „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 43]
+Needs Money shift damage on.
+Vyžaduje volbu „Poškození špatným podřazením“.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nepoužívá se při zapnuté volbě „Couvání brzdou“.
+
+[real_transmission 1]
+Gearbox Overhaul
+Gearbox Overhaul
+
+[real_transmission 2]
+A manual gearbox with levers in place of the automatic and the gear selector. Hold the clutch key and drag a lever's knob with the mouse: the H shifter for gears and the transfer case for AWD and low range. Restart the game after switching it on or off.
+Manuální převodovka s pákami místo automatu a voliče rychlostí. Podrž klávesu spojky a táhni myší za hlavici páky: řadicí páka řadí stupně a páka rozdělovací převodovky zapíná AWD a redukci. Po zapnutí nebo vypnutí restartuj hru.
+
+[real_transmission 3]
+The truck's own
+Vlastní schéma auta
+
+[real_transmission 4]
+Shift pattern
+Schéma řazení
+
+[real_transmission 5]
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
+„Vlastní schéma auta“ je běžné H nebo schéma vytvořené pro dané auto. Ostatní fungují u každého auta. Skupina nebo objímka je na Z nebo pravém tlačítku myši, na ovladači na X s podrženou klávesou spojky.
+
+[real_transmission 6]
+Ring for reverse and park
+Objímka pro R a P
+
+[real_transmission 7]
+Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
+Schémata s blokací zpátečky a polohy P a R ve schématu „Automatické“ vyžadují podrženou objímku: Z, pravé tlačítko myši nebo X na ovladači s podrženou klávesou spojky. Vypnuto: páka tam jde i bez ní.
+
+[real_transmission 8]
+Brake for reverse and park
+Brzda pro R a P
+
+[real_transmission 9]
+The same places need the brake pedal held. With the ring on too it takes both. Not used with Hold brake to reverse.
+Stejné polohy vyžadují sešlápnutou brzdu. Když je zapnutá i objímka, je potřeba obojí. Nepoužívá se při zapnuté volbě „Couvání brzdou“.
+
+[real_transmission 10]
+Real gearboxes
+Skutečné převodovky
+
+[real_transmission 11]
+Each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. Off keeps the number of gears it has in the game. A pattern picked in Shift pattern goes before it. Takes effect when the game is restarted.
+Každé auto ze hry dostane počet stupňů a schéma řazení své skutečné převodovky. Vypnuto: počet stupňů zůstane jako ve hře. Schéma vybrané ve volbě „Schéma řazení“ má přednost. Projeví se po restartu hry.
+
+[real_transmission 12]
+Mouse swipe
+Pohyb myší
+
+[real_transmission 13]
+With the clutch key held there is no cursor and moving the mouse moves the lever. The AWD key picks the lever before or while holding it: the gearbox then the transfer case then any others the pattern has.
+Při podržené klávese spojky není vidět kurzor a pohyb myši hýbe pákou. Klávesa AWD vybírá páku před sešlápnutím spojky i během něj: převodovka, rozdělovací převodovka a pak případné další páky schématu.
+
+[real_transmission 14]
+Stick moves place to place
+Páčka skáče po polohách
+
+[real_transmission 15]
+On a controller or with Mouse swipe a push sends the knob to the next place that way. Held it goes on to the next one. Off the knob follows the stick or the mouse.
+Na ovladači nebo s volbou „Pohyb myší“ jedno zatlačení posune hlavici do další polohy tím směrem. Při podržení pokračuje dál. Vypnuto: hlavice sleduje páčku nebo myš.
+
+[real_transmission 16]
+Shifter sensitivity sideways
+Citlivost řazení do stran
+
+[real_transmission 17]
+How far the stick or Mouse swipe moves the lever left and right. Lower needs a longer move.
+Jak daleko páčka nebo „Pohyb myší“ posune řadicí páku doleva a doprava. Nižší hodnota vyžaduje delší pohyb.
+
+[real_transmission 18]
+Shifter sensitivity up and down
+Citlivost řazení nahoru a dolů
+
+[real_transmission 19]
+How far the stick or Mouse swipe moves the lever up and down. Lower needs a longer move.
+Jak daleko páčka nebo „Pohyb myší“ posune řadicí páku nahoru a dolů. Nižší hodnota vyžaduje delší pohyb.
+
+[real_transmission 20]
+Right stick
+Pravá páčka
+
+[real_transmission 21]
+Left stick
+Levá páčka
+
+[real_transmission 22]
+Off
+Vyp.
+
+[real_transmission 23]
+Lever switch button
+Tlačítko výběru páky
+
+[real_transmission 24]
+On a controller with the clutch key held this button moves the stick to the next lever: the gearbox then the transfer case then any others the pattern has.
+Na ovladači s podrženou klávesou spojky toto tlačítko přesune páčku na další páku: převodovka, rozdělovací převodovka a pak případné další páky schématu.
+
+[real_transmission 25]
+AWD button reaches low range
+Tlačítko AWD zapíná i redukci
+
+[real_transmission 26]
+On a controller pressing the AWD button again soon after goes on from 4H to neutral and then low range. Off it only switches between 2H and 4H.
+Na ovladači další rychlý stisk tlačítka AWD pokračuje ze 4H na neutrál a pak na redukci. Vypnuto: přepíná jen mezi 2H a 4H.
+
+[real_transmission 27]
+Light
+Slabé
+
+[real_transmission 28]
+Normal
+Normální
+
+[real_transmission 29]
+Strong
+Silné
+
+[real_transmission 30]
+Shifter vibration
+Vibrace řadicí páky
+
+[real_transmission 31]
+The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
+Na ovladači ucítíš polohy páky, synchrony a spojku. Jedno zavibrování, když stupeň zapadne, a dvě, když ne. Vibruje také, když převodovka skřípe nebo když motor za chvíli zhasne. Vyžaduje zapnuté vibrace v nastavení hry.
+
+[real_transmission 32]
+Shift gears with buttons
+Řazení tlačítky
+
+[real_transmission 33]
+Go up and down through the gears with two buttons instead of the lever. Works on any pattern and needs no clutch or ring. Reverse only goes in when nearly stopped. Set the buttons in the Gear up and Gear down rows.
+Řaď nahoru a dolů dvěma tlačítky místo pákou. Funguje s každým schématem a bez spojky i objímky. Zpátečka zapadne jen skoro na místě. Tlačítka nastavíš na řádcích „Zařadit výš“ a „Zařadit níž“.
+
+[real_transmission 34]
+Hold brake to reverse
+Couvání brzdou
+
+[real_transmission 35]
+Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
+Podrž brzdu, když stojíš, a zařadí se zpátečka. Brzda pak jede dozadu a plyn brzdí. Chceš-li jet zase dopředu, zastav a podrž plyn. Vypnuto: zpátečku řadíš ručně.
+
+[real_transmission 36]
+Clutch
+Spojka
+
+[real_transmission 37]
+The clutch key works as a clutch. In gear with the key up the engine holds the truck on a slope and pulls away at idle. Starting the engine in gear lurches and stopping in gear stalls. With Next Gen Gameplay use this clutch key and leave the Clutch in its own menu without a key.
+Klávesa spojky funguje jako spojka. Se zařazeným stupněm a puštěnou klávesou motor drží auto ve svahu a rozjíždí se na volnoběh. Startování se zařazeným stupněm autem cukne a zastavení se zařazeným stupněm motor zhasne. S Next Gen Gameplay používej tuto klávesu spojky a „Clutch“ v jeho nabídce nech bez klávesy.
+
+[real_transmission 38]
+Throttle starts the engine
+Plyn startuje motor
+
+[real_transmission 39]
+Pressing the throttle with the engine off starts it. After a stall let go of the throttle and press it again. Off you start it with the engine key. With Clutch off the pedals always start it.
+Sešlápnutí plynu při vypnutém motoru ho nastartuje. Když motor zhasne, pusť plyn a sešlápni ho znovu. Vypnuto: startuješ klávesou motoru. Při vypnuté volbě „Spojka“ pedály vždy nastartují motor.
+
+[real_transmission 40]
+Stall in high gears
+Zhasínání na vysoký stupeň
+
+[real_transmission 41]
+With the clutch up the engine stalls if the truck stays too slow for the gear for a second. First gear and low range don't stall this way. Needs Clutch or Next Gen Gameplay support on.
+S puštěnou spojkou motor zhasne, když auto jede sekundu na daný stupeň moc pomalu. Na první stupeň a na redukci se to nestává. Vyžaduje volbu „Spojka“ nebo „Podpora Next Gen Gameplay“.
+
+[real_transmission 42]
+Progressive pedals
+Plynulé pedály
+
+[real_transmission 43]
+On a keyboard the throttle builds up over about half a second. The brake takes half at once and the rest over a quarter of a second. Letting go stays instant.
+Na klávesnici plyn narůstá asi půl sekundy. Brzda zabere hned napůl a zbytek přidá za čtvrt sekundy. Puštění je okamžité.
+
+[real_transmission 44]
+Engine braking
+Brzdění motorem
+
+[real_transmission 45]
+With no throttle going downhill in gear the engine holds the truck back. Steeper hills and lower gears hold it harder. Needs Clutch on.
+Když jedeš z kopce se zařazeným stupněm a bez plynu, motor auto přibrzďuje. Čím prudší kopec a nižší stupeň, tím víc. Vyžaduje volbu „Spojka“.
+
+[real_transmission 46]
+Shift momentum
+Setrvačnost při řazení
+
+[real_transmission 47]
+The truck carries its speed through a shift by staying in the old gear for a moment. The brake ends it. Needs Clutch on.
+Auto si při řazení udrží rychlost, protože ještě chvilku zůstane na starém stupni. Brzda to ukončí. Vyžaduje volbu „Spojka“.
+
+[real_transmission 48]
+Synchros
+Synchrony
+
+[real_transmission 49]
+The lever has to push a gear in for a moment and longer the further its speed is from the last one. A gear too low for your speed has to be forced. Let go too early and it stays in neutral. Off the lever goes straight in.
+Páka musí stupeň chvilku tlačit, a to tím déle, čím víc se jeho rychlost liší od předchozího. Stupeň na tvou rychlost moc nízký musíš zařadit silou. Když pustíš moc brzy, zůstane neutrál. Vypnuto: páka zapadne rovnou.
+
+[real_transmission 50]
+Money shift damage
+Poškození špatným podřazením
+
+[real_transmission 51]
+Shifting into a gear too low for the speed damages the transmission.
+Zařazení stupně, který je na danou rychlost moc nízký, poškodí převodovku.
+
+[real_transmission 52]
+Stall warning
+Varování před zhasnutím
+
+[real_transmission 53]
+Shows the game's dial with a falling needle when the engine is about to stall. Once it has stalled the game's mark shows over the cab.
+Když motor za chvíli zhasne, ukáže budík ze hry s klesající ručičkou. Po zhasnutí se nad kabinou objeví značka ze hry.
+
+[real_transmission 54]
+Low gear warning
+Varování před nízkým stupněm
+
+[real_transmission 55]
+With the clutch key held the gears too low for your speed are red on the lever. Picking one says so on the right of the screen.
+Při podržené klávese spojky jsou stupně na tvou rychlost moc nízké na páce červené. Když takový vybereš, objeví se vpravo na obrazovce upozornění.
+
+[real_transmission 56]
+Towing damage
+Poškození při tažení
+
+[real_transmission 57]
+Towing a truck with its engine off wears its gearbox unless its transfer case is in neutral. In gear it wears fast.
+Tažení auta s vypnutým motorem opotřebovává jeho převodovku, pokud nemá rozdělovací převodovku na neutrálu. Se zařazeným stupněm se opotřebovává rychle.
+
+[real_transmission 58]
+Quiet
+Tiché
+
+[real_transmission 59]
+Loud
+Hlasité
+
+[real_transmission 60]
+Gearbox and axle sound
+Zvuk převodovky a náprav
+
+[real_transmission 61]
+The gearbox whines with the engine's revs and is louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly and on the rest mostly the transfer case. Also sets the whine in reverse.
+Převodovka kvílí podle otáček motoru, hlasitěji na nízké stupně a při zátěži. Nápravy a rozdělovací převodovka kvílí podle rychlosti. U ruských aut je převodovka zřetelně slyšet, u ostatních hlavně ta rozdělovací. Nastavuje i kvílení na zpátečku.
+
+[real_transmission 62]
+Turbo sound
+Zvuk turba
+
+[real_transmission 63]
+How loud the turbo is next to the engine. It builds up with revs and throttle and drops when you lift off. Only for trucks with a turbo sound.
+Jak hlasité je turbo oproti motoru. Sílí s otáčkami a plynem a po ubrání plynu slábne. Jen pro auta se zvukem turba.
+
+[real_transmission 64]
+Rework modded trucks' gears
+Nové převody aut z modů
+
+[real_transmission 65]
+Modded trucks get evenly spaced gears like the game's own trucks. Off keeps their own gears and only adds low range. Takes effect when the game is restarted.
+Auta z modů dostanou rovnoměrně odstupňované převody jako auta ze hry. Vypnuto: nechá jim vlastní převody a přidá jen redukci. Projeví se po restartu hry.
+
+[real_transmission 66]
+Next Gen Gameplay support
+Podpora Next Gen Gameplay
+
+[real_transmission 67]
+For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod gearbox and Driven with to Pad or Keyboard. On Wheel pedals it refuses every gear picked here. The levers here then pick the gears and the range and Next Gen Gameplay does the driving: its creep and stalls and engine braking and engine sound take over from this mod's. The pedal and damage options here then do nothing. Restart the game after changing it: trucks with 16 or more gears have no low range with this on.
+Pro hraní s modem Next Gen Gameplay. V jeho nabídce nastav převodovku na Mod gearbox a Driven with na Pad nebo Keyboard. S Wheel pedals odmítne každý stupeň zařazený tady. Zdejší páky pak vybírají stupně a redukci a o jízdu se stará Next Gen Gameplay: jeho popojíždění, zhasínání, brzdění motorem a zvuk motoru nahradí ty z tohoto modu. Zdejší volby pedálů a poškození pak nic nedělají. Po změně restartuj hru: auta s 16 a více stupni při tom nemají redukci.
+
+[real_transmission 68]
+Gearbox Overhaul: low range and the new gears are off.
+Gearbox Overhaul: redukce a nové převody jsou vypnuté.
+
+[real_transmission 69]
+ENGINE
+MOTOR
+
+[real_transmission 70]
+This truck is {1} with {2} gears: {3}.
+Toto auto je {1}, počet stupňů: {2}, schéma: {3}.
+
+[real_transmission 71]
+They need the current Steam version of the game.
+Vyžadují aktuální verzi hry na Steamu.
+
+[real_transmission 72]
+Another mod may be in the way: see sr_gearbox.log
+Možná překáží jiný mod: viz sr_gearbox.log
+
+[real_transmission 73]
+Usual H
+Běžné H
+
+[real_transmission 74]
+Dogleg
+Jednička dolů
+
+[real_transmission 75]
+Range box
+Dvě skupiny
+
+[real_transmission 76]
+Splitter
+S půlením
+
+[real_transmission 77]
+Double H
+Dvojité H
+
+[real_transmission 78]
+Ring for reverse
+Objímka pro R
+
+[real_transmission 79]
+Twin stick
+Dvě páky
+
+[real_transmission 80]
+Sequential
+Sekvenční
+
+[real_transmission 81]
+Wave
+Vlna
+
+[real_transmission 82]
+Spiral
+Spirála
+
+[real_transmission 83]
+Star
+Hvězda
+
+[real_transmission 84]
+Rotary
+Kruhové
+
+[real_transmission 85]
+Zigzag
+Cikcak
+
+[real_transmission 86]
+Figure eight
+Osmička
+
+[real_transmission 87]
+Automatic
+Automatické
+
+[real_transmission 88]
+its modder's own
+vlastní od autora modu
+
+[real_transmission 89]
+TOO FAST FOR THIS GEAR
+MOC RYCHLE NA TENTO STUPEŇ
+
+[real_transmission 90]
+Range or ring on the lever
+Skupina nebo objímka na páce
+
+[real_transmission 91]
+Second switch on the lever
+Druhý přepínač na páce
+
+[real_transmission 92]
+Gear up
+Zařadit výš
+
+[real_transmission 93]
+Gear down
+Zařadit níž
+
+[real_transmission 94]
+Automatic on or off
+Automat zap./vyp.
+
+[real_transmission 95]
+Pick the lever before the clutch
+Výběr páky před spojkou
