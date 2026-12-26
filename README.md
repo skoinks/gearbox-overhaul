@@ -65,8 +65,10 @@ the game.
 
 You can also pick the gearbox for any truck yourself, modded ones too, with one line in a text file.
 
-[Real gearboxes](REAL_GEARBOXES.md) lists what every truck gets and how to write the file. It also marks how sure each one is: 25 trucks
-are backed by sources, and for the other 95 the truck, its gearbox or its pattern is partly a best guess.
+[Real gearboxes](REAL_GEARBOXES.md) lists what every truck gets and how to write the file. It also marks how sure each one is: 27 trucks
+are backed by sources, and for the other 93 the truck, its gearbox or its pattern is partly a best guess.
+If you find a mistake, please open an issue here or leave a comment on mod.io. A manual, a data sheet or a photo of the shift pattern
+helps a lot.
 
 ## Requirements
 
