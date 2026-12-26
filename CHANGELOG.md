@@ -2,7 +2,8 @@
 
 ## 1.23
 
-- Fixed: the automatic shifted up without a break on trucks with 18 gears, such as the Avenhorn A15. It skips gears now, so every shift changes the revs.
+- Fixed: the automatic shifted up without a break on trucks with 18 gears. It skips gears now, so every shift changes the revs.
+- The Avenhorn A15 has a 6-speed Allison, as the Pacific P12 and P16, instead of a modern 18-speed.
 - With Exterior Gauges, the gear indicator shows L in neutral and reverse too when the transfer case is in low.
 
 ## 1.22

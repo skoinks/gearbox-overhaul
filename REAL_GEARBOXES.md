@@ -48,7 +48,7 @@ issue with a source.
 | ANK MK38 CIVILIAN | `ank_mk38_ht` | Allison MT654CR 5-speed | 5 | automatic | likely |
 | Ankatra 1160 | `ankatra_1160` | Valmet 1502 16-speed tractor box | 16 | manual | typical |
 | Aramatsu Forester | `aramatsu_forester` | John Deere 1210E hydrostatic 2 ranges | 2 | automatic | typical |
-| AVENHORN A15 | `avenhorn_a15` | Fuller RTLO-18918B 18-speed | 18 | manual | typical |
+| AVENHORN A15 | `avenhorn_a15` | Allison CLBT 5960/6061 6-speed off-highway | 6 | automatic | typical |
 | Azov 42-20 Antarctic | `azov_4220_antarctic` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | typical |
 | Azov 43-191 "Sprinter" | `azov_43_191_sprinter` | KamAZ-15 (154) 5-speed with front splitter | 10 | manual | likely |
 | Azov 5319 | `azov_5319` | Allison 4500 6-speed with a lever | 6 | automatic | typical |
