@@ -177,9 +177,9 @@ Richiede «Danni da fuorigiri» attivo.
 Not used with Hold brake to reverse on.
 Non usato con «Tieni il freno per la retro» attivo.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-Lo fa Exterior Gauges. La sua opzione “Correzione strumenti cabina” è attiva.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Lo fa Gauges Overhaul. La sua opzione “Correzione strumenti cabina” è attiva.
 
 [real_transmission 1]
 Gearbox Overhaul

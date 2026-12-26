@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-Das macht Exterior Gauges. Dort ist „Instrumente-Fix“ eingeschaltet.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Das macht Gauges Overhaul. Dort ist „Instrumente-Fix“ eingeschaltet.
 
 [real_transmission 1]
 Gearbox Overhaul

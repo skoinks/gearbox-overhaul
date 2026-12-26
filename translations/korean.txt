@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 '브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-Exterior Gauges가 이 기능을 합니다. 그쪽의 “운전석 계기 수정” 옵션이 켜져 있습니다.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul가 이 기능을 합니다. 그쪽의 “운전석 계기 수정” 옵션이 켜져 있습니다.
 
 [real_transmission 1]
 Gearbox Overhaul

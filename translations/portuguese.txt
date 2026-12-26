@@ -177,9 +177,9 @@ Requer “Dano por redução errada” ativado.
 Not used with Hold brake to reverse on.
 Não é usado com “Segurar freio para dar ré” ativado.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-O Exterior Gauges faz isso. A opção “Correção do painel” dele está ligada.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+O Gauges Overhaul faz isso. A opção “Correção do painel” dele está ligada.
 
 [real_transmission 1]
 Gearbox Overhaul

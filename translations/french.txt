@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Sans effet quand « Maintenir frein pour reculer » est activé.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-Exterior Gauges s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
 
 [real_transmission 1]
 Gearbox Overhaul

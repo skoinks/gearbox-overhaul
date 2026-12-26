@@ -177,9 +177,9 @@ Requiere «Daño por reducir de más» activado.
 Not used with Hold brake to reverse on.
 No se usa con «Mantener freno para reversa» activado.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-Exterior Gauges ya lo hace. Su propia opción “Arreglo del tablero” está activada.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul ya lo hace. Su propia opción “Arreglo del tablero” está activada.
 
 [real_transmission 1]
 Gearbox Overhaul
