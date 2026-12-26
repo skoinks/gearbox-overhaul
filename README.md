@@ -263,6 +263,7 @@ Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `D
 
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
 - [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Exterior Gauges](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
