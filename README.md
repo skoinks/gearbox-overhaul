@@ -181,7 +181,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Progressive pedals | On | On a keyboard, throttle and brake build up over a moment | Off for full throttle at once. No effect on a controller or wheel |
 | Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
 | Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
-| Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly, on the rest mostly the transfer case | Quiet, Loud or Off, to taste |
+| Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly, on the rest mostly the transfer case. Also sets the whine in reverse | Quiet, Loud or Off, to taste |
 | Turbo sound | Normal | The turbo builds up with revs and throttle and drops when you lift off. Only on trucks with a turbo sound | Quiet, Loud or Off, to taste |
 
 With the **Automatic** pattern, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.

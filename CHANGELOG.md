@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.21
+
+- Fixed: Gearbox and axle sound didn't change the whine in reverse. Off silences it now.
+
 ## 1.20
 
 - Synchros: a new option, on by default. Each gear needs a short push before it goes in, and a gear too low for your speed has to be forced.
