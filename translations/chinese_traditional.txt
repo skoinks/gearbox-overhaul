@@ -65,6 +65,10 @@ Left and right choose the keyboard or the controller. Then press to change it.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 鍵盤：按下新按鍵。Esc保留原按鍵，Delete恢復預設，Backspace清除按鍵。
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+方向盤：選擇鍵盤一側，然後按下方向盤上的按鈕。原按鍵仍然有效。
+
 [core 17]
 To change the controller button
 變更控制器按鈕：
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 「{1}」發生錯誤，重新載入前將保持關閉
+
+[core 49]
+Wheel button {1}
+方向盤按鈕{1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Shifter vibration
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 透過控制器感受檔位、同步器和離合器。入檔時震動一下，未入檔時震動兩下。變速箱打齒或引擎即將熄火時也會震動。需要在遊戲設定中開啟「震動」。
 
+[real_transmission 96]
+Steering wheel shifter
+方向盤排檔
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+用方向盤控制器的排檔來移動排檔桿。退出檔位即為空檔。遊戲中Logitech G920和G923的附排檔預設無需設定。其他排檔請使用按鍵清單中的「排檔」各列：按下一列，然後將排檔打入該檔位。高低檔區和第二個開關也可以設在方向盤按鈕上。
+
 [real_transmission 32]
 Shift gears with buttons
 用按鈕換檔
@@ -453,6 +469,10 @@ For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod g
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul：低速檔區和新檔位已關閉。
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+排檔：位置{1}至{2}
+
 [real_transmission 69]
 ENGINE
 引擎
@@ -560,3 +580,31 @@ Automatic on or off
 [real_transmission 95]
 Pick the lever before the clutch
 踩離合器前選擇排檔桿
+
+[real_transmission 99]
+Shifter: 1st gear
+排檔：1檔
+
+[real_transmission 100]
+Shifter: 2nd gear
+排檔：2檔
+
+[real_transmission 101]
+Shifter: 3rd gear
+排檔：3檔
+
+[real_transmission 102]
+Shifter: 4th gear
+排檔：4檔
+
+[real_transmission 103]
+Shifter: 5th gear
+排檔：5檔
+
+[real_transmission 104]
+Shifter: 6th gear
+排檔：6檔
+
+[real_transmission 105]
+Shifter: reverse
+排檔：倒車檔

@@ -65,6 +65,10 @@ Left and right choose the keyboard or the controller. Then press to change it.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+ハンドル: キーボード側を選び、ハンドルのボタンを押します。キーもそのまま使えます。
+
 [core 17]
 To change the controller button
 コントローラーのボタンの変更:
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 49]
+Wheel button {1}
+ハンドルボタン{1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Shifter vibration
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 ゲート、シンクロ、クラッチの感触がコントローラーに伝わります。ギアが入ると1回、入り損ねると2回振動します。ギア鳴りやエンスト寸前にも振動します。ゲーム本体の設定で「振動」をオンにする必要があります。
 
+[real_transmission 96]
+Steering wheel shifter
+ハンドルのシフター
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+ハンドルコントローラーのシフターでレバーを動かします。ギアから抜くとニュートラルです。Logitech G920とG923用のシフター付きプリセットは設定なしで使えます。ほかのシフターは、キー一覧の「シフター」の行を押してから、そのギアに入れて設定します。レンジと2つ目のスイッチもハンドルのボタンに割り当てられます。
+
 [real_transmission 32]
 Shift gears with buttons
 ボタンで変速
@@ -453,6 +469,10 @@ Next Gen Gameplayと一緒に使うための設定です。そのメニューで
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul: ローレンジと新しいギアはオフです。
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+シフター: 位置{1}～{2}
+
 [real_transmission 69]
 ENGINE
 エンジン
@@ -560,3 +580,31 @@ Automatic on or off
 [real_transmission 95]
 Pick the lever before the clutch
 クラッチの前にレバーを選択
+
+[real_transmission 99]
+Shifter: 1st gear
+シフター: 1速
+
+[real_transmission 100]
+Shifter: 2nd gear
+シフター: 2速
+
+[real_transmission 101]
+Shifter: 3rd gear
+シフター: 3速
+
+[real_transmission 102]
+Shifter: 4th gear
+シフター: 4速
+
+[real_transmission 103]
+Shifter: 5th gear
+シフター: 5速
+
+[real_transmission 104]
+Shifter: 6th gear
+シフター: 6速
+
+[real_transmission 105]
+Shifter: reverse
+シフター: バック

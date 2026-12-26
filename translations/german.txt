@@ -65,6 +65,10 @@ Mit links und rechts wählst du Tastatur oder Controller. Dann drücken, um die 
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Tastatur: neue Taste drücken. Esc behält die alte. Delete stellt die ursprüngliche wieder her. Backspace lässt sie leer.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Lenkrad: wähle die Tastaturseite und drücke eine Taste am Lenkrad. Die Taste der Tastatur geht weiterhin.
+
 [core 17]
 To change the controller button
 Zum Ändern der Controllertaste
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 {1}: Fehler, bis zum nächsten Laden aus
+
+[core 49]
+Wheel button {1}
+Lenkradtaste {1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Hebelvibration
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 Der Controller lässt dich Schaltgassen, Synchronringe und Kupplung spüren. Ein Ruck, wenn ein Gang drin ist, und zwei kurze, wenn er nicht reingeht. Er vibriert auch, wenn das Getriebe kratzt oder der Motor gleich abstirbt. In den Einstellungen des Spiels muss „Vibration“ an sein.
 
+[real_transmission 96]
+Steering wheel shifter
+Schaltung am Lenkrad
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+Die Schaltung deines Lenkrads bewegt den Hebel. Ohne Gang ist Leerlauf. Die Schaltungs-Voreinstellungen des Spiels für Logitech G920 und G923 gehen ohne Einrichtung. Für jede andere Schaltung nutze die Zeilen "Schaltung" in der Tastenliste: Zeile drücken und den Gang an deiner Schaltung einlegen. Gruppe und zweiter Schalter können auch auf Lenkradtasten liegen.
+
 [real_transmission 32]
 Shift gears with buttons
 Gänge mit Tasten schalten
@@ -453,6 +469,10 @@ Zum Spielen mit der Mod Next Gen Gameplay. Stelle in ihrem Menü das Getriebe au
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul: Untersetzung und neue Gänge sind aus.
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+Schaltung: Plätze {1} bis {2}
+
 [real_transmission 69]
 ENGINE
 MOTOR
@@ -560,3 +580,31 @@ Automatik ein/aus
 [real_transmission 95]
 Pick the lever before the clutch
 Hebel vor dem Kuppeln wählen
+
+[real_transmission 99]
+Shifter: 1st gear
+Schaltung: 1. Gang
+
+[real_transmission 100]
+Shifter: 2nd gear
+Schaltung: 2. Gang
+
+[real_transmission 101]
+Shifter: 3rd gear
+Schaltung: 3. Gang
+
+[real_transmission 102]
+Shifter: 4th gear
+Schaltung: 4. Gang
+
+[real_transmission 103]
+Shifter: 5th gear
+Schaltung: 5. Gang
+
+[real_transmission 104]
+Shifter: 6th gear
+Schaltung: 6. Gang
+
+[real_transmission 105]
+Shifter: reverse
+Schaltung: Rückwärtsgang

@@ -65,6 +65,10 @@ Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modi
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant : choisissez le côté clavier et appuyez sur un bouton du volant. La touche du clavier marche toujours.
+
 [core 17]
 To change the controller button
 Pour changer le bouton de la manette,
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 {1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 49]
+Wheel button {1}
+Bouton {1} du volant
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Vibration du levier
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 La manette vous fait sentir la grille, les synchros et l'embrayage. Une secousse quand un rapport passe et deux petites quand il ne passe pas. Elle vibre aussi quand la boîte craque ou que le moteur va caler. « Vibration » doit être activé dans les paramètres du jeu.
 
+[real_transmission 96]
+Steering wheel shifter
+Levier de vitesses du volant
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+Le levier de vitesses de votre volant déplace le levier du jeu. Sans vitesse, c'est le point mort. Les préréglages du jeu avec levier pour les Logitech G920 et G923 marchent sans réglage. Pour un autre levier, utilisez les lignes "Levier" dans la liste des touches : appuyez sur une ligne et passez cette vitesse sur votre levier. La gamme et le second bouton peuvent aussi être sur le volant.
+
 [real_transmission 32]
 Shift gears with buttons
 Passer les rapports aux boutons
@@ -453,6 +469,10 @@ Pour jouer avec le mod Next Gen Gameplay. Dans son menu, réglez la boîte sur �
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul : gamme courte et nouveaux rapports désactivés.
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+Levier : places {1} à {2}
+
 [real_transmission 69]
 ENGINE
 MOTEUR
@@ -560,3 +580,31 @@ Automatique M/A
 [real_transmission 95]
 Pick the lever before the clutch
 Choisir le levier avant d'embrayer
+
+[real_transmission 99]
+Shifter: 1st gear
+Levier : 1re
+
+[real_transmission 100]
+Shifter: 2nd gear
+Levier : 2e
+
+[real_transmission 101]
+Shifter: 3rd gear
+Levier : 3e
+
+[real_transmission 102]
+Shifter: 4th gear
+Levier : 4e
+
+[real_transmission 103]
+Shifter: 5th gear
+Levier : 5e
+
+[real_transmission 104]
+Shifter: 6th gear
+Levier : 6e
+
+[real_transmission 105]
+Shifter: reverse
+Levier : marche arrière

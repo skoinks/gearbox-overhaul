@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.24
+
+- New: H shifters on steering wheels work like the lever: 1st to 6th, reverse, and neutral out of gear. The game's shifter presets for the
+  Logitech G920 and G923 need no setup. For others, set each gear once in the list of keys. Thanks to Viri-spain for reporting it.
+- New: all of the mod's keys can go on steering wheel buttons too, such as the range and the splitter.
+- Fixed: with the game's Logitech shifter presets, 2nd and 3rd were swapped and 6th was neutral.
+
 ## 1.23
 
 - Fixed: the automatic shifted up without a break on trucks with 18 gears. It skips gears now, so every shift changes the revs.

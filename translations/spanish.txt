@@ -65,6 +65,10 @@ Izquierda y derecha eligen el teclado o el mando. Después pulsa para cambiarlo.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Teclado: pulsa la tecla nueva. Esc conserva la anterior. Delete recupera la original. Backspace la deja sin asignar.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volante: elige el lado del teclado y pulsa un botón del volante. La tecla sigue funcionando.
+
 [core 17]
 To change the controller button
 Para cambiar el botón del mando,
@@ -108,6 +112,10 @@ No se puede usar {1}
 [core 27]
 {1} had an error and is off until you load again
 {1} tuvo un error y queda desactivado hasta que vuelvas a cargar
+
+[core 49]
+Wheel button {1}
+Botón {1} del volante
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Vibración de la palanca
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 El mando te deja sentir las posiciones de la palanca, los sincronizadores y el embrague. Una vibración cuando entra una marcha y dos toques cuando falla. También vibra cuando la caja rasca o el motor está a punto de calarse. Requiere «Vibración» activada en los ajustes del juego.
 
+[real_transmission 96]
+Steering wheel shifter
+Palanca de cambios del volante
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+La palanca de cambios de tu volante mueve la del juego. Sin marcha es punto muerto. Los ajustes del juego con palanca para Logitech G920 y G923 funcionan sin configurar nada. Para cualquier otra usa las filas "Cambio" de la lista de teclas: pulsa una fila y mete esa marcha en tu palanca. La gama y el segundo botón también pueden ir en el volante.
+
 [real_transmission 32]
 Shift gears with buttons
 Cambiar marchas con botones
@@ -453,6 +469,10 @@ Para jugar con el mod Next Gen Gameplay. En su menú, pon la caja de cambios en 
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul: la reductora y las marchas nuevas están desactivadas.
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+Cambio: posiciones {1} a {2}
+
 [real_transmission 69]
 ENGINE
 MOTOR
@@ -560,3 +580,31 @@ Activar o desactivar automático
 [real_transmission 95]
 Pick the lever before the clutch
 Elegir palanca antes del embrague
+
+[real_transmission 99]
+Shifter: 1st gear
+Cambio: 1.ª marcha
+
+[real_transmission 100]
+Shifter: 2nd gear
+Cambio: 2.ª marcha
+
+[real_transmission 101]
+Shifter: 3rd gear
+Cambio: 3.ª marcha
+
+[real_transmission 102]
+Shifter: 4th gear
+Cambio: 4.ª marcha
+
+[real_transmission 103]
+Shifter: 5th gear
+Cambio: 5.ª marcha
+
+[real_transmission 104]
+Shifter: 6th gear
+Cambio: 6.ª marcha
+
+[real_transmission 105]
+Shifter: reverse
+Cambio: marcha atrás

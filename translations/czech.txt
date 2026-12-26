@@ -65,6 +65,10 @@ Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant: vyber stranu klávesnice a stiskni tlačítko na volantu. Klávesa funguje dál.
+
 [core 17]
 To change the controller button
 Chceš-li změnit tlačítko ovladače,
@@ -108,6 +112,10 @@ Nelze použít: {1}
 [core 27]
 {1} had an error and is off until you load again
 {1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 49]
+Wheel button {1}
+Tlačítko volantu {1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Vibrace řadicí páky
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 Na ovladači ucítíš polohy páky, synchrony a spojku. Jedno zavibrování, když stupeň zapadne, a dvě, když ne. Vibruje také, když převodovka skřípe nebo když motor za chvíli zhasne. Vyžaduje zapnuté vibrace v nastavení hry.
 
+[real_transmission 96]
+Steering wheel shifter
+Řadicí páka volantu
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+Řadicí páka tvého volantu pohybuje pákou ve hře. Bez převodu je neutrál. Předvolby hry s řadicí pákou pro Logitech G920 a G923 fungují bez nastavení. Pro každou jinou použij řádky "Řazení" v seznamu kláves: stiskni řádek a zařaď ten převod na své páce. Skupina a druhý přepínač mohou být také na tlačítkách volantu.
+
 [real_transmission 32]
 Shift gears with buttons
 Řazení tlačítky
@@ -453,6 +469,10 @@ Pro hraní s modem Next Gen Gameplay. V jeho nabídce nastav převodovku na Mod 
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul: redukce a nové převody jsou vypnuté.
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+Řazení: místa {1} až {2}
+
 [real_transmission 69]
 ENGINE
 MOTOR
@@ -560,3 +580,31 @@ Automat zap./vyp.
 [real_transmission 95]
 Pick the lever before the clutch
 Výběr páky před spojkou
+
+[real_transmission 99]
+Shifter: 1st gear
+Řazení: 1. převod
+
+[real_transmission 100]
+Shifter: 2nd gear
+Řazení: 2. převod
+
+[real_transmission 101]
+Shifter: 3rd gear
+Řazení: 3. převod
+
+[real_transmission 102]
+Shifter: 4th gear
+Řazení: 4. převod
+
+[real_transmission 103]
+Shifter: 5th gear
+Řazení: 5. převod
+
+[real_transmission 104]
+Shifter: 6th gear
+Řazení: 6. převod
+
+[real_transmission 105]
+Shifter: reverse
+Řazení: zpátečka

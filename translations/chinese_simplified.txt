@@ -65,6 +65,10 @@ Left and right choose the keyboard or the controller. Then press to change it.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 键盘：按下新按键。Esc保留原按键，Delete恢复默认，Backspace清除按键。
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+方向盘：选择键盘一侧，然后按下方向盘上的按钮。原按键仍然有效。
+
 [core 17]
 To change the controller button
 更改控制器按键：
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 “{1}”出错，重新读取存档前将保持关闭
+
+[core 49]
+Wheel button {1}
+方向盘按钮{1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Shifter vibration
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 通过控制器感受挡位、同步器和离合器。挂入挡位时振动一下，未挂入时振动两下。变速箱打齿或引擎即将熄火时也会振动。需要在游戏设置中开启“振动”。
 
+[real_transmission 96]
+Steering wheel shifter
+方向盘排挡
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+用方向盘外设的排挡来移动挡杆。退出挡位即为空挡。游戏中Logitech G920和G923的带排挡预设无需设置。其他排挡请使用按键列表中的“排挡”各行：按下一行，然后把排挡挂入该挡位。高低挡区和第二个开关也可以设在方向盘按钮上。
+
 [real_transmission 32]
 Shift gears with buttons
 用按键换挡
@@ -453,6 +469,10 @@ For playing with the Next Gen Gameplay mod. In its menu set the gearbox to Mod g
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul：低速挡区和新挡位已关闭。
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+排挡：位置{1}至{2}
+
 [real_transmission 69]
 ENGINE
 引擎
@@ -560,3 +580,31 @@ Automatic on or off
 [real_transmission 95]
 Pick the lever before the clutch
 踩离合器前选择挡杆
+
+[real_transmission 99]
+Shifter: 1st gear
+排挡：1挡
+
+[real_transmission 100]
+Shifter: 2nd gear
+排挡：2挡
+
+[real_transmission 101]
+Shifter: 3rd gear
+排挡：3挡
+
+[real_transmission 102]
+Shifter: 4th gear
+排挡：4挡
+
+[real_transmission 103]
+Shifter: 5th gear
+排挡：5挡
+
+[real_transmission 104]
+Shifter: 6th gear
+排挡：6挡
+
+[real_transmission 105]
+Shifter: reverse
+排挡：倒挡

@@ -65,6 +65,10 @@ W lewo i w prawo wybierasz klawiaturę lub kontroler. Potem naciśnij, aby zmien
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Klawiatura: naciśnij nowy klawisz. Esc zostawia stary. Delete przywraca pierwotny. Backspace usuwa przypisanie.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Kierownica: wybierz stronę klawiatury i naciśnij przycisk na kierownicy. Klawisz nadal działa.
+
 [core 17]
 To change the controller button
 Aby zmienić przycisk kontrolera,
@@ -108,6 +112,10 @@ Nie można użyć: {1}
 [core 27]
 {1} had an error and is off until you load again
 {1}: wystąpił błąd, wyłączono do następnego wczytania gry
+
+[core 49]
+Wheel button {1}
+Przycisk kierownicy {1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Wibracje dźwigni
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 Na kontrolerze czuć pozycje dźwigni, synchronizatory i sprzęgło. Jedno drgnięcie, gdy bieg wejdzie, i dwa, gdy nie wejdzie. Kontroler drży też, gdy skrzynia zgrzyta lub silnik zaraz zgaśnie. Wymaga włączonych wibracji w ustawieniach gry.
 
+[real_transmission 96]
+Steering wheel shifter
+Skrzynia biegów kierownicy
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+Dźwignia zmiany biegów twojej kierownicy porusza dźwignią w grze. Brak biegu to luz. Ustawienia gry z dźwignią dla Logitech G920 i G923 działają bez konfiguracji. Dla każdej innej użyj wierszy "Dźwignia" na liście klawiszy: naciśnij wiersz i wrzuć ten bieg na swojej dźwigni. Zakres i drugi przełącznik też mogą być na przyciskach kierownicy.
+
 [real_transmission 32]
 Shift gears with buttons
 Zmiana biegów przyciskami
@@ -453,6 +469,10 @@ Do gry z modem Next Gen Gameplay. W jego menu ustaw skrzynię na Mod gearbox, a 
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul: reduktor i nowe biegi są wyłączone.
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+Dźwignia: miejsca {1} do {2}
+
 [real_transmission 69]
 ENGINE
 SILNIK
@@ -560,3 +580,31 @@ Wł./wył. automat
 [real_transmission 95]
 Pick the lever before the clutch
 Wybór dźwigni przed sprzęgłem
+
+[real_transmission 99]
+Shifter: 1st gear
+Dźwignia: 1. bieg
+
+[real_transmission 100]
+Shifter: 2nd gear
+Dźwignia: 2. bieg
+
+[real_transmission 101]
+Shifter: 3rd gear
+Dźwignia: 3. bieg
+
+[real_transmission 102]
+Shifter: 4th gear
+Dźwignia: 4. bieg
+
+[real_transmission 103]
+Shifter: 5th gear
+Dźwignia: 5. bieg
+
+[real_transmission 104]
+Shifter: 6th gear
+Dźwignia: 6. bieg
+
+[real_transmission 105]
+Shifter: reverse
+Dźwignia: wsteczny

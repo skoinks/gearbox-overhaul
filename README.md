@@ -107,13 +107,26 @@ Hold the game's **Clutch** key (Left Shift, or LB) to shift. [Features and contr
 - **Controller:** hold the clutch and move the right stick. Press the stick to move to the transfer case and back. The AWD button
   (LB + X) switches 2H and 4H; pressed again soon after, it goes on to N and L. To lose less time without drive, pick the lever first: D-pad left +
   right stick press, and the clutch then goes straight to it.
-- **Steering wheel:** the game's gear inputs work. Low 1 to 3, Auto and High pick 1st to 5th, and High again goes up a gear.
+- **Steering wheel:** an H shifter moves the lever: six gears, reverse, and neutral when it's out of gear. The clutch pedal is the clutch.
+  [Setting it up](#steering-wheel-shifter).
 - **Ring and switches** (range, splitter, reverse ring): Z, or the right mouse button while the cursor is up. H is a second switch. On
   a controller, hold the clutch and use the D-pad: up and down for the range, right and left for the splitter. Hold it down for the ring.
 
 With a gear in and the clutch up, the engine drives the wheels: it holds the truck on a slope, pulls away at idle and stalls if you
 brake to a stop. Shifting into a gear too low for your speed damages the transmission. In forklift mode the clutch key works the
 forks and the game's automatic drives.
+
+## Steering wheel shifter
+
+- **Logitech G920 and G923:** pick the game's preset with the shifter in Settings > Steering Wheel. Nothing else to set.
+- **Any other shifter:** in MODS > Gearbox Overhaul, press **Shifter: 1st gear** on the keyboard side and put your shifter in 1st. Do the same
+  for the other gears and reverse.
+- **More than six gears:** set **Range or ring on the lever** and **Second switch on the lever** to buttons on your wheel. They work the
+  range and the splitter. On a pattern with more than six places and no switch, the first of them goes on to the places after the sixth.
+- **Automatic pattern:** any forward gear is D.
+- **Separate USB shifters** work if the game sees them, or if they type keys.
+
+Without a shifter, the game's own gear inputs work: Low 1 to 3, Auto and High pick 1st to 5th, and High again goes up a gear.
 
 ## Where is low range?
 
@@ -166,6 +179,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
+| Steering wheel shifter | On | The shifter on your steering wheel moves the lever, and out of gear is neutral | Off if you'd rather use the game's gear inputs |
 | Shift gears with buttons | Off | Two buttons go up and down through the gears, with no clutch or ring, on any pattern | On for paddles or quick shifting. The lever still works |
 | Hold brake to reverse | Off | Holding the brake when stopped goes into reverse, and the brake then drives backwards. Hold the throttle when stopped to go forward | On to back up as in the normal game |
 

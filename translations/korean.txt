@@ -65,6 +65,10 @@ Left and right choose the keyboard or the controller. Then press to change it.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 키보드: 새 키를 누르세요. Esc는 기존 키 유지, Delete는 기본값 복원, Backspace는 지정 해제입니다.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+휠: 키보드 쪽을 고른 뒤 휠의 버튼을 누르세요. 키보드 키도 그대로 작동합니다.
+
 [core 17]
 To change the controller button
 컨트롤러 버튼 변경:
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 '{1}'에 오류가 발생해 다시 불러올 때까지 꺼집니다
+
+[core 49]
+Wheel button {1}
+휠 버튼 {1}
 
 [core 28]
 type
@@ -305,6 +313,14 @@ Shifter vibration
 The controller lets you feel the gates and the synchros and the clutch. One shake when a gear goes in and two taps when it misses. It also shakes when the gearbox grinds or the engine is about to stall. Needs Vibration on in the game's own settings.
 게이트, 싱크로, 클러치의 느낌이 컨트롤러로 전해집니다. 기어가 들어가면 한 번, 들어가지 않으면 두 번 진동합니다. 기어가 갈리거나 시동이 꺼지려 할 때도 진동합니다. 게임 설정에서 '진동'을 켜야 합니다.
 
+[real_transmission 96]
+Steering wheel shifter
+레이싱 휠 시프터
+
+[real_transmission 106]
+The shifter on your steering wheel moves the lever. Out of gear is neutral. The game's shifter presets for the Logitech G920 and G923 need no setup. For any other shifter use the Shifter rows in the list of keys: press one and put your shifter in that gear. The range and the second switch can go on wheel buttons too.
+레이싱 휠의 시프터로 레버를 움직입니다. 기어를 빼면 중립입니다. Logitech G920과 G923용 시프터 프리셋은 설정 없이 작동합니다. 다른 시프터는 키 목록의 "시프터" 줄을 누른 뒤 해당 기어를 넣어 설정하세요. 레인지와 두 번째 스위치도 휠 버튼에 지정할 수 있습니다.
+
 [real_transmission 32]
 Shift gears with buttons
 버튼으로 변속
@@ -453,6 +469,10 @@ Next Gen Gameplay 모드와 함께 플레이하기 위한 설정입니다. 그 �
 Gearbox Overhaul: low range and the new gears are off.
 Gearbox Overhaul: 저속 레인지와 새 기어가 꺼져 있습니다.
 
+[real_transmission 98]
+Shifter: places {1} to {2}
+시프터: 위치 {1}~{2}
+
 [real_transmission 69]
 ENGINE
 엔진
@@ -560,3 +580,31 @@ Automatic on or off
 [real_transmission 95]
 Pick the lever before the clutch
 클러치 전에 레버 선택
+
+[real_transmission 99]
+Shifter: 1st gear
+시프터: 1단
+
+[real_transmission 100]
+Shifter: 2nd gear
+시프터: 2단
+
+[real_transmission 101]
+Shifter: 3rd gear
+시프터: 3단
+
+[real_transmission 102]
+Shifter: 4th gear
+시프터: 4단
+
+[real_transmission 103]
+Shifter: 5th gear
+시프터: 5단
+
+[real_transmission 104]
+Shifter: 6th gear
+시프터: 6단
+
+[real_transmission 105]
+Shifter: reverse
+시프터: 후진

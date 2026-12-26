@@ -109,5 +109,9 @@ sideways on every truck.
 
 ## Steering wheel
 
-- The game's gear inputs work: Low 1 to 3, Auto and High pick 1st to 5th. High again goes up a gear.
+- An H shifter moves the lever: 1st to 6th, reverse, and neutral out of gear. The game's shifter presets for the Logitech G920 and G923 need
+  no setup. For others, set the Shifter rows in MODS: press a row on the keyboard side and put your shifter in that gear.
+- All of the mod's keys can go on wheel buttons: press the row and then the button. Put the range and the second switch there for gearboxes
+  with more than six gears.
+- Without a shifter, the game's gear inputs work: Low 1 to 3, Auto and High pick 1st to 5th. High again goes up a gear.
 - The AWD button works the transfer case as on a controller.
