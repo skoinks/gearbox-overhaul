@@ -3,7 +3,7 @@
 ## 1.23
 
 - Fixed: the automatic shifted up without a break on trucks with 18 gears. It skips gears now, so every shift changes the revs.
-- Real gearboxes, corrected on eight trucks:
+- Real gearboxes, corrected on nine trucks:
   - International HX520: Allison 6-speed automatic, by the pedals and buttons in its cab
   - Azov 43-191 Sprinter: ZF 16-speed
   - Derry Savior: Allison 7-speed automatic
@@ -12,6 +12,7 @@
   - PLAD 440: ZF 6-speed
   - Mercer 6x6R 230: Berliet 5-speed
   - Avenhorn A15: Fuller 13-speed
+  - Futom 7290RA: the CLAAS Xerion's stepless ZF, as an automatic with 23 close steps
 - Thanks to Ronnie1910, whose mod [Real Life Trucks Names](https://mod.io/g/snowrunner/m/real-life-trucks-names) catalogs which real truck
   each one in the game is. It helped to confirm these. Nothing from it is used in this mod.
 - With Exterior Gauges, the gear indicator shows L in neutral and reverse too when the transfer case is in low.

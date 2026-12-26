@@ -80,7 +80,7 @@ issue with a source.
 | Freightliner 114SD | `freightliner_114sd` | Allison 4500 RDS/SP 6-speed | 6 | automatic | typical |
 | Freightliner FLD 120 | `freightliner_fld120` | Fuller RTLO-16913A 13-speed | 13 | manual | typical |
 | Freightliner M916A1 | `freightliner_m916a1` | Allison HT740 4-speed | 4 | automatic | typical |
-| Futom 7290RA | `futom_7290ra` | John Deere e23 PowerShift | 23 | + and - | typical |
+| Futom 7290RA | `futom_7290ra` | ZF Eccom 5.0 stepless | 23 | automatic | typical |
 | GMC Brigadier 8000 | `gmc_8000` | Allison HT740 4-speed | 4 | automatic | typical |
 | GMC MH9500 | `gmc_9500` | Fuller RTO-12513 13-speed (older) | 13 | manual | typical |
 | Gor BY-4 | `gor_by4` | ZAZ-965A 4-speed | 4 | manual | typical |
@@ -242,6 +242,7 @@ issue with a source.
 | ZF 8HP76 8-speed | `zf_8hp76` | 8 |
 | ZF 9S1310 9-speed (8 plus crawler) | `zf_9s1310` | 9 |
 | ZF AK6-75-3 6-speed | `zf_ak6_75` | 6 |
+| ZF Eccom 5.0 stepless | `zf_eccom` | 23 |
 | ZF S5-35 5-speed | `zf_s5_35` | 5 |
 | ZF S6-80 6-speed | `zf_s6_80` | 6 |
 | ZIL-130 5-speed | `zil_130` | 5 |
