@@ -177,9 +177,9 @@ Wymaga opcji „Uszkodzenia od złej redukcji”.
 Not used with Hold brake to reverse on.
 Nie działa przy włączonej opcji „Cofanie hamulcem”.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Robi to Exterior Gauges. Jego opcja „Poprawka prędkościomierzy” jest włączona.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Robi to Exterior Gauges. Jego opcja „Poprawka zegarów w kabinie” jest włączona.
 
 [real_transmission 1]
 Gearbox Overhaul

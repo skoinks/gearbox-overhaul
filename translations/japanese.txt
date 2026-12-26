@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 「ブレーキ長押しでバック」がオンの間は使われません。
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-これはExterior Gaugesが行います。そちらの「速度計の修正」がオンです。
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+これはExterior Gaugesが行います。そちらの「運転席メーターの修正」がオンです。
 
 [real_transmission 1]
 Gearbox Overhaul

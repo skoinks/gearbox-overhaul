@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 「按住剎車倒車」開啟時不使用。
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-此功能由Exterior Gauges提供，其「時速表修正」選項已開啟。
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+此功能由Exterior Gauges提供，其「駕駛室儀表修正」選項已開啟。
 
 [real_transmission 1]
 Gearbox Overhaul

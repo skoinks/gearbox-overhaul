@@ -177,9 +177,9 @@ Vyžaduje volbu „Poškození špatným podřazením“.
 Not used with Hold brake to reverse on.
 Nepoužívá se při zapnuté volbě „Couvání brzdou“.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Dělá to Exterior Gauges. Jeho volba „Oprava rychloměrů“ je zapnutá.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Dělá to Exterior Gauges. Jeho volba „Oprava budíků v kabině“ je zapnutá.
 
 [real_transmission 1]
 Gearbox Overhaul
