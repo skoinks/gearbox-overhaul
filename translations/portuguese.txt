@@ -177,6 +177,10 @@ Requer “Dano por redução errada” ativado.
 Not used with Hold brake to reverse on.
 Não é usado com “Segurar freio para dar ré” ativado.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+O Exterior Gauges faz isso. A opção “Correção do velocímetro” dele está ligada.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

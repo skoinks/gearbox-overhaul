@@ -177,6 +177,10 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Das macht Exterior Gauges. Dort ist „Tacho-Fix“ eingeschaltet.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

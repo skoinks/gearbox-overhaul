@@ -177,6 +177,10 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 '브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Exterior Gauges가 이 기능을 합니다. 그쪽의 “속도계 수정” 옵션이 켜져 있습니다.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

@@ -177,6 +177,10 @@ Requiere «Daño por reducir de más» activado.
 Not used with Hold brake to reverse on.
 No se usa con «Mantener freno para reversa» activado.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Exterior Gauges ya lo hace. Su propia opción “Arreglo del velocímetro” está activada.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

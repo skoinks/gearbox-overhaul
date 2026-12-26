@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.23
+
+- Fixed: the automatic shifted up without a break on trucks with 18 gears, such as the Avenhorn A15. It skips gears now, so every shift changes the revs.
+
 ## 1.22
 
 - New: the mod follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.

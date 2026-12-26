@@ -177,6 +177,10 @@ Richiede «Danni da fuorigiri» attivo.
 Not used with Hold brake to reverse on.
 Non usato con «Tieni il freno per la retro» attivo.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Lo fa Exterior Gauges. La sua opzione “Correzione tachimetro” è attiva.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
