@@ -51,7 +51,7 @@ issue with a source.
 | AVENHORN A15 | `avenhorn_a15` | Fuller RTLO-18918B 18-speed | 18 | manual | typical |
 | Azov 42-20 Antarctic | `azov_4220_antarctic` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | typical |
 | Azov 43-191 "Sprinter" | `azov_43_191_sprinter` | KamAZ-15 (154) 5-speed with front splitter | 10 | manual | likely |
-| Azov 5319 | `azov_5319` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | typical |
+| Azov 5319 | `azov_5319` | Allison 4500 6-speed with a lever | 6 | automatic | typical |
 | Azov 64131 | `azov_64131` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | likely |
 | Azov 67096 "Atom" | `azov_670963n` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | typical |
 | Azov 73210 | `azov_73210` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | typical |
@@ -59,7 +59,7 @@ issue with a source.
 | Burlak 6x6 | `burlak_6x6` | GAZ Gazelle 5-speed | 5 | manual | typical |
 | Caterpillar 745C | `cat_745c` | Caterpillar 745C CX38 9-speed powershift | 9 | automatic | typical |
 | Caterpillar 770G | `cat_770g` | Caterpillar 770G 7-speed powershift | 7 | automatic | likely |
-| Caterpillar CT680 | `cat_ct680` | Caterpillar CX31 6-speed | 6 | automatic | typical |
+| Caterpillar CT680 | `cat_ct680` | Fuller RTLO-18918B 18-speed | 18 | manual | likely |
 | Caterpillar CT681 | `cat_ct681` | Caterpillar CX31 6-speed | 6 | automatic | typical |
 | Caterpillar TH357 | `cat_th357` | Caterpillar TH357D 6-speed powershift | 6 | + and - | typical |
 | Chevrolet Apache | `chevy_apache` | GM SM420 4-speed | 4 | manual | likely |
@@ -81,7 +81,7 @@ issue with a source.
 | Freightliner FLD 120 | `freightliner_fld120` | Fuller RTLO-16913A 13-speed | 13 | manual | typical |
 | Freightliner M916A1 | `freightliner_m916a1` | Allison HT740 4-speed | 4 | automatic | typical |
 | Futom 7290RA | `futom_7290ra` | John Deere e23 PowerShift | 23 | + and - | typical |
-| GMC Brigadier 8000 | `gmc_8000` | Fuller RT-14610 10-speed direct | 10 | manual | typical |
+| GMC Brigadier 8000 | `gmc_8000` | Allison HT740 4-speed | 4 | automatic | typical |
 | GMC MH9500 | `gmc_9500` | Fuller RTO-12513 13-speed (older) | 13 | manual | typical |
 | Gor BY-4 | `gor_by4` | ZAZ-965A 4-speed | 4 | manual | typical |
 | HIB Billert 1980 | `hib_billert_1980` | ZF S5-35 5-speed | 5 | manual | typical |
@@ -96,7 +96,7 @@ issue with a source.
 | Jeep CJ7 Renegade | `jeep_cj7_renegade` | Tremec T-176 4-speed | 4 | manual | likely |
 | Jeep Wrangler | `jeep_wrangler` | NSG370 6-speed | 6 | manual | likely |
 | Kenworth 963 | `kenworth_963` | Clark (Dana) powershift 7-speed | 7 | automatic | typical |
-| Kenworth C500 | `kenworth_c500` | Fuller RTLO-18918B 18-speed | 18 | manual | typical |
+| Kenworth C500 | `kenworth_c500` | Allison 4500 RDS/SP 6-speed | 6 | automatic | typical |
 | Kenworth T880 | `kenworth_t880` | Fuller RTLO-18918B 18-speed | 18 | manual | typical |
 | Kenworth W990 | `kenworth_w990` | Fuller RTLO-18918B 18-speed | 18 | manual | typical |
 | KHAN 317 Sentinel | `khan_317_sentinel` | Dymos 5-speed (UAZ Patriot) | 5 | manual | typical |
@@ -110,7 +110,7 @@ issue with a source.
 | Land Rover Defender 110 | `land_rover_defender_110` | ZF 8HP76 8-speed | 8 | automatic | typical |
 | Land Rover Defender 90 | `land_rover_defender_90` | Land Rover R380 5-speed | 5 | manual | likely |
 | Mack Defense M917 | `mack_defense_m917` | Allison 4500 RDS/SP 6-speed | 6 | automatic | likely |
-| Mack Pinnacle | `mack_pinnacle` | Mack mDRIVE HD 12-speed direct | 12 | automatic | typical |
+| Mack Pinnacle | `mack_pinnacle` | Mack T313 Maxitorque 13-speed | 13 | manual | typical |
 | Mack TerraPro | `mack_terra_pro` | Allison 4500 RDS/SP 6-speed | 6 | automatic | typical |
 | Mercedes 3850 | `mercedes_3850` | ZF 16S Ecosplit direct (TD) | 16 | manual | typical |
 | Mercedes Mamute | `mercedes_mamute_1519` | ZF S6-80 6-speed | 6 | manual | typical |
@@ -119,14 +119,14 @@ issue with a source.
 | Mercer K520 | `mercer_k520` | Berliet GBC 8 6-speed | 6 | manual | typical |
 | Mercer R230 | `mercer_6x6r_230` | Berliet GBC 8 6-speed | 6 | manual | typical |
 | MTB 8106 (Rock Grinder) | `mtb_8106` | Force G1-18 5-speed (Gurkha) | 5 | manual | typical |
-| Navistar 5000-MV | `navistar_5000mv` | Fuller RTLO-18918B 18-speed | 18 | manual | typical |
+| Navistar 5000-MV | `navistar_5000mv` | Allison 4500 6-speed with a lever | 6 | automatic | typical |
 | Neo Falcon 2000 | `neo_falcon_2000` | Mahindra Bolero 5-speed | 5 | manual | typical |
 | Pacific P12 | `pacific_p12w` | Allison CLBT 5960/6061 6-speed off-highway | 6 | automatic | typical |
 | Pacific P16 | `pacific_p16` | Allison CLBT 5960/6061 6-speed off-highway | 6 | automatic | typical |
 | Pacific P512 PF | `pacific_p512` | Fuller RTO-14615 15-speed overdrive | 15 | manual | typical |
 | Padera STD-4 | `padera_std4` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | typical |
 | PLAD 440 "BUDDY" | `plad_440` | Fuller RT-14615 15-speed direct | 15 | manual | typical |
-| PLAD 450 | `plad_450` | Fuller RT-14615 15-speed direct | 15 | manual | typical |
+| PLAD 450 | `plad_450` | Scammell RV30 8-speed semi-automatic | 8 | + and - | typical |
 | Rezvani Hercules 6x6 | `rezvani_hercules_6x6` | Chrysler 850RE (ZF 8HP) 8-speed | 8 | automatic | typical |
 | Rezvani Tank | `rezvani_tank` | Chrysler 850RE (ZF 8HP) 8-speed | 8 | automatic | typical |
 | Royal BM17 | `royal_bm17` | Fuller RT-14615 15-speed direct | 15 | manual | typical |
@@ -169,6 +169,7 @@ issue with a source.
 | Gearbox | Its id | Gears |
 |---|---|---|
 | Allison 1000/1750 6-speed | `allison_1000` | 6 |
+| Allison 4500 6-speed with a lever | `allison_4500_lever` | 6 |
 | Allison 4500 RDS/SP 6-speed | `allison_4500` | 6 |
 | Allison CLBT 5960/6061 6-speed off-highway | `allison_clbt5960` | 6 |
 | Allison CLT/CLBT 750 and 754 5-speed | `allison_clbt750` | 5 |
@@ -209,12 +210,14 @@ issue with a source.
 | Kirovets K-7M T7 16/8 powershift | `kirovets_t7` | 16 |
 | Land Rover R380 5-speed | `lr_r380` | 5 |
 | Mack mDRIVE HD 12-speed direct | `mack_mdrive_hd` | 12 |
+| Mack T313 Maxitorque 13-speed | `mack_t313` | 13 |
 | Mahindra Bolero 5-speed | `mahindra_5` | 5 |
 | MAZ-537/543 3-speed planetary hydromechanical | `maz_gmp_3` | 3 |
 | Mercedes-Benz G131-9 9-speed (8 plus crawler) | `mb_g131_9` | 9 |
 | Mercedes-Benz G210-16 16-speed overdrive | `mb_g210_16` | 16 |
 | NSG370 6-speed | `jeep_nsg370` | 6 |
 | Peugeot BA7 5-speed (UMM Alter II) | `peugeot_ba7` | 5 |
+| Scammell RV30 8-speed semi-automatic | `scammell_rv30` | 8 |
 | Tatra 805 4-speed | `tatra_805` | 4 |
 | Tatra 813 5-speed with splitter and reduction | `tatra_813` | 20 |
 | Tremec T-176 4-speed | `jeep_t176` | 4 |

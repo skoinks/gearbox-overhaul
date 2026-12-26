@@ -2,6 +2,8 @@
 
 ## 1.21
 
+- Real gearboxes, corrected to match the lever and pedals in the truck's cab: the GMC Brigadier 8000, Kenworth C500, Navistar 5000-MV and
+  Azov 5319 are automatics, the Mack Pinnacle and Caterpillar CT680 are manuals, and the PLAD 450 has an 8-speed semi-automatic.
 - Fixed: Gearbox and axle sound didn't change the whine in reverse. Off silences it now.
 
 ## 1.20
