@@ -4,7 +4,7 @@
 
 Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
 controller or a steering wheel. There are nine shift patterns, including a sequential and an automatic, or each truck can have its real
-gearbox. Your game files are not changed.
+gearbox. With a controller you feel the lever in your hands. Your game files are not changed.
 
 ![The nine shift patterns](images/patterns.gif)
 
@@ -21,6 +21,20 @@ https://github.com/user-attachments/assets/f1277647-8e0a-464c-b253-d62beef68db5
 **Sequential**
 
 https://github.com/user-attachments/assets/65a796a2-194b-44c2-a7fc-43727f2340a5
+
+## Feel the gears
+
+With a controller, the shifter vibrates like a real one:
+
+- **Gates:** a light touch as the lever passes each one.
+- **Synchros:** you push against the gear until it gives, longer the further it is from your speed. A gear too low for your speed has to be
+  forced.
+- **In gear:** one shake when it goes in, two taps when it misses or jumps out.
+- **Clutch:** you feel it bite as it comes up.
+- **Ring, range and splitter:** each switch clicks.
+- **Trouble:** it shakes when the gearbox grinds and when the engine is about to stall.
+
+**Shifter vibration** in MODS sets it to Light, Normal, Strong or Off. It needs Vibration on in the game's settings.
 
 ## How it works
 
