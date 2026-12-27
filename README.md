@@ -62,11 +62,11 @@ Better gearboxes from the garage still matter: they have more or faster gears, a
 | Fine-tune | The slowest: 5 times slower than high range |
 | Offroad, Special Offroad, Advanced Special, SnowRunner | Slow: 4 times slower |
 | Highrange, Highway, Freeway, Multipurpose, Sport, Archaic | 2.61 times slower |
-| Stock, Balanced, Special, Custom | No low range, except on the Burlak 6x6 and the Ford F750: 4 times slower |
+| Stock, Balanced, Special, Custom | No low range, except on the Burlak 6x6 and the Ford F750: 2.61 times slower |
 
-Offroad and Fine-tune are for crawling, Highrange is for speed. These are the game's own names, and two trucks differ: the Highrange of
-the HIB Billert M816 and the Multipurpose of the Mack Defense M917 are 4 times slower. A modded gearbox gets low range if it has the game's
-low gear, unless it's named as a default one and has no L-. With the game's L- it gets the slower one.
+Offroad and Fine-tune are for crawling, Highrange is for speed. These are the game's own names. A modded gearbox gets low range if it has
+the game's low gear, unless it's named as a default one and has no L-. It's 2.61 times slower, or 4 to 5 times if the name says offroad,
+fine-tune or crawl.
 To keep a modded truck's own gears and only add low range, switch off **Rework modded trucks' gears** in the main menu's
 MODS and restart the game.
 
