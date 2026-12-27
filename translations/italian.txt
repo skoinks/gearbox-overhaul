@@ -189,6 +189,22 @@ Non usato con «Tieni il freno per la retro» attivo.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Lo fa Gauges Overhaul. La sua opzione “Correzione strumenti cabina” è attiva.
 
+[core 51]
+Needs Mud on the windshield on.
+Richiede «Fango sul parabrezza» attivo.
+
+[core 52]
+Needs Washer fluid on.
+Richiede «Liquido lavavetri» attivo.
+
+[core 53]
+Needs Finer rain and snow on.
+Richiede «Pioggia e neve più fini» attivo.
+
+[core 54]
+Only used with Weather on As the map has it.
+Usato solo con «Meteo» su «Quello della mappa».
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

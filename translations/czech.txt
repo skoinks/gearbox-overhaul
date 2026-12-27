@@ -189,6 +189,22 @@ Nepoužívá se při zapnuté volbě „Couvání brzdou“.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Dělá to Gauges Overhaul. Jeho volba „Oprava budíků v kabině“ je zapnutá.
 
+[core 51]
+Needs Mud on the windshield on.
+Vyžaduje volbu „Bláto na skle“.
+
+[core 52]
+Needs Washer fluid on.
+Vyžaduje volbu „Kapalina do ostřikovače“.
+
+[core 53]
+Needs Finer rain and snow on.
+Vyžaduje volbu „Jemnější déšť a sníh“.
+
+[core 54]
+Only used with Weather on As the map has it.
+Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

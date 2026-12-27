@@ -189,6 +189,22 @@ Nie działa przy włączonej opcji „Cofanie hamulcem”.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Robi to Gauges Overhaul. Jego opcja „Poprawka zegarów w kabinie” jest włączona.
 
+[core 51]
+Needs Mud on the windshield on.
+Wymaga opcji „Błoto na szybie”.
+
+[core 52]
+Needs Washer fluid on.
+Wymaga opcji „Płyn do spryskiwacza”.
+
+[core 53]
+Needs Finer rain and snow on.
+Wymaga opcji „Drobniejszy deszcz i śnieg”.
+
+[core 54]
+Only used with Weather on As the map has it.
+Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

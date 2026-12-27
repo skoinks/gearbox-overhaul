@@ -189,6 +189,22 @@ Not used with Hold brake to reverse on.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 此功能由Gauges Overhaul提供，其「駕駛室儀表修正」選項已開啟。
 
+[core 51]
+Needs Mud on the windshield on.
+需要開啟「擋風玻璃上的泥漿」。
+
+[core 52]
+Needs Washer fluid on.
+需要開啟「雨刷水」。
+
+[core 53]
+Needs Finer rain and snow on.
+需要開啟「更細的雨雪」。
+
+[core 54]
+Only used with Weather on As the map has it.
+僅在「天氣」設為「依地圖原樣」時使用。
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

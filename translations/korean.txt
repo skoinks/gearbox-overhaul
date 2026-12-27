@@ -189,6 +189,22 @@ Not used with Hold brake to reverse on.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Gauges Overhaul가 이 기능을 합니다. 그쪽의 “운전석 계기 수정” 옵션이 켜져 있습니다.
 
+[core 51]
+Needs Mud on the windshield on.
+'앞유리의 진흙'을 켜야 합니다.
+
+[core 52]
+Needs Washer fluid on.
+'워셔액'을 켜야 합니다.
+
+[core 53]
+Needs Finer rain and snow on.
+'더 고운 비와 눈'을 켜야 합니다.
+
+[core 54]
+Only used with Weather on As the map has it.
+'날씨'가 '맵 그대로'일 때만 사용됩니다.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

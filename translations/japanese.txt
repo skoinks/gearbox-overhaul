@@ -189,6 +189,22 @@ Not used with Hold brake to reverse on.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 これはGauges Overhaulが行います。そちらの「運転席メーターの修正」がオンです。
 
+[core 51]
+Needs Mud on the windshield on.
+「フロントガラスの泥」をオンにする必要があります。
+
+[core 52]
+Needs Washer fluid on.
+「ウォッシャー液」をオンにする必要があります。
+
+[core 53]
+Needs Finer rain and snow on.
+「細かい雨と雪」をオンにする必要があります。
+
+[core 54]
+Only used with Weather on As the map has it.
+「天気」が「マップのまま」のときだけ使われます。
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

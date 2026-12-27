@@ -189,6 +189,22 @@ Não é usado com “Segurar freio para dar ré” ativado.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 O Gauges Overhaul faz isso. A opção “Correção do painel” dele está ligada.
 
+[core 51]
+Needs Mud on the windshield on.
+Requer “Lama no para-brisa” ativada.
+
+[core 52]
+Needs Washer fluid on.
+Requer “Água do para-brisa” ativada.
+
+[core 53]
+Needs Finer rain and snow on.
+Requer “Chuva e neve mais finas” ativada.
+
+[core 54]
+Only used with Weather on As the map has it.
+Só é usado com “Clima” em “Como no mapa”.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

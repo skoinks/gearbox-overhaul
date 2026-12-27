@@ -189,6 +189,22 @@ Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Das macht Gauges Overhaul. Dort ist „Instrumente-Fix“ eingeschaltet.
 
+[core 51]
+Needs Mud on the windshield on.
+„Schlamm auf der Scheibe“ muss an sein.
+
+[core 52]
+Needs Washer fluid on.
+„Waschwasser“ muss an sein.
+
+[core 53]
+Needs Finer rain and snow on.
+„Feinerer Regen und Schnee“ muss an sein.
+
+[core 54]
+Only used with Weather on As the map has it.
+Nur bei „Wetter“ auf „Wie die Karte es hat“ von Bedeutung.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

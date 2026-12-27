@@ -189,6 +189,22 @@ No se usa con «Mantener freno para reversa» activado.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Gauges Overhaul ya lo hace. Su propia opción “Arreglo del tablero” está activada.
 
+[core 51]
+Needs Mud on the windshield on.
+Requiere «Barro en el parabrisas» activado.
+
+[core 52]
+Needs Washer fluid on.
+Requiere «Líquido limpiaparabrisas» activado.
+
+[core 53]
+Needs Finer rain and snow on.
+Requiere «Lluvia y nieve más finas» activado.
+
+[core 54]
+Only used with Weather on As the map has it.
+Solo se usa con «Tiempo» en «El del mapa».
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

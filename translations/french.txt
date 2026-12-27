@@ -189,6 +189,22 @@ Sans effet quand « Maintenir frein pour reculer » est activé.
 Gauges Overhaul does this. Its own Cab gauge fix is on.
 Gauges Overhaul s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
 
+[core 51]
+Needs Mud on the windshield on.
+« Boue sur le pare-brise » doit être activé.
+
+[core 52]
+Needs Washer fluid on.
+« Lave-glace » doit être activé.
+
+[core 53]
+Needs Finer rain and snow on.
+« Pluie et neige plus fines » doit être activé.
+
+[core 54]
+Only used with Weather on As the map has it.
+Ne sert que si « Météo » est sur « Celle de la carte ».
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
