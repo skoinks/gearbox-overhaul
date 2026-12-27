@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 「ウォッシャー液」をオンにする必要があります。
 
+[core 55]
+Not used with Automatic wipers on.
+自動ワイパーがオンのときは使われません。
+
 [core 53]
 Needs Finer rain and snow on.
 「細かい雨と雪」をオンにする必要があります。

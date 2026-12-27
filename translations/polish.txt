@@ -197,6 +197,10 @@ Wymaga opcji „Błoto na szybie”.
 Needs Washer fluid on.
 Wymaga opcji „Płyn do spryskiwacza”.
 
+[core 55]
+Not used with Automatic wipers on.
+Nieużywane przy włączonej opcji Automatyczne wycieraczki.
+
 [core 53]
 Needs Finer rain and snow on.
 Wymaga opcji „Drobniejszy deszcz i śnieg”.

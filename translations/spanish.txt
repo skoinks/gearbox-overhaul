@@ -197,6 +197,10 @@ Requiere «Barro en el parabrisas» activado.
 Needs Washer fluid on.
 Requiere «Líquido limpiaparabrisas» activado.
 
+[core 55]
+Not used with Automatic wipers on.
+No se usa con Limpiaparabrisas automáticos activado.
+
 [core 53]
 Needs Finer rain and snow on.
 Requiere «Lluvia y nieve más finas» activado.

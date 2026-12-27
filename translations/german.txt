@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 „Waschwasser“ muss an sein.
 
+[core 55]
+Not used with Automatic wipers on.
+Wird bei eingeschalteter Option Automatische Wischer nicht benutzt.
+
 [core 53]
 Needs Finer rain and snow on.
 „Feinerer Regen und Schnee“ muss an sein.

@@ -197,6 +197,10 @@ Richiede «Fango sul parabrezza» attivo.
 Needs Washer fluid on.
 Richiede «Liquido lavavetri» attivo.
 
+[core 55]
+Not used with Automatic wipers on.
+Non usato con Tergicristalli automatici attivo.
+
 [core 53]
 Needs Finer rain and snow on.
 Richiede «Pioggia e neve più fini» attivo.

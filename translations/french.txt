@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 « Lave-glace » doit être activé.
 
+[core 55]
+Not used with Automatic wipers on.
+Non utilisé quand Essuie-glaces automatiques est activé.
+
 [core 53]
 Needs Finer rain and snow on.
 « Pluie et neige plus fines » doit être activé.

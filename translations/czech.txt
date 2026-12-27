@@ -197,6 +197,10 @@ Vyžaduje volbu „Bláto na skle“.
 Needs Washer fluid on.
 Vyžaduje volbu „Kapalina do ostřikovače“.
 
+[core 55]
+Not used with Automatic wipers on.
+Nepoužívá se, když je zapnutá volba Automatické stěrače.
+
 [core 53]
 Needs Finer rain and snow on.
 Vyžaduje volbu „Jemnější déšť a sníh“.

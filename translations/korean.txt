@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 '워셔액'을 켜야 합니다.
 
+[core 55]
+Not used with Automatic wipers on.
+자동 와이퍼가 켜져 있으면 사용되지 않습니다.
+
 [core 53]
 Needs Finer rain and snow on.
 '더 고운 비와 눈'을 켜야 합니다.

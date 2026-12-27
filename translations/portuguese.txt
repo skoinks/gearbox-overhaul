@@ -197,6 +197,10 @@ Requer “Lama no para-brisa” ativada.
 Needs Washer fluid on.
 Requer “Água do para-brisa” ativada.
 
+[core 55]
+Not used with Automatic wipers on.
+Não é usado com Limpadores automáticos ligado.
+
 [core 53]
 Needs Finer rain and snow on.
 Requer “Chuva e neve mais finas” ativada.

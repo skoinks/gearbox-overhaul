@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 需要开启“玻璃水”。
 
+[core 55]
+Not used with Automatic wipers on.
+开启自动雨刮器时不使用。
+
 [core 53]
 Needs Finer rain and snow on.
 需要开启“更细的雨雪”。
