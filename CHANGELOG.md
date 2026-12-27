@@ -7,6 +7,9 @@
 - New: all of the mod's keys can go on steering wheel buttons too, such as the range and the splitter.
 - Fixed: with the game's Logitech shifter presets, 2nd and 3rd were swapped and 6th was neutral.
 - Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.
+- Fixed: the Burlak 6x6 and the Ford F750 had no low range with their own gearbox.
+- Fixed: low range was too slow on many modded gearboxes. The slowest one is now only on those named offroad, fine-tune or crawl. The Highrange
+  of the HIB Billert M816 and the Multipurpose of the Mack Defense M917 have the usual one too.
 
 ## 1.23
 
