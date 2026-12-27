@@ -6,6 +6,7 @@
   Logitech G920 and G923 need no setup. For others, set each gear once in the list of keys. Thanks to Viri-spain for reporting it.
 - New: all of the mod's keys can go on steering wheel buttons too, such as the range and the splitter.
 - Fixed: with the game's Logitech shifter presets, 2nd and 3rd were swapped and 6th was neutral.
+- Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.
 
 ## 1.23
 
