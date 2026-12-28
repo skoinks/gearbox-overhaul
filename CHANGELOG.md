@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.25
+
+- The Chevrolet Kodiak C70 has the gearbox drawn on its lever: 4 gears, with a button for the high and low axle. Thanks to Ruby_ for the report.
+- The newest loader (Sideloader 1.26).
+
 ## 1.24
 
 - New: H shifters on steering wheels work like the lever: 1st to 6th, reverse, and neutral out of gear. The game's shifter presets for the

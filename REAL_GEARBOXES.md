@@ -64,7 +64,7 @@ issue with a source.
 | Caterpillar TH357 | `cat_th357` | Caterpillar TH357D 6-speed powershift | 6 | + and - | typical |
 | Chevrolet Apache | `chevy_apache` | GM SM420 4-speed | 4 | manual | likely |
 | Chevrolet CK1500 | `chevrolet_ck1500` | GM 4L60/4L65E 4-speed | 4 | automatic | typical |
-| Chevrolet Kodiak C70 | `chevrolet_kodiakc70` | US medium truck 5-speed Clark 285V type | 5 | manual | typical |
+| Chevrolet Kodiak C70 | `chevrolet_kodiakc70` | GM SM465 4-speed with 2-speed axle | 8 | manual | documented |
 | DAN 96320 | `dan_96320` | YaMZ-239 9-speed (5 + 4 range) | 9 | manual | likely |
 | DERRY "SAVIOR" | `derry_savior` | Allison 4700 SP 7-speed | 7 | automatic | likely |
 | Derry Longhorn 3194 | `derry_longhorn_3194` | Allison CLT/CLBT 750 and 754 5-speed | 5 | automatic | typical |
@@ -203,6 +203,7 @@ issue with a source.
 | GAZ-69 3-speed | `gaz_69_3` | 3 |
 | GM 4L60/4L65E 4-speed | `gm_4l60` | 4 |
 | GM SM420 4-speed | `gm_sm420` | 4 |
+| GM SM465 4-speed with 2-speed axle | `gm_sm465_2` | 8 |
 | IH T-45 (Warner T-18) 4-speed | `ih_t45` | 4 |
 | John Deere 1210E hydrostatic 2 ranges | `jd_forwarder_hst` | 2 |
 | John Deere e23 PowerShift | `jd_e23` | 23 |
