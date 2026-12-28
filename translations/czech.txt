@@ -213,6 +213,10 @@ Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 Only used while your truck is shown as an arrow.
 Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
 
+[core 57]
+Needs GPS in the garage on.
+Volba GPS v garáži musí být zapnutá.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

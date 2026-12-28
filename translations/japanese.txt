@@ -213,6 +213,10 @@ Only used with Weather on As the map has it.
 Only used while your truck is shown as an arrow.
 自分のトラックが矢印で表示されているときだけ使われます。
 
+[core 57]
+Needs GPS in the garage on.
+「ガレージのGPS」をオンにする必要があります。
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

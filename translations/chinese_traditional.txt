@@ -213,6 +213,10 @@ Only used with Weather on As the map has it.
 Only used while your truck is shown as an arrow.
 僅在您的卡車顯示為箭頭時使用。
 
+[core 57]
+Needs GPS in the garage on.
+需要開啟「車庫出售GPS」。
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

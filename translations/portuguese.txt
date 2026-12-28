@@ -213,6 +213,10 @@ Só é usado com “Clima” em “Como no mapa”.
 Only used while your truck is shown as an arrow.
 Só é usado quando seu caminhão aparece como uma seta.
 
+[core 57]
+Needs GPS in the garage on.
+Precisa que GPS na garagem esteja ativado.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

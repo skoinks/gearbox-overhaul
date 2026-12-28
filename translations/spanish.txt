@@ -213,6 +213,10 @@ Solo se usa con «Tiempo» en «El del mapa».
 Only used while your truck is shown as an arrow.
 Solo se usa cuando tu camión se muestra como una flecha.
 
+[core 57]
+Needs GPS in the garage on.
+Necesita que GPS en el taller esté activado.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

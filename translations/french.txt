@@ -213,6 +213,10 @@ Ne sert que si « Météo » est sur « Celle de la carte ».
 Only used while your truck is shown as an arrow.
 Ne sert que si votre camion est affiché comme une flèche.
 
+[core 57]
+Needs GPS in the garage on.
+L'option GPS au garage doit être activée.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

@@ -213,6 +213,10 @@ Only used with Weather on As the map has it.
 Only used while your truck is shown as an arrow.
 내 트럭이 화살표로 표시될 때만 사용됩니다.
 
+[core 57]
+Needs GPS in the garage on.
+'차고의 GPS'가 켜져 있어야 합니다.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

@@ -213,6 +213,10 @@ Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
 Only used while your truck is shown as an arrow.
 Działa tylko wtedy, gdy twoja ciężarówka jest pokazana jako strzałka.
 
+[core 57]
+Needs GPS in the garage on.
+Opcja GPS w garażu musi być włączona.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

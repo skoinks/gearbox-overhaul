@@ -213,6 +213,10 @@ Usato solo con «Meteo» su «Quello della mappa».
 Only used while your truck is shown as an arrow.
 Usato solo quando il tuo camion è mostrato come una freccia.
 
+[core 57]
+Needs GPS in the garage on.
+Richiede che GPS in garage sia attivo.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul

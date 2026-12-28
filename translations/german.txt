@@ -213,6 +213,10 @@ Nur bei „Wetter“ auf „Wie die Karte es hat“ von Bedeutung.
 Only used while your truck is shown as an arrow.
 Wird nur verwendet, wenn dein Truck als Pfeil angezeigt wird.
 
+[core 57]
+Needs GPS in the garage on.
+GPS in der Werkstatt muss an sein.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
