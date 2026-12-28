@@ -209,6 +209,10 @@ Requiere «Lluvia y nieve más finas» activado.
 Only used with Weather on As the map has it.
 Solo se usa con «Tiempo» en «El del mapa».
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Solo se usa cuando tu camión se muestra como una flecha.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 Este camión es {1}, con {2} marchas: {3}.
 
 [real_transmission 71]
-They need the current Steam version of the game.
-Necesitan la versión actual del juego en Steam.
+They need the current version of the game.
+Necesitan la versión actual del juego.
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log

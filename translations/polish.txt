@@ -209,6 +209,10 @@ Wymaga opcji „Drobniejszy deszcz i śnieg”.
 Only used with Weather on As the map has it.
 Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Działa tylko wtedy, gdy twoja ciężarówka jest pokazana jako strzałka.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 Ten pojazd to {1}, liczba biegów: {2}, układ: {3}.
 
 [real_transmission 71]
-They need the current Steam version of the game.
-Wymagają aktualnej wersji gry ze Steam.
+They need the current version of the game.
+Wymagają aktualnej wersji gry.
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log

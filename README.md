@@ -86,7 +86,7 @@ helps a lot.
 
 ## Requirements
 
-- SnowRunner on PC. Tested on the Steam version.
+- SnowRunner on PC, Steam or Epic.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader, the mod loader, is included.
@@ -291,7 +291,7 @@ comment on mod.io with the better wording.
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
   `Sources\Bin\scripts`.
 - **The mod is missing:** the message at startup says why. After a game update, it may need an update too.
-- **The lever works, but there is no low range and the gears are the game's own:** the gears need the current Steam version of the game,
+- **The lever works, but there is no low range and the gears are the game's own:** the gears need the current version of the game,
   and a message says so when you start driving. If yours is another version, update it. `sr_gearbox.log` has the details.
 
 Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `Documents\My Games\SnowRunner`.

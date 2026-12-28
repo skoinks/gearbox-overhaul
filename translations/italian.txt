@@ -209,6 +209,10 @@ Richiede «Pioggia e neve più fini» attivo.
 Only used with Weather on As the map has it.
 Usato solo con «Meteo» su «Quello della mappa».
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Usato solo quando il tuo camion è mostrato come una freccia.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 Questo camion è {1}, con {2} marce: {3}.
 
 [real_transmission 71]
-They need the current Steam version of the game.
-Richiedono la versione Steam attuale del gioco.
+They need the current version of the game.
+Richiedono la versione attuale del gioco.
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log

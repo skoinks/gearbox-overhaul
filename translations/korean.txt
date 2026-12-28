@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+내 트럭이 화살표로 표시될 때만 사용됩니다.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 이 트럭은 {1}, 기어는 {2}단입니다: {3}.
 
 [real_transmission 71]
-They need the current Steam version of the game.
-게임의 최신 Steam 버전이 필요합니다.
+They need the current version of the game.
+게임의 최신 버전이 필요합니다.
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log

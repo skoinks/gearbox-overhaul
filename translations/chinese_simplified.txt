@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
 
+[core 56]
+Only used while your truck is shown as an arrow.
+仅在您的卡车显示为箭头时使用。
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 这辆卡车是{1}，有{2}个挡位：{3}。
 
 [real_transmission 71]
-They need the current Steam version of the game.
-需要游戏当前的Steam版本。
+They need the current version of the game.
+需要游戏的当前版本。
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log

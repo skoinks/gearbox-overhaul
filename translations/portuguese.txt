@@ -209,6 +209,10 @@ Requer “Chuva e neve mais finas” ativada.
 Only used with Weather on As the map has it.
 Só é usado com “Clima” em “Como no mapa”.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Só é usado quando seu caminhão aparece como uma seta.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 Este veículo é {1}, com {2} marchas: {3}.
 
 [real_transmission 71]
-They need the current Steam version of the game.
-Elas precisam da versão atual do jogo no Steam.
+They need the current version of the game.
+Elas precisam da versão atual do jogo.
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log

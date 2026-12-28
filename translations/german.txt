@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 Nur bei „Wetter“ auf „Wie die Karte es hat“ von Bedeutung.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Wird nur verwendet, wenn dein Truck als Pfeil angezeigt wird.
+
 [real_transmission 1]
 Gearbox Overhaul
 Gearbox Overhaul
@@ -502,8 +506,8 @@ This truck is {1} with {2} gears: {3}.
 Dieser Truck: {1}, {2} Gänge, Schema: {3}.
 
 [real_transmission 71]
-They need the current Steam version of the game.
-Sie brauchen die aktuelle Steam-Version des Spiels.
+They need the current version of the game.
+Sie brauchen die aktuelle Version des Spiels.
 
 [real_transmission 72]
 Another mod may be in the way: see sr_gearbox.log
