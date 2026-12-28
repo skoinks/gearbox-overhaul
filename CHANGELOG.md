@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.27
+
+- A tenth shift pattern, **Manumatic**: P, R, N and D, with a place M beside D. In M the truck keeps its gear, and a push to + or - goes one
+  gear up or down.
+- The key Automatic on or off is now called **Gearbox Autopilot**.
+- New option Gearbox Autopilot stays on: after a gear you pick yourself, the truck goes back to shifting by itself. Off by default.
+- The Tatra 805's reverse is where the plate in its cab has it.
+- The newest loader (Sideloader 1.28).
+
 ## 1.26
 
 - Installs through Spotter Launcher too. Add Sideloader there as well.
