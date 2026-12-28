@@ -99,6 +99,8 @@ Sideloader, the mod loader, is included.
 4. Start the game. **MODS** in the main menu has the options and keys. While you play, they're in Settings > MODS. Options
    that need a restart are greyed out there. An option that another one turns off is greyed out too, and its description says why.
 
+It also installs through Spotter Launcher: add [Sideloader](https://github.com/skoinks/sideloader) there too. The `.modinfo.json` and `.banner.png` files in the zip are for it.
+
 On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
 
 ```

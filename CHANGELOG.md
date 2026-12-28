@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.26
+
+- Installs through Spotter Launcher too. Add Sideloader there as well.
+- The newest loader (Sideloader 1.27).
+
 ## 1.25
 
 - The Chevrolet Kodiak C70 has the gearbox drawn on its lever: 4 gears, with a button for the high and low axle. Thanks to Ruby_ for the report.
