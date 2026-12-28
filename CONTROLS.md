@@ -6,7 +6,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 
 **Shifting**
 - A manual H shifter in place of the automatic and the gear selector, plus a transfer case lever: 2H, 4H, N and L.
-- Nine shift patterns, picked in Shift pattern: Usual H, Sequential, Automatic, Dogleg, Range box, Splitter, Double H, Twin stick and Ring for
+- Ten shift patterns, picked in Shift pattern: Usual H, Sequential, Automatic, Automatic with + and -, Dogleg, Range box, Splitter, Double H, Twin stick and Ring for
   reverse. The truck's own keeps the usual H, or the pattern a modder made for that truck.
 - Real gearboxes: each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. On by default, and changing it needs
   a restart. Your own file can pick the gearbox for any truck. See Real gearboxes.

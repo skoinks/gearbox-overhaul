@@ -585,6 +585,10 @@ Figure eight
 Automatic
 自排
 
+[real_transmission 109]
+Automatic with + and -
+自排（附 + 和 -）
+
 [real_transmission 88]
 its modder's own
 模組作者自製

@@ -92,7 +92,7 @@ number of gears you have:
 
   usual          dogleg         range_box      splitter       double_h
   ring_reverse   twin_stick     sequential     wave           spiral
-  star           rotary         zigzag         figure_eight   automatic
+  star           rotary         zigzag         figure_eight   automatic      automatic_manual
 
 LowRange works together with Pattern.
 
@@ -127,7 +127,9 @@ The designer writes all of this for you.
            go between the gears, and + from N or R is 1st.
            P, D and D1 to D9 make it an automatic: P is park, D
            shifts through every gear and D3 only up to 3rd. N is a
-           place for neutral there too, and the knob rests on it
+           place for neutral there too, and the knob rests on it.
+           M holds the gear it's in. + and - with a line to M change it,
+           and with Springs they go back to M
   Label    what to show in place of the gear's number
   Rest     true for the point where the knob rests in neutral
   Springs  true if the knob goes back to the middle when it is let go

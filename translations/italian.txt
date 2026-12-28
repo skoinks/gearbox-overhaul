@@ -585,6 +585,10 @@ Otto
 Automatic
 Automatico
 
+[real_transmission 109]
+Automatic with + and -
+Automatico con + e -
+
 [real_transmission 88]
 its modder's own
 proprio del suo modder

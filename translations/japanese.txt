@@ -585,6 +585,10 @@ Figure eight
 Automatic
 オートマチック
 
+[real_transmission 109]
+Automatic with + and -
+オートマチック（+と-付き）
+
 [real_transmission 88]
 its modder's own
 Mod作者独自

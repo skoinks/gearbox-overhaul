@@ -585,6 +585,10 @@ Acht
 Automatic
 Automatik
 
+[real_transmission 109]
+Automatic with + and -
+Automatik mit + und -
+
 [real_transmission 88]
 its modder's own
 eigenes des Modders

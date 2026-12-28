@@ -585,6 +585,10 @@ Osmička
 Automatic
 Automatické
 
+[real_transmission 109]
+Automatic with + and -
+Automatické s + a -
+
 [real_transmission 88]
 its modder's own
 vlastní od autora modu

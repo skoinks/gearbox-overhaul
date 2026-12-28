@@ -585,6 +585,10 @@ Figure eight
 Automatic
 Automatyczny
 
+[real_transmission 109]
+Automatic with + and -
+Automatyczny z + i -
+
 [real_transmission 88]
 its modder's own
 własny, od autora moda

@@ -585,6 +585,10 @@ Figure eight
 Automatic
 자동
 
+[real_transmission 109]
+Automatic with + and -
+자동 (+와 - 포함)
+
 [real_transmission 88]
 its modder's own
 모드 제작자 고유

@@ -585,6 +585,10 @@ Oito
 Automatic
 Automático
 
+[real_transmission 109]
+Automatic with + and -
+Automático com + e -
+
 [real_transmission 88]
 its modder's own
 próprio do modder

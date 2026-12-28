@@ -585,6 +585,10 @@ Ocho
 Automatic
 Automático
 
+[real_transmission 109]
+Automatic with + and -
+Automático con + y -
+
 [real_transmission 88]
 its modder's own
 propio de su modder

@@ -585,6 +585,10 @@ Figure eight
 Automatic
 自动挡
 
+[real_transmission 109]
+Automatic with + and -
+自动挡（带 + 和 -）
+
 [real_transmission 88]
 its modder's own
 模组作者自制

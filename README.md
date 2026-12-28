@@ -3,10 +3,10 @@
 ![Gearbox Overhaul](images/banner.png)
 
 Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
-controller or a steering wheel. There are nine shift patterns, including a sequential and an automatic, or each truck can have its real
+controller or a steering wheel. There are ten shift patterns, including a sequential and two automatics, or each truck can have its real
 gearbox. With a controller you feel the lever in your hands. Your game files are not changed.
 
-![The nine shift patterns](images/patterns.gif)
+![Nine of the shift patterns](images/patterns.gif)
 
 ## Videos
 
@@ -139,7 +139,7 @@ forks and the game's automatic drives.
   for the other gears and reverse.
 - **More than six gears:** set **Range or ring on the lever** and **Second switch on the lever** to buttons on your wheel. They work the
   range and the splitter. On a pattern with more than six places and no switch, the first of them goes on to the places after the sixth.
-- **Automatic pattern:** any forward gear is D.
+- **Automatic patterns:** any forward gear is D.
 - **Separate USB shifters** work if the game sees them, or if they type keys.
 
 Without a shifter, the game's own gear inputs work: Low 1 to 3, Auto and High pick 1st to 5th, and High again goes up a gear.
@@ -158,10 +158,13 @@ same gears again, 2.61 to 5 times slower. [How it works](#how-it-works) lists th
 
 ## Shift patterns
 
-**Shift pattern** in the MODS screen puts one of the nine patterns above on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
+**Shift pattern** in the MODS screen puts one of the ten patterns on every truck, fitted to its number of gears. **The truck's own** keeps the usual H,
 the pattern a modder made for that truck, or its real one unless **Real gearboxes** is off.
 
 **Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring, unless you change that in the options.
+
+**Automatic with + and -** is the same with P, R, N and D, and a place M beside D. In M the truck keeps its gear, and a push to + or - goes
+one gear up or down. Back in D it shifts by itself again. - does nothing at a speed too high for the lower gear.
 
 **Any other pattern can shift by itself too.** Press Numpad * (D-pad left + RB on a controller) and the truck does the shifting, with an A
 beside the gear. Shift by hand at any time, with the lever or the buttons, and you have it back. It's off each time you get in a truck. The
@@ -177,7 +180,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Shift pattern | The truck's own | Which pattern the lever moves in. A pattern picked here goes on every truck | Leave it for the real or usual pattern. Pick Automatic or Sequential for easier driving |
-| Ring for reverse and park | On | A locked reverse, and the Automatic's P and R, need the ring held (Z, the right mouse button, or clutch + X) | Off if you don't want a second button for reverse |
+| Ring for reverse and park | On | A locked reverse, and an automatic's P and R, need the ring held (Z, the right mouse button, or clutch + X) | Off if you don't want a second button for reverse |
 | Brake for reverse and park | Off | The same places need the brake pedal held. With the ring on too, both | On for a brake lock like a real automatic's. Not used with Hold brake to reverse |
 | Real gearboxes | On | The game's trucks get the number of gears and the pattern of their real gearbox | Off to keep the number of gears each truck has in the game |
 
@@ -217,7 +220,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly, on the rest mostly the transfer case. Also sets the whine in reverse | Quiet, Loud or Off, to taste |
 | Turbo sound | Normal | The turbo builds up with revs and throttle and drops when you lift off. Only on trucks with a turbo sound | Quiet, Loud or Off, to taste |
 
-With the **Automatic** pattern, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.
+With either **Automatic** pattern, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.
 
 **Damage and modded trucks**
 

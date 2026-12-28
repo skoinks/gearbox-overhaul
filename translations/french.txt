@@ -585,6 +585,10 @@ Huit
 Automatic
 Automatique
 
+[real_transmission 109]
+Automatic with + and -
+Automatique avec + et -
+
 [real_transmission 88]
 its modder's own
 celle du moddeur
