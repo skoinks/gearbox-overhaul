@@ -365,6 +365,14 @@ Hold brake to reverse
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 停車後按住剎車會排入倒車檔，此時剎車用來倒車，油門用來減速。停車後按住油門則恢復前進。關閉則需自行排入倒車檔。
 
+[real_transmission 107]
+Automatic stays on
+保持自排
+
+[real_transmission 108]
+For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
+用於「開啟或關閉自排」按鍵。自己選檔後，過5秒或從倒車檔換到前進檔時，卡車會恢復自動換檔。按該鍵可關閉自排。關閉此選項時，自己選檔會退出自排。
+
 [real_transmission 36]
 Clutch
 離合器

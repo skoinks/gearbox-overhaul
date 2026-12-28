@@ -365,6 +365,14 @@ Segurar freio para dar ré
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 Segure o freio com o veículo parado e a ré entra. O freio passa então a mover para trás e o acelerador a frear. Segure o acelerador com o veículo parado para voltar a andar para a frente. Desativado: você mesmo engata a ré.
 
+[real_transmission 107]
+Automatic stays on
+Automático continua ligado
+
+[real_transmission 108]
+For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
+Para a tecla Ligar ou desligar automático. Depois de uma marcha escolhida por você, o caminhão volta a trocar sozinho: após 5 segundos ou assim que você passa da ré para uma marcha à frente. A tecla desliga. Desligado: uma marcha escolhida por você desliga o automático.
+
 [real_transmission 36]
 Clutch
 Embreagem

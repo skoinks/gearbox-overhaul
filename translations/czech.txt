@@ -365,6 +365,14 @@ Couvání brzdou
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 Podrž brzdu, když stojíš, a zařadí se zpátečka. Brzda pak jede dozadu a plyn brzdí. Chceš-li jet zase dopředu, zastav a podrž plyn. Vypnuto: zpátečku řadíš ručně.
 
+[real_transmission 107]
+Automatic stays on
+Automat zůstane zapnutý
+
+[real_transmission 108]
+For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
+Pro klávesu Automat zap./vyp. Po ručně zařazeném stupni začne vozidlo zase řadit samo: po 5 sekundách nebo hned, jak přeřadíš ze zpátečky na stupeň vpřed. Klávesa ho vypne. Vypnuto: ručně zařazený stupeň automat vypne.
+
 [real_transmission 36]
 Clutch
 Spojka

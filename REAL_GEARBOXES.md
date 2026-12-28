@@ -136,7 +136,7 @@ issue with a source.
 | Step 310E | `step_310e` | KamAZ-15 (154) 5-speed with front splitter | 10 | manual | likely |
 | Step 33-64 "Crocodile" | `step_3364_crocodile` | ZIL-164/157 early 5-speed overdrive | 5 | manual | typical |
 | Step 39331 "Pike" | `step_39331_pike` | ZIL-130 5-speed | 5 | manual | typical |
-| Tatra 805 | `tatra_805` | Tatra 805 4-speed | 4 | manual | typical |
+| Tatra 805 | `tatra_805` | Tatra 805 4-speed | 4 | manual | documented |
 | Tatra FORCE T815-7 | `tatra_force_t815_7` | Allison 4500 RDS/SP 6-speed | 6 | automatic | documented |
 | Tatra PHOENIX | `tatra_phoenix` | ZF 16S Ecosplit overdrive (TO) 16S2220TO | 16 | manual | likely |
 | Tatra T813 | `tatra_t813` | Tatra 813 5-speed with splitter and reduction | 20 | manual | typical |

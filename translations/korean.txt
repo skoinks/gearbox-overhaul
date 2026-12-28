@@ -365,6 +365,14 @@ Hold brake to reverse
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 멈춘 상태에서 브레이크를 계속 밟으면 후진으로 들어갑니다. 그때는 브레이크로 후진하고 스로틀로 제동합니다. 멈춘 상태에서 스로틀을 계속 밟으면 다시 전진합니다. 끄면 직접 후진 기어를 넣습니다.
 
+[real_transmission 107]
+Automatic stays on
+자동 변속 유지
+
+[real_transmission 108]
+For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
+자동 변속 켜기/끄기 키에 적용됩니다. 직접 기어를 고른 뒤 5초가 지나거나 후진에서 전진 기어로 바꾸면 바로 자동 변속으로 돌아갑니다. 키를 누르면 꺼집니다. 이 설정을 끄면 직접 기어를 고를 때 자동 변속이 꺼집니다.
+
 [real_transmission 36]
 Clutch
 클러치

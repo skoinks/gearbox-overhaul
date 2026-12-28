@@ -365,6 +365,14 @@ Cofanie hamulcem
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 Przytrzymaj hamulec na postoju, a wejdzie wsteczny. Wtedy hamulec jedzie do tyłu, a gaz hamuje. Aby znów jechać do przodu, przytrzymaj gaz na postoju. Wyłączone: wsteczny wrzucasz samodzielnie.
 
+[real_transmission 107]
+Automatic stays on
+Automat pozostaje włączony
+
+[real_transmission 108]
+For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
+Dotyczy klawisza Wł./wył. automat. Po biegu wybranym ręcznie ciężarówka znów zmienia biegi sama: po 5 sekundach albo od razu po przejściu z wstecznego na bieg do przodu. Klawisz go wyłącza. Wyłączone: bieg wybrany ręcznie wyłącza automat.
+
 [real_transmission 36]
 Clutch
 Sprzęgło

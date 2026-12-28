@@ -198,6 +198,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Steering wheel shifter | On | The shifter on your steering wheel moves the lever, and out of gear is neutral | Off if you'd rather use the game's gear inputs |
 | Shift gears with buttons | Off | Two buttons go up and down through the gears, with no clutch or ring, on any pattern | On for paddles or quick shifting. The lever still works |
 | Hold brake to reverse | Off | Holding the brake when stopped goes into reverse, and the brake then drives backwards. Hold the throttle when stopped to go forward | On to back up as in the normal game |
+| Automatic stays on | Off | For the Automatic on or off key. After a gear you pick yourself, the truck goes back to shifting by itself: after 5 seconds, or as soon as you go from reverse to a forward gear | On if you use the automatic key and shift into reverse by hand |
 
 **Driving**
 

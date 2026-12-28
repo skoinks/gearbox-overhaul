@@ -365,6 +365,14 @@ Mantener freno para reversa
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 Mantén el freno estando parado y entra la reversa. Entonces el freno mueve hacia atrás y el acelerador frena. Mantén el acelerador estando parado para volver a ir hacia delante. Desactivado: metes la reversa tú mismo.
 
+[real_transmission 107]
+Automatic stays on
+El automático sigue activo
+
+[real_transmission 108]
+For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
+Para la tecla Activar o desactivar automático. Después de una marcha elegida por ti, el camión vuelve a cambiar solo: a los 5 segundos o en cuanto pasas de la reversa a una marcha hacia delante. La tecla lo desactiva. Desactivado: una marcha elegida por ti apaga el automático.
+
 [real_transmission 36]
 Clutch
 Embrague
