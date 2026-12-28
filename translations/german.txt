@@ -365,13 +365,13 @@ Bremse halten für Rückwärts
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 Halte im Stand die Bremse, um den Rückwärtsgang einzulegen. Dann fährt die Bremse rückwärts und das Gas bremst. Halte im Stand das Gas, um wieder vorwärts zu fahren. Aus: du legst den Rückwärtsgang selbst ein.
 
-[real_transmission 107]
-Automatic stays on
-Automatik bleibt an
+[real_transmission 110]
+Gearbox Autopilot stays on
+Getriebe-Autopilot bleibt an
 
-[real_transmission 108]
-For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
-Für die Taste Automatik ein/aus. Nach einem selbst gewählten Gang schaltet der Truck wieder allein: nach 5 Sekunden oder sobald du vom Rückwärtsgang in einen Vorwärtsgang wechselst. Die Taste schaltet sie aus. Aus: ein selbst gewählter Gang beendet die Automatik.
+[real_transmission 111]
+For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
+Für die Taste Getriebe-Autopilot. Nach einem selbst gewählten Gang schaltet der Truck wieder allein: nach 5 Sekunden oder sobald du vom Rückwärtsgang in einen Vorwärtsgang wechselst. Die Taste schaltet ihn aus. Aus: ein selbst gewählter Gang beendet den Autopiloten.
 
 [real_transmission 36]
 Clutch
@@ -585,9 +585,9 @@ Acht
 Automatic
 Automatik
 
-[real_transmission 109]
-Automatic with + and -
-Automatik mit + und -
+[real_transmission 112]
+Manumatic
+Manumatic
 
 [real_transmission 88]
 its modder's own
@@ -613,9 +613,9 @@ Hochschalten
 Gear down
 Runterschalten
 
-[real_transmission 94]
-Automatic on or off
-Automatik ein/aus
+[real_transmission 113]
+Gearbox Autopilot
+Getriebe-Autopilot
 
 [real_transmission 95]
 Pick the lever before the clutch

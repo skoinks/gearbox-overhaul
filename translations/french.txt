@@ -365,13 +365,13 @@ Maintenir frein pour reculer
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 Maintenez le frein à l'arrêt pour passer la marche arrière. Le frein fait alors reculer et l'accélérateur freine. Maintenez l'accélérateur à l'arrêt pour repartir en avant. Désactivé : vous passez la marche arrière vous-même.
 
-[real_transmission 107]
-Automatic stays on
-L'automatique reste actif
+[real_transmission 110]
+Gearbox Autopilot stays on
+Le pilote automatique de boîte reste actif
 
-[real_transmission 108]
-For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
-Pour la touche Automatique M/A. Après un rapport choisi par vous, le camion se remet à passer les vitesses seul : au bout de 5 secondes ou dès que vous passez de la marche arrière à un rapport avant. La touche l'arrête. Désactivé : un rapport choisi par vous arrête l'automatique.
+[real_transmission 111]
+For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
+Pour la touche Pilote automatique de boîte. Après un rapport choisi par vous, le camion se remet à passer les vitesses seul : au bout de 5 secondes ou dès que vous passez de la marche arrière à un rapport avant. La touche l'arrête. Désactivé : un rapport choisi par vous arrête le pilote automatique.
 
 [real_transmission 36]
 Clutch
@@ -585,9 +585,9 @@ Huit
 Automatic
 Automatique
 
-[real_transmission 109]
-Automatic with + and -
-Automatique avec + et -
+[real_transmission 112]
+Manumatic
+Manumatic
 
 [real_transmission 88]
 its modder's own
@@ -613,9 +613,9 @@ Rapport +
 Gear down
 Rapport -
 
-[real_transmission 94]
-Automatic on or off
-Automatique M/A
+[real_transmission 113]
+Gearbox Autopilot
+Pilote automatique de boîte
 
 [real_transmission 95]
 Pick the lever before the clutch

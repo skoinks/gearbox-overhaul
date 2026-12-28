@@ -365,13 +365,13 @@ Hold brake to reverse
 Hold the brake when stopped and it goes into reverse. The brake then drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off you shift into reverse yourself.
 停车后按住刹车会挂入倒挡，此时刹车用于倒车，油门用于制动。停车后按住油门则恢复前进。关闭则需自行挂入倒挡。
 
-[real_transmission 107]
-Automatic stays on
-保持自动挡
+[real_transmission 110]
+Gearbox Autopilot stays on
+保持变速箱自动换挡
 
-[real_transmission 108]
-For the Automatic on or off key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the automatic off.
-用于“开启或关闭自动挡”按键。自己选挡后，过5秒或从倒挡换到前进挡时，卡车会恢复自动换挡。按该键可关闭自动挡。关闭此选项时，自己选挡会退出自动挡。
+[real_transmission 111]
+For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
+用于“变速箱自动换挡”按键。自己选挡后，过5秒或从倒挡换到前进挡时，卡车会恢复自动换挡。按该键可关闭自动换挡。关闭此选项时，自己选挡会退出自动换挡。
 
 [real_transmission 36]
 Clutch
@@ -585,9 +585,9 @@ Figure eight
 Automatic
 自动挡
 
-[real_transmission 109]
-Automatic with + and -
-自动挡（带 + 和 -）
+[real_transmission 112]
+Manumatic
+Manumatic
 
 [real_transmission 88]
 its modder's own
@@ -613,9 +613,9 @@ Gear up
 Gear down
 降挡
 
-[real_transmission 94]
-Automatic on or off
-开启或关闭自动挡
+[real_transmission 113]
+Gearbox Autopilot
+变速箱自动换挡
 
 [real_transmission 95]
 Pick the lever before the clutch

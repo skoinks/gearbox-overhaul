@@ -6,7 +6,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 
 **Shifting**
 - A manual H shifter in place of the automatic and the gear selector, plus a transfer case lever: 2H, 4H, N and L.
-- Ten shift patterns, picked in Shift pattern: Usual H, Sequential, Automatic, Automatic with + and -, Dogleg, Range box, Splitter, Double H, Twin stick and Ring for
+- Ten shift patterns, picked in Shift pattern: Usual H, Sequential, Automatic, Manumatic, Dogleg, Range box, Splitter, Double H, Twin stick and Ring for
   reverse. The truck's own keeps the usual H, or the pattern a modder made for that truck.
 - Real gearboxes: each of the game's trucks gets the number of gears and the shift pattern of its real gearbox. On by default, and changing it needs
   a restart. Your own file can pick the gearbox for any truck. See Real gearboxes.
@@ -20,7 +20,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - Shift gears with buttons: two buttons go through reverse, neutral and the gears one at a time, on any pattern, with no clutch or ring.
   Reverse only goes in when nearly stopped. The transfer case still picks the range. In the automatic they go
   R, N, D, and then up or down takes over from D. Off by default.
-- Automatic on or off: a key that has the truck shift by itself on any pattern, with an A beside the gear. Shift by hand, with the lever or
+- Gearbox Autopilot: a key that has the truck shift by itself on any pattern, with an A beside the gear. Shift by hand, with the lever or
   the buttons, to take over. Press it again to stay in the gear you're in.
 - Hold brake to reverse: hold the brake when stopped in a forward gear and it goes into reverse. The brake then
   drives backwards and the throttle brakes. Hold the throttle when stopped to go forward again. Off by default.
@@ -68,7 +68,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 | Z, or the right mouse button | Hold the ring (reverse ring, range ring, the automatic's P and R). On a pattern with a switch and no ring, or with Ring for reverse and park off, switches it |
 | H | The second switch |
 | Numpad + / Numpad - | Gear up / gear down, with Shift gears with buttons on. On the Automatic: P, R, N, D |
-| Numpad * | Automatic on or off |
+| Numpad * | Gearbox Autopilot |
 | W / S | Throttle and brake, built up gradually with Progressive pedals |
 | Space | Handbrake |
 | B | Engine |
@@ -98,7 +98,7 @@ For the game's default controller layout. In its other layouts the clutch, AWD, 
 | LB + X | AWD: switches 2H and 4H. Pressed again soon after, goes on to N and then L (turn this off with AWD button reaches low range) |
 | D-pad left + X / B | The first and the second switch without the clutch |
 | D-pad left + Y / A | Gear up / gear down, with Shift gears with buttons on |
-| D-pad left + RB | Automatic on or off |
+| D-pad left + RB | Gearbox Autopilot |
 | RT / LT | Throttle and brake |
 | RB | Handbrake |
 | LB + A / B / Y | Engine, headlights, diff lock |

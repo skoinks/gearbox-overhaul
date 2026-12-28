@@ -163,7 +163,7 @@ the pattern a modder made for that truck, or its real one unless **Real gearboxe
 
 **Automatic** never stalls and takes no shift damage. Going to or from P and R needs the ring, unless you change that in the options.
 
-**Automatic with + and -** is the same with P, R, N and D, and a place M beside D. In M the truck keeps its gear, and a push to + or - goes
+**Manumatic** is the same with P, R, N and D, and a place M beside D. In M the truck keeps its gear, and a push to + or - goes
 one gear up or down. Back in D it shifts by itself again. - does nothing at a speed too high for the lower gear.
 
 **Any other pattern can shift by itself too.** Press Numpad * (D-pad left + RB on a controller) and the truck does the shifting, with an A
@@ -201,7 +201,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Steering wheel shifter | On | The shifter on your steering wheel moves the lever, and out of gear is neutral | Off if you'd rather use the game's gear inputs |
 | Shift gears with buttons | Off | Two buttons go up and down through the gears, with no clutch or ring, on any pattern | On for paddles or quick shifting. The lever still works |
 | Hold brake to reverse | Off | Holding the brake when stopped goes into reverse, and the brake then drives backwards. Hold the throttle when stopped to go forward | On to back up as in the normal game |
-| Automatic stays on | Off | For the Automatic on or off key. After a gear you pick yourself, the truck goes back to shifting by itself: after 5 seconds, or as soon as you go from reverse to a forward gear | On if you use the automatic key and shift into reverse by hand |
+| Gearbox Autopilot stays on | Off | For the Gearbox Autopilot key. After a gear you pick yourself, the truck goes back to shifting by itself: after 5 seconds, or as soon as you go from reverse to a forward gear | On if you use the automatic key and shift into reverse by hand |
 
 **Driving**
 
@@ -220,7 +220,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly, on the rest mostly the transfer case. Also sets the whine in reverse | Quiet, Loud or Off, to taste |
 | Turbo sound | Normal | The turbo builds up with revs and throttle and drops when you lift off. Only on trucks with a turbo sound | Quiet, Loud or Off, to taste |
 
-With either **Automatic** pattern, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.
+With **Automatic** or **Manumatic**, Stall in high gears, Engine braking, Shift momentum and Money shift damage do nothing.
 
 **Damage and modded trucks**
 
@@ -231,7 +231,7 @@ With either **Automatic** pattern, Stall in high gears, Engine braking, Shift mo
 | Rework modded trucks' gears | On | Modded trucks get evenly spaced gears, like the game's own | Off to keep the gears the modder made. They still get low range |
 | Next Gen Gameplay support | Off | This mod only picks the gears, and Next Gen Gameplay does the driving | On only with that mod. See [below](#with-next-gen-gameplay) |
 
-**Keys:** the ring, the second switch, gear up, gear down, automatic on or off, and picking the lever before the clutch can be changed on the
+**Keys:** the ring, the second switch, gear up, gear down, Gearbox Autopilot, and picking the lever before the clutch can be changed on the
 same screen.
 [Features and controls](CONTROLS.md) lists them all.
 
