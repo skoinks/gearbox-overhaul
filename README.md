@@ -86,7 +86,7 @@ helps a lot.
 
 ## Requirements
 
-- SnowRunner on PC, Steam or Epic.
+- SnowRunner on PC, Steam or Epic. The Microsoft Store version (Xbox app, Game Pass) is not supported.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader, the mod loader, is included.
