@@ -305,7 +305,6 @@ Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `D
 ## My other mods
 
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
-- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
 - [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
 - [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash
