@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.28
+
+- No sound of a shift lever when the truck changes gear by itself. You still hear it when you move the lever.
+- The newest loader (Sideloader 1.29).
+
 ## 1.27
 
 - A tenth shift pattern, **Manumatic**: P, R, N and D, with a place M beside D. In M the truck keeps its gear, and a push to + or - goes one
