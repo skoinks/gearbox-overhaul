@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 ハンドルボタン{1}
 
+[core 59]
+Gearbox
+ギアボックス
+
+[core 58]
+Weather
+天気
+
+[core 66]
+Graphics
+グラフィック
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+計器
+
+[core 68]
+Trucks
+トラック
+
+[core 69]
+Map and menus
+マップとメニュー
+
+[core 70]
+Other
+その他
+
 [core 28]
 type
 入力
@@ -372,6 +404,14 @@ Gearbox Autopilot stays on
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 「ギアボックスオートパイロット」キー用です。自分でギアを選んだあと、5秒たつか、バックから前進ギアに入れるとすぐに自動変速に戻ります。キーを押すとオフになります。この設定がオフの場合は、自分でギアを選ぶとオートパイロットが切れます。
+
+[real_transmission 114]
+Show automatic shifts
+自動変速を表示
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+HUDが非表示のとき、ギアが変わるとシフターが少しの間表示されます。オフの場合、オートマチックまたはギアボックスオートパイロットでは非表示のままです。クラッチキーを押している間や、オートマチックのMを使うときは表示されます。
 
 [real_transmission 36]
 Clutch

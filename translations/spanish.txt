@@ -117,6 +117,38 @@ No se puede usar {1}
 Wheel button {1}
 Botón {1} del volante
 
+[core 59]
+Gearbox
+Cambios
+
+[core 58]
+Weather
+Tiempo
+
+[core 66]
+Graphics
+Gráficos
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Indicadores
+
+[core 68]
+Trucks
+Camiones
+
+[core 69]
+Map and menus
+Mapa y menús
+
+[core 70]
+Other
+Otros
+
 [core 28]
 type
 escribir
@@ -372,6 +404,14 @@ El piloto automático de marchas sigue activo
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 Para la tecla Piloto automático de marchas. Después de una marcha elegida por ti, el camión vuelve a cambiar solo: a los 5 segundos o en cuanto pasas de la reversa a una marcha hacia delante. La tecla lo desactiva. Desactivado: una marcha elegida por ti apaga el piloto automático.
+
+[real_transmission 114]
+Show automatic shifts
+Mostrar cambios automáticos
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+Con el HUD oculto, la palanca aparece un momento cuando cambia la marcha. Desactivado: sigue oculta con una caja automática o con el Piloto automático de marchas. Mantener la tecla del embrague o usar la M de una automática la sigue mostrando.
 
 [real_transmission 36]
 Clutch

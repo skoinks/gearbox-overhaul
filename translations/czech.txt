@@ -117,6 +117,38 @@ Nelze použít: {1}
 Wheel button {1}
 Tlačítko volantu {1}
 
+[core 59]
+Gearbox
+Převodovka
+
+[core 58]
+Weather
+Počasí
+
+[core 66]
+Graphics
+Grafika
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Budíky
+
+[core 68]
+Trucks
+Auta
+
+[core 69]
+Map and menus
+Mapa a nabídky
+
+[core 70]
+Other
+Ostatní
+
 [core 28]
 type
 napsat
@@ -372,6 +404,14 @@ Autopilot převodovky zůstane zapnutý
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 Pro klávesu Autopilot převodovky. Po ručně zařazeném stupni začne vozidlo zase řadit samo: po 5 sekundách nebo hned, jak přeřadíš ze zpátečky na stupeň vpřed. Klávesa ho vypne. Vypnuto: ručně zařazený stupeň autopilota vypne.
+
+[real_transmission 114]
+Show automatic shifts
+Zobrazit automatické řazení
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+Při skrytém HUD se řadicí páka na chvíli ukáže, když se změní stupeň. Vypnuto: s automatickou převodovkou nebo Autopilotem převodovky zůstane skrytá. Při držení klávesy spojky nebo v poloze M automatu se ukáže i tak.
 
 [real_transmission 36]
 Clutch

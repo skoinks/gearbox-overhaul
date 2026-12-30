@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 휠 버튼 {1}
 
+[core 59]
+Gearbox
+변속기
+
+[core 58]
+Weather
+날씨
+
+[core 66]
+Graphics
+그래픽
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+계기판
+
+[core 68]
+Trucks
+트럭
+
+[core 69]
+Map and menus
+지도 및 메뉴
+
+[core 70]
+Other
+기타
+
 [core 28]
 type
 입력
@@ -372,6 +404,14 @@ Gearbox Autopilot stays on
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 기어박스 오토파일럿 키에 적용됩니다. 직접 기어를 고른 뒤 5초가 지나거나 후진에서 전진 기어로 바꾸면 바로 자동 변속으로 돌아갑니다. 키를 누르면 꺼집니다. 이 설정을 끄면 직접 기어를 고를 때 오토파일럿이 꺼집니다.
+
+[real_transmission 114]
+Show automatic shifts
+자동 변속 표시
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+HUD가 숨겨진 상태에서 기어가 바뀌면 변속 레버가 잠시 표시됩니다. 끄면 자동 변속기나 기어박스 오토파일럿을 사용할 때 숨겨진 상태로 유지됩니다. 클러치 키를 누르고 있거나 자동 변속기의 M을 사용하면 계속 표시됩니다.
 
 [real_transmission 36]
 Clutch

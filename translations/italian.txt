@@ -117,6 +117,38 @@ Non puoi usare {1}
 Wheel button {1}
 Pulsante volante {1}
 
+[core 59]
+Gearbox
+Cambio
+
+[core 58]
+Weather
+Meteo
+
+[core 66]
+Graphics
+Grafica
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Strumenti
+
+[core 68]
+Trucks
+Camion
+
+[core 69]
+Map and menus
+Mappa e menu
+
+[core 70]
+Other
+Altro
+
 [core 28]
 type
 scrivi
@@ -372,6 +404,14 @@ Il pilota automatico del cambio resta attivo
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 Per il tasto Pilota automatico del cambio. Dopo una marcia scelta da te il camion torna a cambiare da solo: dopo 5 secondi o appena passi dalla retro a una marcia avanti. Il tasto lo disattiva. Disattivato: una marcia scelta da te spegne il pilota automatico.
+
+[real_transmission 114]
+Show automatic shifts
+Mostra cambiate automatiche
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+Con l'HUD nascosto la leva appare per un momento quando cambia la marcia. Disattivato: resta nascosta con un cambio automatico o con il Pilota automatico del cambio. Tenendo premuto il tasto della frizione o usando la M di un automatico appare comunque.
 
 [real_transmission 36]
 Clutch

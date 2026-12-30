@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.29
+
+- New option Show automatic shifts, on by default. Off: with the HUD hidden, the shifter stays hidden when an automatic or the Gearbox Autopilot changes gear.
+- MODS has a tab for each kind of mod instead of one long list, with each mod's keys under its options.
+- The newest loader (Sideloader 1.30).
+
 ## 1.28
 
 - No sound of a shift lever when the truck changes gear by itself. You still hear it when you move the lever.

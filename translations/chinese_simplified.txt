@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 方向盘按钮{1}
 
+[core 59]
+Gearbox
+变速箱
+
+[core 58]
+Weather
+天气
+
+[core 66]
+Graphics
+图形
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+仪表
+
+[core 68]
+Trucks
+卡车
+
+[core 69]
+Map and menus
+地图和菜单
+
+[core 70]
+Other
+其他
+
 [core 28]
 type
 输入
@@ -372,6 +404,14 @@ Gearbox Autopilot stays on
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 用于“变速箱自动换挡”按键。自己选挡后，过5秒或从倒挡换到前进挡时，卡车会恢复自动换挡。按该键可关闭自动换挡。关闭此选项时，自己选挡会退出自动换挡。
+
+[real_transmission 114]
+Show automatic shifts
+显示自动换挡
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+HUD隐藏时，换挡后换挡杆会短暂显示。关闭后，使用自动变速箱或“变速箱自动换挡”时保持隐藏。按住离合器键或使用自动变速箱的M挡时仍会显示。
 
 [real_transmission 36]
 Clutch

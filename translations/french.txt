@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 Bouton {1} du volant
 
+[core 59]
+Gearbox
+Boîte de vitesses
+
+[core 58]
+Weather
+Météo
+
+[core 66]
+Graphics
+Graphismes
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Cadrans
+
+[core 68]
+Trucks
+Camions
+
+[core 69]
+Map and menus
+Carte et menus
+
+[core 70]
+Other
+Autres
+
 [core 28]
 type
 écrire
@@ -372,6 +404,14 @@ Le pilote automatique de boîte reste actif
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 Pour la touche Pilote automatique de boîte. Après un rapport choisi par vous, le camion se remet à passer les vitesses seul : au bout de 5 secondes ou dès que vous passez de la marche arrière à un rapport avant. La touche l'arrête. Désactivé : un rapport choisi par vous arrête le pilote automatique.
+
+[real_transmission 114]
+Show automatic shifts
+Afficher les passages automatiques
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+Quand le HUD est masqué, le levier apparaît un instant à chaque changement de rapport. Désactivé : il reste masqué avec une boîte automatique ou le Pilote automatique de boîte. Maintenir la touche d'embrayage ou utiliser le M d'une automatique l'affiche toujours.
 
 [real_transmission 36]
 Clutch

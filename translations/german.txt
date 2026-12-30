@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 Lenkradtaste {1}
 
+[core 59]
+Gearbox
+Getriebe
+
+[core 58]
+Weather
+Wetter
+
+[core 66]
+Graphics
+Grafik
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Anzeigen
+
+[core 68]
+Trucks
+Trucks
+
+[core 69]
+Map and menus
+Karte und Menüs
+
+[core 70]
+Other
+Sonstiges
+
 [core 28]
 type
 tippen
@@ -372,6 +404,14 @@ Getriebe-Autopilot bleibt an
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 Für die Taste Getriebe-Autopilot. Nach einem selbst gewählten Gang schaltet der Truck wieder allein: nach 5 Sekunden oder sobald du vom Rückwärtsgang in einen Vorwärtsgang wechselst. Die Taste schaltet ihn aus. Aus: ein selbst gewählter Gang beendet den Autopiloten.
+
+[real_transmission 114]
+Show automatic shifts
+Automatisches Schalten anzeigen
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+Bei ausgeblendetem HUD erscheint der Schalthebel kurz, wenn der Gang wechselt. Aus: Mit einer Automatik oder dem Getriebe-Autopiloten bleibt er ausgeblendet. Bei gehaltener Kupplungstaste oder im M einer Automatik erscheint er weiterhin.
 
 [real_transmission 36]
 Clutch

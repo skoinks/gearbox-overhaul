@@ -117,6 +117,38 @@ Nie można użyć: {1}
 Wheel button {1}
 Przycisk kierownicy {1}
 
+[core 59]
+Gearbox
+Skrzynia biegów
+
+[core 58]
+Weather
+Pogoda
+
+[core 66]
+Graphics
+Grafika
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Wskaźniki
+
+[core 68]
+Trucks
+Pojazdy
+
+[core 69]
+Map and menus
+Mapa i menu
+
+[core 70]
+Other
+Inne
+
 [core 28]
 type
 wpisz
@@ -372,6 +404,14 @@ Autopilot skrzyni biegów pozostaje włączony
 [real_transmission 111]
 For the Gearbox Autopilot key. After a gear you pick yourself the truck goes back to shifting by itself: after 5 seconds or as soon as you go from reverse to a forward gear. The key turns it off. Off a gear you pick yourself turns the autopilot off.
 Dotyczy klawisza Autopilot skrzyni biegów. Po biegu wybranym ręcznie ciężarówka znów zmienia biegi sama: po 5 sekundach albo od razu po przejściu z wstecznego na bieg do przodu. Klawisz go wyłącza. Wyłączone: bieg wybrany ręcznie wyłącza autopilota.
+
+[real_transmission 114]
+Show automatic shifts
+Pokazuj automatyczne zmiany biegów
+
+[real_transmission 115]
+With the HUD hidden the shifter shows for a moment when the gear changes. Off it stays hidden with an automatic or the Gearbox Autopilot. Holding the clutch key or using an automatic's M still shows it.
+Przy ukrytym HUD dźwignia pojawia się na chwilę, gdy zmienia się bieg. Wyłączone: pozostaje ukryta z automatyczną skrzynią lub Autopilotem skrzyni biegów. Przytrzymanie klawisza sprzęgła lub użycie M w automacie nadal ją pokazuje.
 
 [real_transmission 36]
 Clutch
