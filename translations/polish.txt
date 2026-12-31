@@ -173,6 +173,34 @@ gotowe
 cancel
 anuluj
 
+[core 74]
+Smoke
+Dym
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na pojazdach
+
+[core 77]
+Windshield
+Przednia szyba
+
+[core 78]
+Time
+Czas
+
+[core 79]
+Ground
+Podłoże
+
+[core 80]
+Testing
+Testy
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Robi to Next Gen Gameplay, gdy jego obsługa jest włączona.
@@ -241,6 +269,18 @@ Wymaga opcji „Drobniejszy deszcz i śnieg”.
 Only used with Weather on As the map has it.
 Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
 
+[core 71]
+Needs Free mouse in the cab on.
+Wymaga opcji „Swobodna mysz w kabinie”.
+
+[core 72]
+Needs Free mouse outside on.
+Wymaga opcji „Swobodna mysz na zewnątrz”.
+
+[core 73]
+Needs Center the cab view on.
+Wymaga opcji „Środkowanie widoku z kabiny”.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Działa tylko wtedy, gdy twoja ciężarówka jest pokazana jako strzałka.
@@ -266,16 +306,16 @@ Shift pattern
 Układ biegów
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-„Własny układ pojazdu” to zwykłe H lub układ przygotowany dla tego pojazdu. Pozostałe działają w każdym pojeździe. Zakres lub pierścień jest pod Z albo prawym przyciskiem myszy, a na kontrolerze pod X przy wciśniętym klawiszu sprzęgła.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+„Własny układ pojazdu” to zwykłe H lub układ przygotowany dla tego pojazdu. Pozostałe działają w każdym pojeździe. Zakres lub pierścień jest pod Z albo prawym przyciskiem myszy, a na kontrolerze pod krzyżakiem przy wciśniętym klawiszu sprzęgła.
 
 [real_transmission 6]
 Ring for reverse and park
 Pierścień dla R i P
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-Układy z blokadą wstecznego oraz P i R w układzie „Automatyczny” wymagają przytrzymania pierścienia: Z, prawy przycisk myszy lub X na kontrolerze przy wciśniętym klawiszu sprzęgła. Wyłączone: dźwignia wchodzi bez niego.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+Układy z blokadą wstecznego oraz P i R w układzie „Automatyczny” wymagają pierścienia: przytrzymaj Z albo prawy przycisk myszy. Na kontrolerze przytrzymaj klawisz sprzęgła, naciśnij krzyżak w górę lub w dół, a potem porusz drążkiem. Wyłączone: dźwignia wchodzi bez niego.
 
 [real_transmission 8]
 Brake for reverse and park

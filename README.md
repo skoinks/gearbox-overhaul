@@ -323,8 +323,10 @@ Report problems in Issues and attach `srloader.log` and `sr_gearbox.log` from `D
 
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
-- [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
+- [Weather and Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): weather, wipers, smoke, mud and headlights
 - [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash
+- [Paint Shop Overhaul](https://github.com/skoinks/paint-shop-overhaul): paint for addons, rims and trailers
+- [Seat and Mirror Adjustment](https://github.com/skoinks/seat-and-mirror-adjustment): move the driver's seat and turn the mirrors
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 

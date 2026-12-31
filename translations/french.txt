@@ -173,6 +173,34 @@ terminé
 cancel
 annuler
 
+[core 74]
+Smoke
+Fumée
+
+[core 75]
+Picture
+Image
+
+[core 76]
+Truck effects
+Effets sur les camions
+
+[core 77]
+Windshield
+Pare-brise
+
+[core 78]
+Time
+Heure
+
+[core 79]
+Ground
+Sol
+
+[core 80]
+Testing
+Tests
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 Ne sert que si « Météo » est sur « Celle de la carte ».
 
+[core 71]
+Needs Free mouse in the cab on.
+« Souris libre en cabine » doit être activé.
+
+[core 72]
+Needs Free mouse outside on.
+« Souris libre en vue extérieure » doit être activé.
+
+[core 73]
+Needs Center the cab view on.
+« Recentrer la vue en cabine » doit être activé.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Ne sert que si votre camion est affiché comme une flèche.
@@ -266,16 +306,16 @@ Shift pattern
 Grille de vitesses
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-« Celle du camion » est le H classique ou une grille faite pour ce camion. Les autres vont sur tous les camions. Une gamme ou une bague est sur Z ou le clic droit. À la manette, c'est X avec la touche d'embrayage maintenue.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+« Celle du camion » est le H classique ou une grille faite pour ce camion. Les autres vont sur tous les camions. Une gamme ou une bague est sur Z ou le clic droit. À la manette, maintenez la touche d'embrayage et utilisez la croix directionnelle.
 
 [real_transmission 6]
 Ring for reverse and park
 Bague pour marche AR et parking
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-Les grilles à marche arrière verrouillée et les P et R de l'automatique demandent de maintenir la bague : Z ou le clic droit, ou X à la manette avec la touche d'embrayage maintenue. Désactivé : le levier s'enclenche sans elle.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+Les grilles à marche arrière verrouillée et les P et R de l'automatique demandent la bague : maintenez Z ou le clic droit. À la manette, maintenez la touche d'embrayage, appuyez sur la croix directionnelle vers le haut ou le bas, puis bougez le stick. Désactivé : le levier s'enclenche sans elle.
 
 [real_transmission 8]
 Brake for reverse and park

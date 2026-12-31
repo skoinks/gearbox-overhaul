@@ -173,6 +173,34 @@ pronto
 cancel
 cancelar
 
+[core 74]
+Smoke
+Fumaça
+
+[core 75]
+Picture
+Imagem
+
+[core 76]
+Truck effects
+Efeitos nos veículos
+
+[core 77]
+Windshield
+Para-brisa
+
+[core 78]
+Time
+Horário
+
+[core 79]
+Ground
+Chão
+
+[core 80]
+Testing
+Testes
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 O Next Gen Gameplay cuida disso enquanto o suporte a ele está ativado.
@@ -241,6 +269,18 @@ Requer “Chuva e neve mais finas” ativada.
 Only used with Weather on As the map has it.
 Só é usado com “Clima” em “Como no mapa”.
 
+[core 71]
+Needs Free mouse in the cab on.
+Requer “Mouse livre na cabine” ativado.
+
+[core 72]
+Needs Free mouse outside on.
+Requer “Mouse livre na visão externa” ativado.
+
+[core 73]
+Needs Center the cab view on.
+Requer “Centralizar a visão da cabine” ativado.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Só é usado quando seu caminhão aparece como uma seta.
@@ -266,16 +306,16 @@ Shift pattern
 Esquema de marchas
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-“O do veículo” é o H comum ou um esquema feito para aquele veículo. Os outros servem em todos. A troca entre caixa alta e baixa ou o anel fica em Z ou no botão direito do mouse. No controle, fica em X com a tecla da embreagem segurada.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+“O do veículo” é o H comum ou um esquema feito para aquele veículo. Os outros servem em todos. A troca entre caixa alta e baixa ou o anel fica em Z ou no botão direito do mouse. No controle, segure a tecla da embreagem e use o D-pad.
 
 [real_transmission 6]
 Ring for reverse and park
 Anel para ré e estacionamento
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-Esquemas com trava na ré e as posições P e R do “Automático” precisam do anel segurado: Z, o botão direito do mouse ou X no controle, com a tecla da embreagem segurada. Desativado: a alavanca entra sem ele.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+Esquemas com trava na ré e as posições P e R do “Automático” precisam do anel: segure Z ou o botão direito do mouse. No controle, segure a tecla da embreagem, toque no D-pad para cima ou para baixo e depois mova o analógico. Desativado: a alavanca entra sem ele.
 
 [real_transmission 8]
 Brake for reverse and park

@@ -173,6 +173,34 @@ done
 cancel
 取消
 
+[core 74]
+Smoke
+烟雾
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+卡车效果
+
+[core 77]
+Windshield
+挡风玻璃
+
+[core 78]
+Time
+时间
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+测试
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 支持开启时，由Next Gen Gameplay负责此功能。
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
 
+[core 71]
+Needs Free mouse in the cab on.
+需要开启“驾驶室内自由鼠标”。
+
+[core 72]
+Needs Free mouse outside on.
+需要开启“车外自由鼠标”。
+
+[core 73]
+Needs Center the cab view on.
+需要开启“驾驶室视角回正”。
+
 [core 56]
 Only used while your truck is shown as an arrow.
 仅在您的卡车显示为箭头时使用。
@@ -266,16 +306,16 @@ Shift pattern
 换挡布局
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-“卡车自带”是普通H型或专为该卡车制作的布局，其他布局适用于所有卡车。高低挡区或提环用Z或鼠标右键操作，使用控制器时按住离合器键再按X。
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+“卡车自带”是普通H型或专为该卡车制作的布局，其他布局适用于所有卡车。高低挡区或提环用Z或鼠标右键操作，使用控制器时按住离合器键并用方向键操作。
 
 [real_transmission 6]
 Ring for reverse and park
 倒挡和驻车挡提环
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-倒挡带锁的布局以及“自动挡”的P和R需要拉住提环：Z或鼠标右键，使用控制器时按住离合器键再按X。关闭则无需提环即可挂入。
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+倒挡带锁的布局以及“自动挡”的P和R需要提环：按住Z或鼠标右键。使用控制器时按住离合器键，轻按方向键上或下，然后推动摇杆。关闭则无需提环即可挂入。
 
 [real_transmission 8]
 Brake for reverse and park

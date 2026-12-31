@@ -173,6 +173,34 @@ done
 cancel
 취소
 
+[core 74]
+Smoke
+연기
+
+[core 75]
+Picture
+화면
+
+[core 76]
+Truck effects
+트럭 효과
+
+[core 77]
+Windshield
+앞유리
+
+[core 78]
+Time
+시간
+
+[core 79]
+Ground
+땅
+
+[core 80]
+Testing
+테스트
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
 
+[core 71]
+Needs Free mouse in the cab on.
+'운전석 시점 자유 마우스'를 켜야 합니다.
+
+[core 72]
+Needs Free mouse outside on.
+'외부 시점 자유 마우스'를 켜야 합니다.
+
+[core 73]
+Needs Center the cab view on.
+'운전석 시점 정면 복귀'를 켜야 합니다.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 내 트럭이 화살표로 표시될 때만 사용됩니다.
@@ -266,16 +306,16 @@ Shift pattern
 변속 패턴
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-'트럭 고유'는 일반 H 또는 그 트럭에 맞춘 패턴입니다. 나머지는 모든 트럭에 적용됩니다. 레인지나 링은 Z 키나 마우스 오른쪽 버튼으로, 컨트롤러에서는 클러치 키를 누른 채 X로 조작합니다.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+'트럭 고유'는 일반 H 또는 그 트럭에 맞춘 패턴입니다. 나머지는 모든 트럭에 적용됩니다. 레인지나 링은 Z 키나 마우스 오른쪽 버튼으로, 컨트롤러에서는 클러치 키를 누른 채 방향 패드로 조작합니다.
 
 [real_transmission 6]
 Ring for reverse and park
 후진 및 주차 링
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-후진에 잠금이 있는 패턴과 '자동'의 P와 R은 링을 당기고 있어야 들어갑니다. Z 키나 마우스 오른쪽 버튼, 컨트롤러에서는 클러치 키를 누른 채 X입니다. 끄면 링 없이도 레버가 들어갑니다.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+후진에 잠금이 있는 패턴과 '자동'의 P와 R은 링이 필요합니다. Z 키나 마우스 오른쪽 버튼을 누르고 있으세요. 컨트롤러에서는 클러치 키를 누른 채 방향 패드 위나 아래를 짧게 누른 다음 스틱을 움직이세요. 끄면 링 없이도 레버가 들어갑니다.
 
 [real_transmission 8]
 Brake for reverse and park

@@ -173,6 +173,34 @@ listo
 cancel
 cancelar
 
+[core 74]
+Smoke
+Humo
+
+[core 75]
+Picture
+Imagen
+
+[core 76]
+Truck effects
+Efectos en los camiones
+
+[core 77]
+Windshield
+Parabrisas
+
+[core 78]
+Time
+Hora
+
+[core 79]
+Ground
+Suelo
+
+[core 80]
+Testing
+Pruebas
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay se encarga de esto mientras su soporte está activado.
@@ -241,6 +269,18 @@ Requiere «Lluvia y nieve más finas» activado.
 Only used with Weather on As the map has it.
 Solo se usa con «Tiempo» en «El del mapa».
 
+[core 71]
+Needs Free mouse in the cab on.
+Requiere «Ratón libre en la cabina» activado.
+
+[core 72]
+Needs Free mouse outside on.
+Requiere «Ratón libre en la vista exterior» activado.
+
+[core 73]
+Needs Center the cab view on.
+Requiere «Centrar la vista de la cabina» activado.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Solo se usa cuando tu camión se muestra como una flecha.
@@ -266,16 +306,16 @@ Shift pattern
 Esquema de marchas
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-«El del camión» es la H normal o un esquema hecho para ese camión. Los demás sirven para todos los camiones. La gama o el anillo están en Z o en el botón derecho del ratón. En el mando, en X con la tecla de embrague mantenida.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+«El del camión» es la H normal o un esquema hecho para ese camión. Los demás sirven para todos los camiones. La gama o el anillo están en Z o en el botón derecho del ratón. En el mando, mantén la tecla de embrague y usa la cruceta.
 
 [real_transmission 6]
 Ring for reverse and park
 Anillo para reversa y parking
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-Los esquemas con bloqueo en la reversa y las posiciones P y R de «Automático» necesitan el anillo: mantén Z, el botón derecho del ratón o X en el mando, con la tecla de embrague mantenida. Desactivado: la palanca entra sin él.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+Los esquemas con bloqueo en la reversa y las posiciones P y R de «Automático» necesitan el anillo: mantén Z o el botón derecho del ratón. En el mando, mantén la tecla de embrague, pulsa la cruceta arriba o abajo y luego mueve el stick. Desactivado: la palanca entra sin él.
 
 [real_transmission 8]
 Brake for reverse and park

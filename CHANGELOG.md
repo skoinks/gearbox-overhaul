@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.30
+
+- Fixed: a bad line in a player's gearboxes file no longer stops the game while it loads.
+- Fixed: the ring for reverse and park works on a controller. Hold the clutch, tap the D-pad up or down, then move the stick.
+- D-pad up with the clutch held switches the range both ways. D-pad down still works.
+- On 13-speeds the splitter is locked in low range, as on the real gearbox.
+- Automatic and Gearbox Autopilot: with the throttle down they no longer stay in a gear when the speed stops rising and the next gear can hold it. On a hill, a gear that didn't hold isn't tried again for a while.
+- A short bar on the shift pattern marks a stiff gate, such as the one between the halves of Double H.
+- The newest loader (Sideloader 1.31).
+
 ## 1.29
 
 - New option Show automatic shifts, on by default. Off: with the HUD hidden, the shifter stays hidden when an automatic or the Gearbox Autopilot changes gear.

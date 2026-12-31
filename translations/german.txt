@@ -173,6 +173,34 @@ fertig
 cancel
 abbrechen
 
+[core 74]
+Smoke
+Rauch
+
+[core 75]
+Picture
+Bild
+
+[core 76]
+Truck effects
+Effekte an Trucks
+
+[core 77]
+Windshield
+Windschutzscheibe
+
+[core 78]
+Time
+Zeit
+
+[core 79]
+Ground
+Boden
+
+[core 80]
+Testing
+Testen
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Das übernimmt Next Gen Gameplay, solange der Support dafür an ist.
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 Nur bei „Wetter“ auf „Wie die Karte es hat“ von Bedeutung.
 
+[core 71]
+Needs Free mouse in the cab on.
+„Freie Maus in der Kabine“ muss an sein.
+
+[core 72]
+Needs Free mouse outside on.
+„Freie Maus außen“ muss an sein.
+
+[core 73]
+Needs Center the cab view on.
+„Kabinenansicht zentrieren“ muss an sein.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Wird nur verwendet, wenn dein Truck als Pfeil angezeigt wird.
@@ -266,16 +306,16 @@ Shift pattern
 Schaltschema
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-„Vom Truck“ ist das normale H oder ein Schema, das für diesen Truck gemacht wurde. Die anderen gelten für jeden Truck. Eine Gruppe oder ein Ring liegt auf Z oder der rechten Maustaste. Am Controller ist es X bei gehaltener Kupplungstaste.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+„Vom Truck“ ist das normale H oder ein Schema, das für diesen Truck gemacht wurde. Die anderen gelten für jeden Truck. Eine Gruppe oder ein Ring liegt auf Z oder der rechten Maustaste. Am Controller die Kupplungstaste halten und das Steuerkreuz benutzen.
 
 [real_transmission 6]
 Ring for reverse and park
 Ring für Rückwärts und Parken
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-Bei Schemas mit Sperre für den Rückwärtsgang und bei P und R der Automatik muss der Ring gehalten werden: Z oder die rechte Maustaste oder am Controller X bei gehaltener Kupplungstaste. Aus: der Hebel geht ohne ihn hinein.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+Schemas mit Sperre für den Rückwärtsgang und P und R der Automatik brauchen den Ring: Z oder die rechte Maustaste halten. Am Controller die Kupplungstaste halten, das Steuerkreuz kurz hoch oder runter drücken und dann den Stick bewegen. Aus: der Hebel geht ohne ihn hinein.
 
 [real_transmission 8]
 Brake for reverse and park

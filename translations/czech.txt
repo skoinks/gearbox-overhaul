@@ -173,6 +173,34 @@ hotovo
 cancel
 zrušit
 
+[core 74]
+Smoke
+Kouř
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na autech
+
+[core 77]
+Windshield
+Čelní sklo
+
+[core 78]
+Time
+Čas
+
+[core 79]
+Ground
+Terén
+
+[core 80]
+Testing
+Testování
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
@@ -241,6 +269,18 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 
+[core 71]
+Needs Free mouse in the cab on.
+Vyžaduje volbu „Volná myš v kabině“.
+
+[core 72]
+Needs Free mouse outside on.
+Vyžaduje volbu „Volná myš venku“.
+
+[core 73]
+Needs Center the cab view on.
+Vyžaduje volbu „Vystředit pohled z kabiny“.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
@@ -266,16 +306,16 @@ Shift pattern
 Schéma řazení
 
 [real_transmission 5]
-The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller it is X with the clutch key held.
-„Vlastní schéma auta“ je běžné H nebo schéma vytvořené pro dané auto. Ostatní fungují u každého auta. Skupina nebo objímka je na Z nebo pravém tlačítku myši, na ovladači na X s podrženou klávesou spojky.
+The truck's own is the usual H or a pattern made for that truck. The others go on every truck. A range or a ring is on Z or the right mouse button. On a controller hold the clutch key and use the D-pad.
+„Vlastní schéma auta“ je běžné H nebo schéma vytvořené pro dané auto. Ostatní fungují u každého auta. Skupina nebo objímka je na Z nebo pravém tlačítku myši, na ovladači na D-padu s podrženou klávesou spojky.
 
 [real_transmission 6]
 Ring for reverse and park
 Objímka pro R a P
 
 [real_transmission 7]
-Patterns with a lock on reverse and the Automatic's P and R need the ring held: Z or the right mouse button or X on a controller with the clutch key held. Off the lever goes in without it.
-Schémata s blokací zpátečky a polohy P a R ve schématu „Automatické“ vyžadují podrženou objímku: Z, pravé tlačítko myši nebo X na ovladači s podrženou klávesou spojky. Vypnuto: páka tam jde i bez ní.
+Patterns with a lock on reverse and the Automatic's P and R need the ring: hold Z or the right mouse button. On a controller hold the clutch key and tap the D-pad up or down and then move the stick. Off the lever goes in without it.
+Schémata s blokací zpátečky a polohy P a R ve schématu „Automatické“ vyžadují objímku: podržte Z nebo pravé tlačítko myši. Na ovladači podržte klávesu spojky, stiskněte D-pad nahoru nebo dolů a pak pohněte páčkou. Vypnuto: páka tam jde i bez ní.
 
 [real_transmission 8]
 Brake for reverse and park
