@@ -12,7 +12,9 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
   a restart. Your own file can pick the gearbox for any truck. See Real gearboxes.
 - Automatic: P R N D 3 2 1. D shifts by itself and shifts down when floored. 3, 2 and 1 hold it to that many gears. P holds
   the truck without the handbrake. It creeps in D and R.
-- Gates: a ring to hold for reverse or a range, stiff gates and one-way gates, depending on the pattern.
+- Gates: a ring for reverse, stiff gates and one-way gates, depending on the pattern. A short bar across the line marks a stiff gate: push a
+  moment longer there.
+- On a 13-speed the splitter only works in high range and is locked in low.
 - Ring for reverse and park, and Brake for reverse and park: what a locked reverse and the automatic's P and R need. The ring, the brake
   pedal, both or neither. With the brake on, the gear buttons need it there too. The brake isn't used with Hold brake to reverse.
 - A knob let go between two gears stays there, in neutral.
@@ -92,9 +94,10 @@ For the game's default controller layout. In its other layouts the clutch, AWD, 
 | LB (hold) | The clutch. The right stick moves the lever |
 | LB + right stick press | Next lever: the gearbox, then the transfer case, then any others, then back. Lever switch button changes it to the left stick or turns it off. It's the left stick in the layout with the clutch on the right stick press |
 | D-pad left + right stick press | Picks the next lever before the clutch, so LB goes straight to it. The lever lights up |
-| LB + D-pad up / down | Range high / low, or the next and previous place of a lever |
+| LB + D-pad up | Switches the range between high and low, or goes round the places of a lever |
+| LB + D-pad down | Low range, or the previous place of a lever |
 | LB + D-pad right / left | Splitter high / low |
-| LB + D-pad down (hold) | The ring, on patterns where reverse or park needs it |
+| LB + D-pad up or down (tap) | Lifts the ring, on patterns where reverse or park needs it. Then move the stick. Held, it stays up |
 | LB + X | AWD: switches 2H and 4H. Pressed again soon after, goes on to N and then L (turn this off with AWD button reaches low range) |
 | D-pad left + X / B | The first and the second switch without the clutch |
 | D-pad left + Y / A | Gear up / gear down, with Shift gears with buttons on |

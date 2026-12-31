@@ -126,11 +126,27 @@ Hold the game's **Clutch** key (Left Shift, or LB) to shift. [Features and contr
 - **Steering wheel:** an H shifter moves the lever: six gears, reverse, and neutral when it's out of gear. The clutch pedal is the clutch.
   [Setting it up](#steering-wheel-shifter).
 - **Ring and switches** (range, splitter, reverse ring): Z, or the right mouse button while the cursor is up. H is a second switch. On
-  a controller, hold the clutch and use the D-pad: up and down for the range, right and left for the splitter. Hold it down for the ring.
+  a controller, hold the clutch and use the D-pad: up switches the range and down puts it in low, right and left work the splitter. A tap up or
+  down lifts the ring.
 
 With a gear in and the clutch up, the engine drives the wheels: it holds the truck on a slope, pulls away at idle and stalls if you
 brake to a stop. Shifting into a gear too low for your speed damages the transmission. In forklift mode the clutch key works the
 forks and the game's automatic drives.
+
+## Reverse on a controller
+
+Hold LB and move the right stick to R. On these patterns R is locked, so tap the D-pad up or down first:
+
+- **Automatic and Manumatic:** tap the D-pad, then push the stick up from N or D to R. Another tap and push goes on to P. To go back to D, tap
+  and pull the stick down. From P to D, keep the D-pad held while you pull.
+- **Ring for reverse:** tap the D-pad, then move the stick right to the last slot and down.
+- **Sequential:** tap the D-pad, then move the stick left to N and down.
+
+One tap opens one lock. It closes when the lever is through or you let go of LB.
+
+On all other patterns R has no lock, also where the D-pad works the range or the splitter: move the lever to R like any other gear.
+
+To go without the lock, switch off **Ring for reverse and park**. With **Hold brake to reverse** you don't need the lever for it.
 
 ## Steering wheel shifter
 
@@ -180,7 +196,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Shift pattern | The truck's own | Which pattern the lever moves in. A pattern picked here goes on every truck | Leave it for the real or usual pattern. Pick Automatic or Sequential for easier driving |
-| Ring for reverse and park | On | A locked reverse, and an automatic's P and R, need the ring held (Z, the right mouse button, or clutch + X) | Off if you don't want a second button for reverse |
+| Ring for reverse and park | On | A locked reverse, and an automatic's P and R, need the ring: hold Z or the right mouse button, or tap the D-pad up or down with the clutch held | Off if you don't want a second button for reverse |
 | Brake for reverse and park | Off | The same places need the brake pedal held. With the ring on too, both | On for a brake lock like a real automatic's. Not used with Hold brake to reverse |
 | Real gearboxes | On | The game's trucks get the number of gears and the pattern of their real gearbox | Off to keep the number of gears each truck has in the game |
 
