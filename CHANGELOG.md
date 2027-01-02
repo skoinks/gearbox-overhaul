@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.31
+
+- Fixed: the brakes came on and let go a second late on every truck. They now start at once, and how fast they reach full goes by the truck's weight: at once on a scout, 0.6 seconds on the heaviest trucks.
+- Fixed: the brake on a controller's trigger or a pedal follows how far you press it.
+- New option Gradual clutch, on by default. The clutch takes hold bit by bit, and the throttle decides if it's smooth, shudders and stalls, or lurches. With a key or a button, tap to keep it slipping. A trigger or a clutch pedal sets it directly.
+- New option Creep in gear, on by default. Off: the truck waits for the throttle, in D too.
+- New option Wheel shifter layout. The lever is drawn as your wheel's shifter, so the picture and your hand agree on every truck. Or keep the truck's real pattern, and your shifter follows the picture.
+- The readme has a step by step guide for steering wheels. Thanks to Viri-spain.
+- The newest loader.
+
 ## 1.30
 
 - Fixed: a bad line in a player's gearboxes file no longer stops the game while it loads.

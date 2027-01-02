@@ -31,6 +31,9 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 **Driving**
 - Clutch: with a gear in and the clutch up, the engine holds the truck on a slope, pulls away at idle, lurches if it starts in
   gear and stalls if you brake to a stop.
+- Gradual clutch: the clutch takes hold over about half a second when pulling away, and faster in a shift. Too little throttle in a high gear
+  shudders and stalls, a lot from standing lurches. A trigger or a pedal sets how far it's in. On by default.
+- Creep in gear: with no pedal pressed the truck slowly pulls away. Off, it waits for the throttle. On by default.
 - Stall in high gears: with the clutch up, the engine stalls when the truck stays too slow for the gear for a second. That's about 2 km/h in a
   usual second gear and more in taller ones. First, reverse and low range don't stall this way, and neither does an automatic. Works with Next
   Gen Gameplay too, where the clutch or neutral lets the throttle start the engine again. On by default.
@@ -114,6 +117,7 @@ sideways on every truck.
 
 - An H shifter moves the lever: 1st to 6th, reverse, and neutral out of gear. The game's shifter presets for the Logitech G920 and G923 need
   no setup. For others, set the Shifter rows in MODS: press a row on the keyboard side and put your shifter in that gear.
+- Wheel shifter layout draws the lever as your own shifter, or keeps the truck's pattern and your shifter follows the picture.
 - All of the mod's keys can go on wheel buttons: press the row and then the button. Put the range and the second switch there for gearboxes
   with more than six gears.
 - Without a shifter, the game's gear inputs work: Low 1 to 3, Auto and High pick 1st to 5th. High again goes up a gear.

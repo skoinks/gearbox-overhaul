@@ -133,6 +133,10 @@ With a gear in and the clutch up, the engine drives the wheels: it holds the tru
 brake to a stop. Shifting into a gear too low for your speed damages the transmission. In forklift mode the clutch key works the
 forks and the game's automatic drives.
 
+With **Gradual clutch** the clutch takes hold bit by bit. Give it enough throttle in a high gear or the engine shudders and stalls; a lot of
+throttle from standing makes the truck lurch. With a key or a button, tap it while the clutch comes up to keep it slipping. A clutch pedal sets it
+directly, and so does a controller's trigger if Clutch is set to one.
+
 ## Reverse on a controller
 
 Hold LB and move the right stick to R. On these patterns R is locked, so tap the D-pad up or down first:
@@ -150,15 +154,38 @@ To go without the lock, switch off **Ring for reverse and park**. With **Hold br
 
 ## Steering wheel shifter
 
-- **Logitech G920 and G923:** pick the game's preset with the shifter in Settings > Steering Wheel. Nothing else to set.
-- **Any other shifter:** in MODS > Gearbox Overhaul, press **Shifter: 1st gear** on the keyboard side and put your shifter in 1st. Do the same
-  for the other gears and reverse.
-- **More than six gears:** set **Range or ring on the lever** and **Second switch on the lever** to buttons on your wheel. They work the
-  range and the splitter. On a pattern with more than six places and no switch, the first of them goes on to the places after the sixth.
-- **Automatic patterns:** any forward gear is D.
-- **Separate USB shifters** work if the game sees them, or if they type keys.
+1. **Settings > General:** pick the steering wheel as your controller.
+2. **Settings > Steering Wheel:** set the throttle, brake and clutch pedals, then your buttons. For a Logitech G920 or G923, pick the preset with
+   the shifter and skip step 3.
+3. **MODS > Gearbox Overhaul:** press the row **Shifter: 1st gear** on the keyboard side and put your shifter in 1st. Do the same for the other
+   gears and reverse. Go by the places on your own shifter, not by the picture on the screen:
 
-Without a shifter, the game's own gear inputs work: Low 1 to 3, Auto and High pick 1st to 5th, and High again goes up a gear.
+   | | | |
+   |---|---|---|
+   | 1st | 3rd | 5th |
+   | 2nd | 4th | 6th |
+
+4. **Range and splitter:** set **Range or ring on the lever** and **Second switch on the lever** to buttons on your wheel. On a pattern with
+   more than six places and no switch, the first of them goes on to the places after the sixth.
+5. **AWD:** the AWD button works the transfer case, as on a controller.
+
+**Wheel shifter layout** sets how the lever is drawn:
+
+- **My shifter's:** every truck's gears sit as on your shifter, with 1st at the top left. The range and the splitter stay.
+- **The truck's:** each truck keeps its real pattern and your shifter follows the picture, place by place. 1st can be in another place on each
+  truck. A pattern that doesn't fit three columns is drawn the first way.
+
+On automatic patterns any forward gear is D. Separate USB shifters work if the game sees them, or if they type keys.
+
+You can also leave the Shifter rows empty and use the game's own gear inputs in Settings > Steering Wheel: Low-, Low, Low+, Auto and High pick 1st
+to 5th, and High again goes up a gear. Tested this way with a Logitech G27: reverse at the top left and 1st under it, with Shift pattern on
+Range box. Thanks to Viri-spain for that guide.
+
+If something is off:
+
+- **Buttons do what they would on a controller:** check step 1.
+- **The wrong gear goes in:** set the Shifter rows again by your shifter's own places.
+- **No neutral:** the shifter has to hold its button down while it's in gear.
 
 ## Where is low range?
 
@@ -215,6 +242,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Steering wheel shifter | On | The shifter on your steering wheel moves the lever, and out of gear is neutral | Off if you'd rather use the game's gear inputs |
+| Wheel shifter layout | My shifter's | The lever is drawn as your wheel's shifter, or as the truck's real pattern with your shifter following it | The truck's for real patterns. [More about it](#steering-wheel-shifter) |
 | Shift gears with buttons | Off | Two buttons go up and down through the gears, with no clutch or ring, on any pattern | On for paddles or quick shifting. The lever still works |
 | Hold brake to reverse | Off | Holding the brake when stopped goes into reverse, and the brake then drives backwards. Hold the throttle when stopped to go forward | On to back up as in the normal game |
 | Gearbox Autopilot stays on | Off | For the Gearbox Autopilot key. After a gear you pick yourself, the truck goes back to shifting by itself: after 5 seconds, or as soon as you go from reverse to a forward gear | On if you use the automatic key and shift into reverse by hand |
@@ -225,13 +253,15 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Clutch | On | In gear with the clutch up, the engine holds the truck on a slope, pulls away at idle, and stalls if you brake to a stop | Off for gears without stalling. The clutch key still works the lever |
+| Gradual clutch | On | The clutch takes about half a second to take hold when pulling away, and less in a shift. The throttle decides if it's smooth, shudders and stalls, or lurches. A trigger or a pedal sets it directly | Off for a clutch that's in or out. Needs Clutch |
+| Creep in gear | On | In gear with no pedal pressed, the truck slowly pulls away | Off to wait for the throttle |
 | Throttle starts the engine | Off | With the engine off, pressing the throttle starts it. After a stall, let go and press again | On if you don't want to press the engine key after a stall. With Clutch off the pedals always start it |
 | Stall in high gears | On | The engine stalls if the truck stays too slow for the gear for a second. First gear, reverse and low range don't stall this way | Off if you want to pull away in any gear |
 | Stall warning | On | The game's dial with a falling needle shows when the engine is about to stall, and its mark over the cab when it has | Off for no warning |
 | Low gear warning | On | With the clutch key held, the gears too low for your speed are red on the lever. Picking one says so on the right of the screen | Off for no warning. Needs Money shift damage |
 | Synchros | On | Each gear needs a short push before it goes in, longer the further its speed is from the last gear's. A gear too low for your speed has to be forced for about a second. Let go too early and you're in neutral | Off if you want the lever to go straight in |
 | Shifter vibration | Normal | On a controller you feel the gates, the synchros, the clutch coming up, the ring and the range and splitter switches. One shake when a gear goes in, two taps when it misses or jumps out. It also shakes when the gearbox grinds or the engine is about to stall. Off, Light, Normal or Strong | Light or Strong, to taste. Needs Vibration on in the game's settings |
-| Progressive pedals | On | On a keyboard, throttle and brake build up over a moment | Off for full throttle at once. No effect on a controller or wheel |
+| Progressive pedals | On | On a keyboard the throttle builds up over a moment. The brake builds up by the truck's weight, also on a controller or a wheel: at once on a scout, over 0.6 seconds on the heaviest trucks | Off for full throttle and brakes at once |
 | Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
 | Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
 | Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly, on the rest mostly the transfer case. Also sets the whine in reverse | Quiet, Loud or Off, to taste |
