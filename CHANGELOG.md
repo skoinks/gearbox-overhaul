@@ -7,6 +7,7 @@
 - New option Gradual clutch, on by default. The clutch takes hold bit by bit, and the throttle decides if it's smooth, shudders and stalls, or lurches. Let go at high revs and it's quick, at idle it's gentle. With a key or a button, tap to keep it slipping. A trigger or a clutch pedal sets it directly.
 - Fixed: trucks that didn't creep in their lowest gears, or only after a push. Creeping carries on when you let go of the throttle, and works with Gearbox Autopilot when Clutch is off.
 - Revving in neutral or with the clutch in builds up the engine's pull, so letting go at high revs is a quick launch. Works with Next Gen Gameplay too.
+- Fixed: with Next Gen Gameplay, tapping the clutch quickly could leave the truck in neutral.
 - Progressive pedals also builds up a throttle on a controller's button.
 - New option Creep in gear, on by default. Off: the truck waits for the throttle, in D too.
 - New option Wheel shifter layout. The lever is drawn as your wheel's shifter, so the picture and your hand agree on every truck. Or keep the truck's real pattern, and your shifter follows the picture.
