@@ -253,7 +253,7 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Clutch | On | In gear with the clutch up, the engine holds the truck on a slope, pulls away at idle, and stalls if you brake to a stop | Off for gears without stalling. The clutch key still works the lever |
-| Gradual clutch | On | The clutch takes hold slowly when pulling away, and faster in a shift. A throttle on a key or a button builds up slower while it does. The throttle decides if it's smooth, shudders and stalls, or lurches. A trigger or a pedal sets it directly | Off for a clutch that's in or out. Needs Clutch |
+| Gradual clutch | On | The clutch takes hold slowly when pulling away, and faster in a shift. Let go at high revs and it grabs at once. A throttle on a key or a button builds up slower while it does. The throttle decides if it's smooth, shudders and stalls, or lurches. A trigger or a pedal sets it directly | Off for a clutch that's in or out. Needs Clutch |
 | Creep in gear | On | In gear with no pedal pressed, the truck slowly pulls away. The lowest gears pull the hardest | Off to wait for the throttle |
 | Throttle starts the engine | Off | With the engine off, pressing the throttle starts it. After a stall, let go and press again | On if you don't want to press the engine key after a stall. With Clutch off the pedals always start it |
 | Stall in high gears | On | The engine stalls if the truck stays too slow for the gear for a second. First gear, reverse and low range don't stall this way | Off if you want to pull away in any gear |
