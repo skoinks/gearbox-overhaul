@@ -253,15 +253,15 @@ They're in the main menu's MODS > Gearbox Overhaul, and in Settings > MODS while
 | Option | Default | What it does | When to use it |
 |---|---|---|---|
 | Clutch | On | In gear with the clutch up, the engine holds the truck on a slope, pulls away at idle, and stalls if you brake to a stop | Off for gears without stalling. The clutch key still works the lever |
-| Gradual clutch | On | The clutch takes about half a second to take hold when pulling away, and less in a shift. The throttle decides if it's smooth, shudders and stalls, or lurches. A trigger or a pedal sets it directly | Off for a clutch that's in or out. Needs Clutch |
-| Creep in gear | On | In gear with no pedal pressed, the truck slowly pulls away | Off to wait for the throttle |
+| Gradual clutch | On | The clutch takes hold slowly when pulling away, and faster in a shift. A throttle on a key or a button builds up slower while it does. The throttle decides if it's smooth, shudders and stalls, or lurches. A trigger or a pedal sets it directly | Off for a clutch that's in or out. Needs Clutch |
+| Creep in gear | On | In gear with no pedal pressed, the truck slowly pulls away. The lowest gears pull the hardest | Off to wait for the throttle |
 | Throttle starts the engine | Off | With the engine off, pressing the throttle starts it. After a stall, let go and press again | On if you don't want to press the engine key after a stall. With Clutch off the pedals always start it |
 | Stall in high gears | On | The engine stalls if the truck stays too slow for the gear for a second. First gear, reverse and low range don't stall this way | Off if you want to pull away in any gear |
 | Stall warning | On | The game's dial with a falling needle shows when the engine is about to stall, and its mark over the cab when it has | Off for no warning |
 | Low gear warning | On | With the clutch key held, the gears too low for your speed are red on the lever. Picking one says so on the right of the screen | Off for no warning. Needs Money shift damage |
 | Synchros | On | Each gear needs a short push before it goes in, longer the further its speed is from the last gear's. A gear too low for your speed has to be forced for about a second. Let go too early and you're in neutral | Off if you want the lever to go straight in |
 | Shifter vibration | Normal | On a controller you feel the gates, the synchros, the clutch coming up, the ring and the range and splitter switches. One shake when a gear goes in, two taps when it misses or jumps out. It also shakes when the gearbox grinds or the engine is about to stall. Off, Light, Normal or Strong | Light or Strong, to taste. Needs Vibration on in the game's settings |
-| Progressive pedals | On | On a keyboard the throttle builds up over a moment. The brake builds up by the truck's weight, also on a controller or a wheel: at once on a scout, over 0.6 seconds on the heaviest trucks | Off for full throttle and brakes at once |
+| Progressive pedals | On | From a key or a button the throttle builds up over a moment. The brake builds up by the truck's weight, also on a controller or a wheel: at once on a scout, over 0.6 seconds on the heaviest trucks | Off for full throttle and brakes at once |
 | Engine braking | On | Off the throttle downhill in gear, the engine holds the truck back. Lower gears hold harder | Off to roll freely. Needs Clutch |
 | Shift momentum | On | The truck keeps its speed through a shift | Off for harder shifts in mud and uphill. Needs Clutch |
 | Gearbox and axle sound | Normal | The gearbox whines with the engine's revs, louder in low gears and under load. The axles and the transfer case whine with speed. On Russian trucks you hear the gearbox clearly, on the rest mostly the transfer case. Also sets the whine in reverse | Quiet, Loud or Off, to taste |
@@ -304,8 +304,8 @@ Ignore shifter, Require clutch, Clutch, H shifter and Back to D start that way. 
 
 **What changes:**
 
-- Next Gen Gameplay does the engine and the clutch. These options here do nothing and are greyed out: Hold brake to reverse, Progressive
-  pedals, Engine braking, Shift momentum, Gearbox and axle sound, Turbo sound, Money shift damage and Towing damage.
+- Next Gen Gameplay does the engine and the clutch. These options here do nothing and are greyed out: Hold brake to reverse, Gradual
+  clutch, Creep in gear, Progressive pedals, Engine braking, Shift momentum, Gearbox and axle sound, Turbo sound, Money shift damage and Towing damage.
 - By itself it slips the clutch to keep the engine going in every gear. **Stall in high gears** leaves that to first and low range.
 - Its dial counts low and high gears as one list, so high 2 on a 6-speed shows as 8.
 - It can't read a gearbox with more than 30 gears, so trucks with 16 or more get no low range. With a gearbox that has low range, their own

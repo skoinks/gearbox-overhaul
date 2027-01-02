@@ -31,7 +31,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 **Driving**
 - Clutch: with a gear in and the clutch up, the engine holds the truck on a slope, pulls away at idle, lurches if it starts in
   gear and stalls if you brake to a stop.
-- Gradual clutch: the clutch takes hold over about half a second when pulling away, and faster in a shift. Too little throttle in a high gear
+- Gradual clutch: the clutch takes hold slowly when pulling away, and faster in a shift. Too little throttle in a high gear
   shudders and stalls, a lot from standing lurches. A trigger or a pedal sets how far it's in. On by default.
 - Creep in gear: with no pedal pressed the truck slowly pulls away. Off, it waits for the throttle. On by default.
 - Stall in high gears: with the clutch up, the engine stalls when the truck stays too slow for the gear for a second. That's about 2 km/h in a
@@ -46,7 +46,7 @@ Keys are the game's defaults. Z, H, the gear buttons and the automatic's key can
 - Shift momentum: the truck carries its speed through a shift.
 - Money shift damage: a gear too low for your speed damages the transmission.
 - Towing damage: a truck towed with its engine off wears its gearbox unless its transfer case is in N.
-- Progressive pedals on a keyboard.
+- Progressive pedals.
 - The engine sound follows the revs.
 - Gearbox and axle sound: a gearbox whine with the engine's revs, and an axle and transfer case whine with speed. Off, Quiet, Normal or Loud.
 - In forklift mode the clutch key works the forks and the game's automatic drives. Your gear goes back in after.
