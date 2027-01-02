@@ -298,7 +298,7 @@ same screen.
 | Controls | Gear up, Gear down, Neutral, Reverse, D, AWD | Your choice | The levers here follow these keys. In low range AWD stays on |
 | Gearbox | H shifter | Off | For its own gear keys only |
 | Gearbox | Back to D | Never | This mod's lever picks the gear |
-| Gearbox | Creep in held gear | Your choice | On to pull away at idle, as with this mod's Clutch. The engine then stalls if the truck is stuck in gear |
+| Gearbox | Creep in held gear | On | Off, trucks don't creep in the gears you pick with this mod. The engine stalls if the truck is stuck in gear |
 
 Ignore shifter, Require clutch, Clutch, H shifter and Back to D start that way. The rest of its settings are up to you.
 
