@@ -133,9 +133,10 @@ With a gear in and the clutch up, the engine drives the wheels: it holds the tru
 brake to a stop. Shifting into a gear too low for your speed damages the transmission. In forklift mode the clutch key works the
 forks and the game's automatic drives.
 
-With **Gradual clutch** the clutch takes hold bit by bit. Give it enough throttle in a high gear or the engine shudders and stalls; a lot of
-throttle from standing makes the truck lurch. With a key or a button, tap it while the clutch comes up to keep it slipping. A clutch pedal sets it
-directly, and so does a controller's trigger if Clutch is set to one.
+With **Gradual clutch** the clutch takes hold bit by bit. Rev up and let go for a quick launch, or let go at idle for a gentle start. Give
+it enough throttle in a high gear or the engine shudders and stalls; a lot of throttle from standing makes the truck lurch. With a key or a
+button, tap it while the clutch comes up to keep it slipping. A clutch pedal sets it directly, and so does a controller's trigger if Clutch
+is set to one.
 
 ## Reverse on a controller
 
