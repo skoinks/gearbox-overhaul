@@ -2,6 +2,8 @@
 
 ![Gearbox Overhaul](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 Real gear shifters for SnowRunner. An H shifter and a transfer case lever replace the automatic and the gear selector, with a mouse, a
 controller or a steering wheel. There are ten shift patterns, including a sequential and two automatics, or each truck can have its real
 gearbox. With a controller you feel the lever in your hands. Your game files are not changed.
